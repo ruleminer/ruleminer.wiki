@@ -1,0 +1,16 @@
+# Table of Contents
+
+[RuleMiner - user manual](./Home.md)
+1. [Introduction](./Introduction.md)
+2. [Project premise](./Project-premise.md)
+3. [Data loading](./Data-loading.md)
+4. [View (analysis) of the dataset](./View-analysis-of-the-dataset.md)
+5. [Operations on a data set](./Operations-on-a-data-set.md)
+6. [Rule generation](./Rule-generation.md)
+7. [Description of the tabs with the most important functionalities](./Description-of-the-tabs-with-the-most-important-functionalities.md)
+8. [Editing the rulebook](./Editing-the-rulebook.md)
+9. [Conversion of indicators](./Conversion-of-indicators.md)
+10. [Description of the results obtained](./Description-of-the-results-obtained.md)
+11. [Downloading the results](./Downloading-the-results.md)
+12. [Saving the rulebook](./Saving-the-rulebook.md)
+13. [Report generation](./Report-generation.md)
