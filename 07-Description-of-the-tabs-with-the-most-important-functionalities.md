@@ -177,7 +177,7 @@ survival), the results of measures appropriate to the type of analysis
 are shown. Some measures indicate better prediction quality when they
 reach a higher value, while for others a lower value means a better
 result. For details on the measures and their interpretation, see the
-documentation in section 1.10.2 ~~1.11.2~~
+documentation in section [Predictive ability for rules](./10-Description-of-the-results-obtained#predictive-ability-for-rules).
 
 Appearance for classification:
 
@@ -762,4 +762,3 @@ rulebook:
 
 The user can change the name and description of the rulebook, and
 approve the changes by pressing the **Save** button.
-

@@ -211,13 +211,12 @@ values of TP, TN, FP, FN for this class then:
 The following will describe all the indicators found in the "prediction
 ability for harvesting" table for the classification problem.
 
-<table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Balanced Accuracy</strong> - Balanced accuracy (balanced accuracy) in binary and multi-class classification problems is used to deal with unbalanced data sets. Instead of simply averaging the accuracy for all classes, "balanced accuracy" takes into account the percentage of correctly classified cases for each class. Ultimately, it is the average of these percentages for all classes, which allows for a more objective assessment of classifier performance in the presence of unbalanced data. The best value is 1, and the worst is 0.</p>
-<p><strong>Micro F1</strong> - this is a variant of the F1 measure, which is always calculated based on the formula</p>
-<p><br /><span class="math display">$$F1\, = \,\frac{2 \cdot TP}{2 \cdot TP + FN + FP}
-$$</span><br /></p>
+<strong>Balanced Accuracy</strong> - Balanced accuracy (balanced accuracy) in binary and multi-class classification problems is used to deal with unbalanced data sets. Instead of simply averaging the accuracy for all classes, "balanced accuracy" takes into account the percentage of correctly classified cases for each class. Ultimately, it is the average of these percentages for all classes, which allows for a more objective assessment of classifier performance in the presence of unbalanced data. The best value is 1, and the worst is 0.
+
+<strong>Micro F1</strong> - this is a variant of the F1 measure, which is always calculated based on the formula
+
+$$F1 = \frac{2 \cdot TP}{2 \cdot TP + FN + FP}$$
+
 <p>In the case of Micro F1, the value of the F1 measure calculated globally by counting the total number of true positives (TP), false negatives (FN) and false positives (FP) for all classes. For the "Micro F1" measure, individual classes are not considered, but the F1 measure is calculated on a global level, treating all classes as one. The "Micro F1" value is used when we want to offset the impact of unbalanced classes on the F1 measure result. The "Micro F1" measure achieves the best value equal to 1 and the worst value equal to 0.</p>
 <p><strong>Macro F1</strong> - this is also the value of the F1 measure, which in this case is calculated as the F1 value for each class (label) separately, and then their unweighted arithmetic average is calculated. The "Macro F1" value takes into account the performance of the classifier for each class regardless of the size of that class. This means that each class has the same impact on the calculated F1 value, regardless of the number of instances in the class. The best value of this measure is 1, and the worst is 0.</p>
 <p><strong>Weighted F1 -</strong> in this case, the value of the F1 measure is calculated by a weighted arithmetic average of the F1 values for each class. In contrast to "Macro F1", the weights are assigned on the basis of the support for each class, i.e. the number of real examples belonging to each class. This calculation of the F1 measure allows inequalities in class sizes to be taken into account when calculating the overall performance of the classifier. The best value of this measure is 1, and the worst is 0.</p>
@@ -262,9 +261,6 @@ $$</span><br /></p>
 </ul>
 <p>The lower the rRMSE value, the better the fit of the model to the data, as this means less deviation between predictions and actual values in relation to the variability of the data.</p>
 <p><strong>Maximum error</strong> - determines the maximum prediction error relative to actual values.</p></td>
-</tr>
-</tbody>
-</table>
 
 #### Predictive ability for rules - survival analysis
 
@@ -730,4 +726,3 @@ The description and interpretation of this indicator are given in
 section 1.10.2.3.
 
 ![](./images/media/image194.png)
-
