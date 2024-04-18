@@ -1,7 +1,5 @@
 # RuleMiner - user manual
 
-*Version 0.1*
-
 RuleMiner is an analytical tool that helps model data using rules. It
 easily allows users to create, test and evaluate the effectiveness of
 rules, even without programming knowledge. Thanks to RuleMiner's
