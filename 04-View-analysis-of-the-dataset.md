@@ -4,9 +4,7 @@ After selecting a dataset on the main window, the following tabs are
 visible in the dataset view:
 
   - **Dataset** - a preview of **the dataset**,
-
   - **Dataset statistics**- view the statistics of a dataset,
-
   - **Charts** - correlation matrix, graph for numerical attributes and
     for nominal attributes.
 
@@ -63,33 +61,31 @@ for the dataset.
 The **Statistics** tab provides some basic information about the loaded
 dataset:
 
-  - The name and description of the dataset,
+  - the name and description of the dataset,
 
-  - Information about the dataset - the number of columns and rows,
+  - information about the dataset - the number of columns and rows,
 
-  - Numerical attribute information including:
+  - numerical attribute information including:
 
-      - Attribute name,
+      - attribute name,
 
-      - The average value of a given attribute,
+      - the average value of a given attribute,
 
-      - The maximum value of a given attribute,
+      - the maximum value of a given attribute,
 
-      - The minimum value of a given attribute,
+      - the minimum value of a given attribute,
 
-      - The number of missing values, which means - for how many rows
-        the value for a given attribute is not specified,
+      - the number of missing values, which means - for how many rows the value for a given attribute is not specified,
 
-  - Nominal attribute information, including:
+  - nominal attribute information, including:
 
-      - Attribute name,
+      - attribute name,
 
-      - The number of missing values, which means - for how many rows
-        the value for a given attribute is not specified,
+      - the number of missing values, which means - for how many rows the value for a given attribute is not specified,
 
-      - Mode - the most numerous value,
+      - mode - the most numerous value,
 
-      - A list of unique values of a given attribute.
+      - a list of unique values of a given attribute.
 
 ![](./images/media/image24.png)
 
@@ -98,10 +94,8 @@ dataset:
 On the **Charts** tab, the user can see:
 
   - Correlation matrix,
-
   - Histogram for numeric attributes, with the ability to specify how
     many intervals it should be divided into,
-
   - A chart for nominal attributes that shows the number of occurrences
     of a given attribute value.
 
