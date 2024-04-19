@@ -7,14 +7,13 @@ To add a project, press the **New project** button located on the first
 application window.
 
 **Note:** If the user is on any other application window, after pressing
-the application logo![](./images/media/image2.png) , he will be
-redirected to the first application window, from where he can already
-add a new project or open the projects he had added.
+the application logo ![](./images/media/image2.png) , they will be
+redirected to the first application window, from where they can already
+add a new project or open the projects they had added.
 
 Then complete the fields:
 
   - The name of the project
-
   - Project description
 
 First of all, specify the **purpose of the project**, that is, whether
