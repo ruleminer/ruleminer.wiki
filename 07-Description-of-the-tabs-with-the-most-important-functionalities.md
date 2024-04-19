@@ -17,7 +17,7 @@ The following columns are available in the **Rules** table:
   - **Operations** - allows you to edit (pencil) or delete (garbage can)
     a rule,
 
-  - **Labels -** with the help **of** labels the user can mark the
+  - **Labels** - with the help of labels the user can mark the
     selected rules (the **+** sign allows you to add a label from the
     pool of already existing ones, and at the same time there is an
     option **+Create a new label,** that allows you to add new label),
@@ -99,7 +99,7 @@ remove the selected rule from the rule set.
 
 If the user wants to see how the rule set behaves without a particular
 rule, but will not yet want to remove it completely, he can disable the
-rule by unchecking the checkmark in the Active column**.**
+rule by unchecking the checkmark in the Active column.
 
 In addition, using the option **+Add rules**, which is available under
 the list of defined rules, the user can add a new rule - define a
@@ -128,13 +128,13 @@ sorting, select **Clear Sorting**.
 A context menu is also available for each rule:
 
   - **Rule coverage** - when selected, this option takes you to the
-    **Rule Coverage** tab**,**
+    **Rule Coverage** tab,
 
   - **Rule comparison** - when selected, this option takes you to the
-    **Rule Comparison** tab**,**
+    **Rule Comparison** tab,
 
   - **Visualization** - when this option is selected, it takes you to
-    the **Visualization** tab**,**
+    the **Visualization** tab,
 
   - **Histogram** - option available only for regression, its selection
     displays the histogram for the decision attribute,
@@ -143,7 +143,7 @@ A context menu is also available for each rule:
     another rule set existing within the same dataset,
 
   - **Survival curve plot -** option available only for survival
-    analysis, its selection displays the Kaplan-Meier plot**.**
+    analysis, its selection displays the Kaplan-Meier plot.
 
 ![](./images/media/image93.png)
 
@@ -166,7 +166,7 @@ regression, survival), the results of measures appropriate to the type
 of analysis are shown. Some measures indicate better prediction quality
 when they reach a higher value, while for others a lower value means a
 better result. For details on the measures and their interpretation, see
-the documentation in section 1.10.2
+the documentation in section [Predictive ability for rules](10-Description-of-the-results-obtained#predictive-ability-for-rules).
 
 Metrics for classification:
 
@@ -187,7 +187,7 @@ conditions/attributes are the most important in the rules, that is,
 which the user should pay attention to first. The higher the value, the
 more important the condition/attribute is. A detailed description of the
 determination of importance and interpretation of the results can be
-found in the documentation (link to the documentation). In the case of
+found in the section [Importance of features and attributes](10-Description-of-the-results-obtained#importance-of-features-and-attributes). In the case of
 classification, importance is determined for each class separately.
 
 Section appearance for classification:
@@ -263,7 +263,7 @@ tab. The rule set table contains the following columns:
     Active column found in the table on the Rules view and should have
     the same values.
 
-  - Appearance of the tab for classification:
+Appearance of the tab for classification:
 
 ![](./images/media/image107.png)
 
@@ -274,16 +274,16 @@ Appearance of the tab for survival analysis:
 A context menu is available for each rule:
 
   - **Rule comparison** - when this option is selected, it takes you to
-    the **Rule comparison** tab**,**
+    the **Rule comparison** tab,
 
-  - **Visualization** when selected takes you to the **Visualization**
-    tab**,**
+  - **Visualization** - when selected takes you to the **Visualization**
+    tab,
 
   - **Histogram** - option available only for regression, causes a
     schedule to be displayed,
 
-  - **Survival curve plot -** option available only for survival
-    analysis**.**
+  - **Survival curve plot** - option available only for survival
+    analysis.
 
 **Note:** In the list of rules, the user can use multiselection, that
 is, he can select more than one row. In this situation, the selected
@@ -313,7 +313,7 @@ In the **Data overview** section, the user can see two tables:
 ![](./images/media/image120.png)
 
 By clicking on the![](./images/media/image121.png) icon (Save filtered
-dataset**)** in the **Data overview** section, the user has the option
+dataset) in the **Data overview** section, the user has the option
 to save the dataset filtered by the rule set. The user cannot overwrite
 an existing dataset, only can save the dataset as a new dataset.
 
@@ -354,16 +354,16 @@ contents of the next collection are displayed.
 A context menu is available for each rule:
 
   - **Rules coverage** - selecting this option takes you to the **Rule
-    coverage** tab**,**
+    coverage** tab,
 
   - **Visualization** - selecting this option takes you to the
-    **Visualization** tab**,**
+    **Visualization** tab,
 
   - **Histogram** - option available only for regression, when selected,
     a histogram is displayed,
 
   - **Survival curve plot -** option available only for survival
-    analysis, when selected, a plot is displayed**.**
+    analysis, when selected, a plot is displayed.
 
 **Note:** In the list of rules, the user can use multiselection, that
 is, he can select more than one row. In such a situation, the selected
@@ -396,7 +396,7 @@ option, which, when selected, takes you to the **Classify** tab.
 ### Prediction summary tab
 
 The section shows the statistics of the forecasts created for the
-training set and the test set. In turn, the tables contain the values of
+training set and the test set. The tables contain the values of
 the quality measures of the obtained forecasts. Details on the measures
 and interpretation of their results can be found in the documentation.
 
@@ -461,7 +461,7 @@ sections. Each sub-page is briefly described below:
 
 2.  Importance - tab that visualizes the validity of the conditions and
     attributes of the ruleset (visualization of the table from the rules
-    view described in section 1.7.1.2).
+    view described in section [Importance](07-Description-of-the-tabs-with-the-most-important-functionalities#importance)).
 
 3.  3D visualization - enables visualization of rule indicators in 3D
     space. It is also possible to control the chart using voice or
@@ -500,18 +500,14 @@ condition, depending on the type of problem
     ![Obraz zawierający tekst, Jaskrawoniebieski, Czcionka, niebieskie
     Opis wygenerowany automatycznie](./images/media/image153.png)
 
-> This is an example for the boston-housing set
-> [<span class="underline">(</span>](https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset)https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset),
-> and it means that for houses, where the number of rooms (RM) is less
-> than 4, the price of housing is $25,300 (data from the 1990s) +-$2200.
+This is an example for the boston-housing set``[<span class="underline">(</span>](https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset)https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset), and it means that for houses, where the number of rooms (RM) is less than 4, the price of housing is 5,300 (data from the 1990s) +-200.
 
 3.  survival - in the case of survival analysis, the edges of the graph
     display the value, where the survival curve for examples covered by
     the condition falls below 0.5. If the survival curve does not fall
     below 0.5 then "inf" is displayed :
 
-> ![Obraz zawierający Jaskrawoniebieski, zrzut ekranu Opis wygenerowany
-> automatycznie](./images/media/image154.png)
+![Obraz zawierający Jaskrawoniebieski, zrzut ekranu Opis wygenerowany automatycznie](./images/media/image154.png)
 
 The user can also select several conditions by clicking on them
 (conditions highlighted in orange):
@@ -527,16 +523,19 @@ problem:
 
     A table showing how many examples from a given class meet a
     combination of these conditions, along with additional measures. The
-    most important designations:  
-    "p" - the number of examples from a given class covered by the
+    most important designations:
+
+    - "p" - the number of examples from a given class covered by the
     concatenation of the marked conditions,  
-    "n" - the number of examples from the other classes covered by the
+    - "n" - the number of examples from the other classes covered by the
     concatenation of the marked conditions,  
-    "P" - number of all examples from a given class ![Obraz zawierający
+    - "P" - number of all examples from a given class
+    ![Obraz zawierający
     tekst, paragon, linia, Czcionka Opis wygenerowany
     automatycznie](./images/media/image156.png)
 
-2.  regression  
+2.  regression
+
     A table showing the distribution of the decision variable (e.g. in
     the case of predicting house prices - how many houses are in which
     price ranges) and what the mean and standard deviation of the
@@ -544,7 +543,8 @@ problem:
     conditions. ![Obraz zawierający zrzut ekranu, diagram, tekst, Wykres
     Opis wygenerowany automatycznie](./images/media/image157.png)
 
-3.  survival  
+3.  survival 
+
     This is the survival curve drawn for examples meeting a combination
     of these conditions against the survival curve drawn from all
     examples  
@@ -555,7 +555,7 @@ problem:
 
 On this tab you can visually see the importance of conditions and
 attributes. They are analogous to those in the table from the Rules view
-described in section 1.7.1.2.
+described in section [Importance](07-Description-of-the-tabs-with-the-most-important-functionalities#importance).
 
 At the top of the tab, it is possible to choose whether you want to see
 the importance of attributes or conditions:
@@ -602,7 +602,7 @@ This section will display a chart of indicators. By pressing the "Select
 Indicators" button, it is possible to select the indicators to be
 visualized. The chart can be in 2D or 3D form, so the user can select 2
 or 3 indicators. These indicators correspond to the indicators that are
-in the rule table and are described in detail, in section 1.10.1
+in the rule table and are described in detail, in section [Description of the rule set](10-Description-of-the-results-obtained#description-of-the-rule-set).
 
 ![](./images/media/image164.png)
 
