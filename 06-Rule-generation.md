@@ -160,7 +160,7 @@ In the table on the right, the user can see how many people who meet a
 given rule (p) belong to each class in relation to the entire data set
 (P). Here we can already see that 344 women survived and 126 did not. So
 it is worthwhile for the algorithm to make this rule more precise by
-adding more conditions (enable **Automatic rule extension**)
+adding more conditions (enable **Automatic rule extension**).
 
 Added rule:
 
@@ -305,7 +305,7 @@ Opis wygenerowany automatycznie](./images/media/image66.png)
 In the table to the right, the user can see how many people, who meet a
 given rule (p) belong to each class in relation to the entire data set
 (P). Here you can see that 141 women who travelled first class survived,
-while 4 did not. For a detailed description of rule making, see 1.8.1.
+while 4 did not. For a detailed description of rule making, see [chapter 8](08-Editing-the-rule-set).
 
 After clicking the "Add rule" button, the rule will be added to the
 table:
