@@ -1,11 +1,11 @@
 ## Introduction
 
-RuleMiner is an analytical tool that helps model data using rules. It
+**RuleMiner** is an analytical tool that helps model data using rules. It
 easily allows users to create, test and evaluate the effectiveness of
 rules, even without programming knowledge. Thanks to RuleMiner's
 user-friendly interface, all analysis can be done intuitively. What sets
 the solution apart is the ability to create rules based on the user's
-unique knowledge and previous knowledge of the problem being analyzed.
+unique knowledge of the problem being analyzed.
 Select the rules you are interested in, visualize the obtained
 knowledge, make predictions and create reports - all in one place\!
 
@@ -22,7 +22,7 @@ what a rule is.
 
 A decision rule is a set of conditions that must be met to make a
 particular decision. Decision rules can be represented in the form
-"if.... then...". For example, in a medical classification problem, a
+"_if.... then..._". For example, in a medical classification problem, a
 decision rule could be: "If the patient's temperature exceeds 38 degrees
 Celsius and there is a sore throat, then we diagnose an upper
 respiratory tract infection." A more formal notation of such a rule
@@ -73,20 +73,20 @@ In summary, the rule consists of the following:
 When talking about rules, we often use certain formulations. Some of
 them will be described below:
 
-  - **The example satisfies the rule** - if we say that the example
+  - _**The example satisfies the rule**_ - if we say that the example
     satisfies the rule, or that it satisfies the premise of the rule, it
     means that all the conditions described in the premise of the rule
     occur for the example.
 
-  - **Covering the rule** - when we say that the rule covers the
+  - _**Covering the rule**_ - when we say that the rule covers the
     selected examples, it means that the given examples (observations)
     meet the conditions in the premise of the rule.
 
-  - **Coverage of the rule** - these are all examples that the rule
+  - _**Coverage of the rule**_ - these are all examples that the rule
     covers, that means, all examples that meet the conditions in the
     premise of the rule.
 
-  - **The rule occurs for an example** - this means, that the example
+  - _**The rule occurs for an example**_ - this means, that the example
     satisfies the rule, so the rule "can work" for such an example.
 
 When we have several rules we usually speak of a ***rule set*** or
@@ -161,15 +161,15 @@ indicate whether the patient has a disease.
 
 We also distinguish between target values, which are those in the
 conclusion of the rule. In the case of classification and regression, we
-talk about ***the decision attribute***, which is the independent
-variable*. In a classification problem, it contains information about
+talk about the ***decision attribute***, which is the independent
+variable. In a classification problem, it contains information about
 the category to which the example belongs (for example, whether the
 patient is sick or not). In a regression, the decision attribute
 contains a numerical value that specifies the characteristic of interest
 (e.g., the selling price of an apartment). In survival analysis, we
 distinguish two special attributes, which are independent variables:
 
-  - **Survival status** - Is a binary attribute that determines the
+  - **Survival status** - It is a binary attribute that determines the
     occurrence of the event under study (e.g., the occurrence of disease
     recurrence). It is assumed that if the event has occurred, the
     survival status is equal to 1. Otherwise, it is equal to 0.
