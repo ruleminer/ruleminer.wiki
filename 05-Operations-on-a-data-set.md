@@ -13,8 +13,7 @@ a context menu with the following options:
     plugged into the current dataset,
 
   - **Duplicate** - the option allows you to duplicate the entire
-    dataset branch along with the  
-    rule sets**, **
+    dataset branch along with the rule sets,
 
   - **Rename** - the option allows you to rename the selected dataset,
 
@@ -26,3 +25,4 @@ a context menu with the following options:
   - **Delete** - delete the dataset along with the rule sets and reports
     attached to it.
 
+![05_dataset_options](https://github.com/ruleminer/ruleminer/assets/18016634/c09669e5-5b18-44d0-a82a-8c9f1b4d4b4c)
