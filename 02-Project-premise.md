@@ -11,6 +11,8 @@ the application logo ![](./images/media/image2.png) , they will be
 redirected to the first application window, from where they can already
 add a new project or open the projects they had added.
 
+![](https://github.com/ruleminer/ruleminer/assets/18016634/8f78310e-6762-475e-bb6d-a69993906a25)
+
 Then complete the fields:
 
   - The name of the project
