@@ -213,69 +213,128 @@ The following will describe all the indicators found in the "
 Capabilities of prediction for dataset " table for the classification
 problem.
 
-<table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Balanced Accuracy</strong> - Balanced accuracy in binary and multi-class classification problems is used to deal with unbalanced datasets. Instead of simply averaging the accuracy for all classes, balanced accuracy takes into account the percentage of correctly classified cases for each class. Ultimately, it is the average of these percentages for all classes, which allows for a more objective assessment of classifier performance in the presence of unbalanced data. The best value is 1, and the worst is 0.</p>
-<p><strong>Micro F1</strong> - this is a variant of the F1 measure, which is always calculated based on the formula</p>
-<p><br /><span class="math display">$$F1\, = \,\frac{2 \cdot TP}{2 \cdot TP + FN + FP}
-$$</span><br /></p>
-<p>In the case of Micro F1, the value of the F1 measure is calculated globally by counting the total number of true positives (TP), false negatives (FN) and false positives (FP) for all classes. For the "Micro F1" measure, individual classes are not considered, but the F1 measure is calculated on a global level, treating all classes as one. The "Micro F1" value is used, when we want to offset the impact of unbalanced classes on the F1 measure result. The "Micro F1" measure achieves the best value equal to 1 and the worst value equal to 0.</p>
-<p><strong>Macro F1</strong> - this is also the value of the F1 measure, which in this case is calculated as the F1 value for each class (label) separately, and then their unweighted arithmetic average is calculated. The "Macro F1" value takes into account the performance of the classifier for each class regardless of the size of that class. This means that each class has the same impact on the calculated F1 value, regardless of the number of instances in the class. The best value of this measure is 1, and the worst is 0.</p>
-<p><strong>Weighted F1 -</strong> in this case, the value of the F1 measure is calculated by a weighted arithmetic average of the F1 values for each class. In contrast to "Macro F1", the weights are assigned on the basis of the support for each class, i.e. the number of real examples belonging to each class. This calculation of the F1 measure allows inequalities in class sizes to be taken into account when calculating the overall performance of the classifier. The best value of this measure is 1, and the worst is 0.</p>
-<p><strong>Specificity</strong> - is a measure that determines the ability of a classifier to correctly identify negative cases. In other words, specificity measures the ability of a classifier to avoid FP (false positive) errors by identifying truly negative cases as negative. The best value for this measure is 1, and the worst is 0.</p>
-<p>Specificity is calculated as the ratio<span class="math inline">$\frac{\text{TN}}{TN + FP}$</span>.</p>
-<p><strong>Micro Gmean -</strong> this is a type of <strong>Gmean (geometric mean)</strong> measure, which is calculated as the root of the product of sensitivity for each class. This measure tries to maximize the accuracy for each class, while maintaining a balance between these accuracies. For binary classification, the Gmean measure is calculated as the square root of the product of sensitivity and specificity (sensitivity and specificity). However, for multi-class problems, it is the higher degree root of the product of sensitivity for each class. The best value is 1, and the worst is 0.</p>
-<p><strong>Micro Gmean</strong> calculates the value of the "geometric mean" measure (as described above), but globally by counting the total number of TP, TN, FP, FN. The best value is 1, and the worst value is 0.</p>
-<p><strong>Macro Gmean</strong> - is a type of Gmean measure (geometric mean)<strong>.</strong> Macro Gmean measure calculates the Gmean measure for each class separately, and the final result is the average of these results.</p>
-<p><strong>Weighted Gmean</strong> - in this case, the Gmean measure is determined separately for each class, and then a weighted average of these results is calculated. The weight is determined by the number of real examples belonging to each class. The best value is 1, and the worst is 0.</p>
-<p><strong>Micro Recall</strong> - this is a type of <strong>Recall</strong> measure, which is calculated based on the formula:<br />
-<span class="math inline">$Recall\, = \,\frac{\text{TP}}{TP + FN}$</span></p>
-<p>It determines the ability of the classifier to identify all positive cases relative to all true positive cases. The higher the recall value, the better the classifier performs in identifying all positive cases.</p>
-<p><strong>The Micro Recall</strong> value is calculated globally by counting the total number of true positives (TP) and false negatives (FN) for all classes. The best value is 1, and the worst is 0.</p>
-<p><strong>Recall macro</strong> - is calculated as the arithmetic average of Recall measures calculated separately for each class. The best value is 1, and the worst value is 0.</p>
-<p><strong>Weighted Recall</strong> - In this case, the Recall measure is determined separately for each class, and then a weighted average of these results is calculated. The weight is determined by the number of real examples belonging to each class. The best value is 1, and the worst is 0.</p>
-<p><img src="./images/media/image221.png" style="width:5.62946in;height:2.3703in" /></p>
-<p>Based on the results obtained on the "zoo" training set, it can be seen that the obtained rule model has very good quality - all indicators have values above 0.95.</p>
-<h4 id="predictive-ability-of-rules-metrics-for-regression"> Predictive ability of rules – metrics for regression</h4>
-<p>The following will describe all the indicators found in the " Capabilities of prediction for dataset " table for the regression problem.</p>
-<p><strong>MAE</strong> - The MAE (Mean Absolute Error) measures the average absolute error between forecasted values and actual values.</p>
-<p>MAE is calculated as the average of the absolute differences between predicted values (y<sub>i</sub> ) and actual values (x<sub>i</sub> ) for all observations (n) in the data set. It is calculated as:</p>
-<p><br /><span class="math display">$$MAE\, = \,\frac{1}{n}\sum_{i\, = \, 1}^{n}\left| y_{i} - \, x_{i} \right|$$</span><br /></p>
-<p>MAE measures the average of forecast error in original units, which makes it easy to understand and interpret. The smaller the MAE value, the better the fit of the regression model to the data, as this means less skewness between forecasts and actual values.</p>
-<p><strong>R<sup>2</sup></strong> - The R<sup>2</sup> measure (also called the coefficient of determination) describes how much of the variance in the values predicted by the model can be explained by the independent variables included in the model. This measure gives information about the fit of the model. The best value is 1 and indicates a perfect fit of the model to the data, i.e. that all variance in the target data is explained by the model. R<sup>2</sup> = 0 means that the model does not explain any variance in the target data, that is, the model does no better in predicting the data than the simple average of the target values. An R<sup>2</sup> value less than 0 means that the model is worse than the simple average of the target values. Formally, R<sup>2</sup> is calculated as 1 minus the ratio of the sum of squares of model errors (SSE - Sum of Squares Error) to the sum of squares of differences between the target values and their mean (SST - Total Sum of Squares). This can be represented by the formula:</p>
-<p><br /><span class="math display">$$R^{2} = 1 - \frac{\sum_{i = 1}^{n}\left( x_{i} - y_{i} \right)^{2}}{\sum_{i = 1}^{n}\left( x_{i} - \overline{x} \right)^{2}}$$</span><br /></p>
-<p>where <em>x<sub>i</sub></em> is the actual value of the i-th observation, <em>y<sub>i</sub></em> is the predicted value of the i-th observation, <span class="math inline">$\overline{x}$</span> is the mean value of the decision column, and <em>n is the</em> number of observations.</p>
-<p><strong>MAPE</strong> - The MAPE (Mean Absolute Percentage Error) measures the average percentage error between forecasted values and actual target values. MAPE is calculated as the average of the absolute values from the percentage differences between forecasted values (y<sub>i</sub> ) and actual values (x<sub>i</sub> ) for all observations (n) in a dataset:</p>
-<p><br /><span class="math display">$$MAPE\, = \,\frac{1}{n}\sum_{i = 1}^{n}\left| \frac{y_{\text{i }} - \, x_{i}}{x_{i}} \right|\, \times \, 100\%$$</span><br /></p>
-<p>MAPE measures the average percentage error between predicted and actual values, allowing the accuracy of model predictions to be assessed in a way that is easy to understand and interpret. The smaller the MAPE error value, the better. However, it is worth remembering that MAPE has its limitations, and the measure is sensitive to situations in which the actual target values are close to zero. In such cases, the MAPE measure can tend toward infinity which makes it impossible to interpret.</p>
-<p><strong>RMSE</strong> - The Root Mean Squared Error measures the average error between forecasted values and actual target values, expressed in the same units as the target values. RMSE is calculated as the square root of the average of the squares of the differences between the forecast values (y<sub>i</sub> ) and the actual values (x<sub>i</sub> ) for all observations (n) in the data set:</p>
-<p><br /><span class="math display">$$RMSE\, = \sqrt{\,\frac{1}{n}\sum_{i = 1}^{n}\left( y_{\text{i }} - \, x_{i} \right)^{2}}$$</span><br /></p>
-<p>The smaller the value of the RMSE, the better the fit of the regression model to the data, since this means a smaller deviation between predictions and actual values.</p>
-<p><strong>rMAE</strong> – TheRelative Mean Absolute Error metric measures the difference between actual values and those predicted by the model, but is more robust to outliers. The value of this indicator can be calculated as:</p>
-<p><br /><span class="math display">$$rMAE\, = \,\frac{\frac{1}{n}\sum_{i = 1}^{n}\left| x_{i} - y_{i} \right|}{\overline{x}}$$</span><br /></p>
-<p>where <em>n</em> is the number of observations in the dataset, <em>x<sub>i</sub></em> is the actual value for the i-th observation, <em>y<sub>i</sub></em> is the predicted value for the i-th observation, <span class="math inline">$\overline{x}$</span> is the average value of the actual values in the dataset.</p>
-<p>The lower the rMAE value, the better the regression model fits the data, and the difference between the predicted and actual values is smaller compared to the average value of the actual data. This means, that the model has a smaller relative error with respect to the actual values, which suggests a better quality of model fit.</p>
-<p><strong>rRMSE</strong> - The Relative Root Mean Squared Error measure is a modification of the classic Root Mean Squared Error (RMSE) measure, which normalizes the RMSE by the maximum value from the actual target values. It is a useful measure for comparing forecast errors in the context of their range. Formally, rRMSE is calculated as the ratio of RMSE to the difference between the maximum and minimum values in a data set:</p>
-<p><br /><span class="math display">$$rRMSE = \frac{\text{RMSE}}{x_{\max} - x_{\min}}$$</span><br /></p>
-<p>Where:</p>
-<ul>
-<li><p>RMSE is the root mean square error,</p></li>
-<li><p>x<sub>max</sub> is the maximum value in the dataset,</p></li>
-<li><p><em>x<sub>min</sub></em> is the minimum value in the dataset.</p></li>
-</ul>
-<p>The lower the rRMSE value, the better the fit of the model to the data, as this means less deviation between predictions and actual values in relation to the variability of the data.</p>
-<p><strong>Maximum error</strong> - determines the maximum prediction error relative to actual values.</p></td>
-</tr>
-</tbody>
-</table>
+**Balanced Accuracy** - Balanced accuracy in binary and multi-class classification problems is used to deal with unbalanced datasets. Instead of simply averaging the accuracy for all classes, balanced accuracy takes into account the percentage of correctly classified cases for each class. Ultimately, it is the average of these percentages for all classes, which allows for a more objective assessment of classifier performance in the presence of unbalanced data. The best value is 1, and the worst is 0.
+
+**Micro F1** - this is a variant of the F1 measure, which is always calculated based on the formula:
+
+$$
+F1 = \frac{2 \cdot TP}{2 \cdot TP + FN + FP}
+$$
+
+In the case of Micro F1, the value of the F1 measure is calculated globally by counting the total number of true positives (TP), false negatives (FN) and false positives (FP) for all classes. For the "Micro F1" measure, individual classes are not considered, but the F1 measure is calculated on a global level, treating all classes as one. The "Micro F1" value is used, when we want to offset the impact of unbalanced classes on the F1 measure result. The "Micro F1" measure achieves the best value equal to 1 and the worst value equal to 0.
+
+**Macro F1** - this is also the value of the F1 measure, which in this case is calculated as the F1 value for each class (label) separately, and then their unweighted arithmetic average is calculated. The "Macro F1" value takes into account the performance of the classifier for each class regardless of the size of that class. This means that each class has the same impact on the calculated F1 value, regardless of the number of instances in the class. The best value of this measure is 1, and the worst is 0.
+
+**Weighted F1** - in this case, the value of the F1 measure is calculated by a weighted arithmetic average of the F1 values for each class. In contrast to "Macro F1", the weights are assigned on the basis of the support for each class, i.e. the number of real examples belonging to each class. This calculation of the F1 measure allows inequalities in class sizes to be taken into account when calculating the overall performance of the classifier. The best value of this measure is 1, and the worst is 0.
+
+**Specificity** - is a measure that determines the ability of a classifier to correctly identify negative cases. In other words, specificity measures the ability of a classifier to avoid FP (false positive) errors by identifying truly negative cases as negative. The best value for this measure is 1, and the worst is 0.
+Specificity is calculated as the ratio:
+
+$$
+Spec = \frac{\text{TN}}{TN + FP}
+$$
+
+**Micro Gmean** - this is a type of **Gmean (geometric mean)** measure, which is calculated as the root of the product of sensitivity for each class. This measure tries to maximize the accuracy for each class, while maintaining a balance between these accuracies. For binary classification, the Gmean measure is calculated as the square root of the product of sensitivity and specificity (sensitivity and specificity). However, for multi-class problems, it is the higher degree root of the product of sensitivity for each class. The best value is 1, and the worst is 0.
+
+**Micro Gmean** - calculates the value of the "geometric mean" measure (as described above), but globally by counting the total number of TP, TN, FP, FN. The best value is 1, and the worst value is 0.
+
+**Macro Gmean** - is a type of Gmean measure (geometric mean). Macro Gmean measure calculates the Gmean measure for each class separately, and the final result is the average of these results.
+
+**Weighted Gmean** - in this case, the Gmean measure is determined separately for each class, and then a weighted average of these results is calculated. The weight is determined by the number of real examples belonging to each class. The best value is 1, and the worst is 0.
+
+**Micro Recall** - this is a type of **Recall** measure, which is calculated based on the formula:
+
+$$
+Recall = \frac{\text{TP}}{TP + FN}
+$$
+
+It determines the ability of the classifier to identify all positive cases relative to all true positive cases. The higher the recall value, the better the classifier performs in identifying all positive cases.
+The Micro Recall value is calculated globally by counting the total number of true positives (TP) and false negatives (FN) for all classes. The best value is 1, and the worst is 0.
+
+**Recall macro**- is calculated as the arithmetic average of Recall measures calculated separately for each class. The best value is 1, and the worst value is 0.
+
+**Weighted Recall** - In this case, the Recall measure is determined separately for each class, and then a weighted average of these results is calculated. The weight is determined by the number of real examples belonging to each class. The best value is 1, and the worst is 0.
+
+![Capabilities of prediction for dataset](./images/media/image221.png)
+
+Based on the results obtained on the "zoo" training set, it can be seen that the obtained rule model has very good quality - all indicators have values above 0.95.
+
+#### Predictive ability of rules – metrics for regression
+
+The following will describe all the indicators found in the "Capabilities of prediction for dataset" table for the regression problem.
+
+**MAE** - The MAE (Mean Absolute Error) measures the average absolute error between forecasted values and actual values.
+MAE is calculated as the average of the absolute differences between predicted values ($y_i$) and actual values ($x_i$) for all observations ($n$) in the data set. It is calculated as:
+
+$$
+MAE = \frac{1}{n}\sum_{i = 1}^{n}\left| y_{i} - x_{i} \right|
+$$
+
+MAE measures the average of forecast error in original units, which makes it easy to understand and interpret. The smaller the MAE value, the better the fit of the regression model to the data, as this means less skewness between forecasts and actual values.
+
+**R<sup>2</sup>** - The R<sup>2</sup> measure (also called the coefficient of determination) describes how much of the variance in the values predicted by the model can be explained by the independent variables included in the model. This measure gives information about the fit of the model. The best value is 1 and indicates a perfect fit of the model to the data, i.e. that all variance in the target data is explained by the model. R<sup>2</sup> = 0 means that the model does not explain any variance in the target data, that is, the model does no better in predicting the data than the simple average of the target values. An R<sup>2</sup> value less than 0 means that the model is worse than the simple average of the target values. Formally, R<sup>2</sup> is calculated as 1 minus the ratio of the sum of squares of model errors (SSE - Sum of Squares Error) to the sum of squares of differences between the target values and their mean (SST - Total Sum of Squares). This can be represented by the formula:
+
+$$
+R^{2} = 1 - \frac{
+\displaystyle\sum_{i = 1}^{n}\left( x_{i} - y_{i} \right)^{2}
+}
+{
+\displaystyle\sum_{i = 1}^{n}\left( x_{i} - \overline{x} \right)^{2}
+}
+$$
+
+where $x_i$ is the actual value of the i-th observation, $y_i$ is the predicted value of the i-th observation, $\overline{x}$ is the mean value of the decision column, and $n$ is the number of observations.
+
+**MAPE** - The MAPE (Mean Absolute Percentage Error) measures the average percentage error between forecasted values and actual target values. MAPE is calculated as the average of the absolute values from the percentage differences between forecasted values ($y_i$) and actual values ($x_i$) for all observations $n$ in a dataset:
+
+$$
+MAPE = \frac{1}{n}\sum_{i = 1}^{n}\left| \frac{y_{\text{i }} - x_{i}}{x_{i}} \right| \cdot 100\%
+$$
+
+MAPE measures the average percentage error between predicted and actual values, allowing the accuracy of model predictions to be assessed in a way that is easy to understand and interpret. The smaller the MAPE error value, the better. However, it is worth remembering that MAPE has its limitations, and the measure is sensitive to situations in which the actual target values are close to zero. In such cases, the MAPE measure can tend toward infinity which makes it impossible to interpret.
+
+**RMSE** - The Root Mean Squared Error measures the average error between forecasted values and actual target values, expressed in the same units as the target values. RMSE is calculated as the square root of the average of the squares of the differences between the forecast values ($y_i$) and the actual values ($x_i$) for all observations $n$ in the data set:
+
+$$
+RMSE = \sqrt{
+\frac{1}{n}\sum_{i = 1}^{n}\left( y_{i} - x_{i} \right)^{2}
+}
+$$
+
+The smaller the value of the RMSE, the better the fit of the regression model to the data, since this means a smaller deviation between predictions and actual values.
+
+**rMAE** – The Relative Mean Absolute Error metric measures the difference between actual values and those predicted by the model, but is more robust to outliers. The value of this indicator can be calculated as:
+
+$$
+rMAE = \frac{\frac{1}{n}\sum_{i = 1}^{n}\left| x_{i} - y_{i} \right|}{\overline{x}}
+$$
+
+where $n$ is the number of observations in the dataset, $x_i$ is the actual value for the i-th observation, $y_i$ is the predicted value for the i-th observation, $\overline{x}$ is the average value of the actual values in the dataset.
+
+The lower the rMAE value, the better the regression model fits the data, and the difference between the predicted and actual values is smaller compared to the average value of the actual data. This means, that the model has a smaller relative error with respect to the actual values, which suggests a better quality of model fit.
+
+**rRMSE** - The Relative Root Mean Squared Error measure is a modification of the classic Root Mean Squared Error (RMSE) measure, which normalizes the RMSE by the maximum value from the actual target values. It is a useful measure for comparing forecast errors in the context of their range. Formally, rRMSE is calculated as the ratio of RMSE to the difference between the maximum and minimum values in a data set:
+
+$$
+rRMSE = \frac{\text{RMSE}}{x_{\max} - x_{\min}}
+$$
+
+Where:
+
+* RMSE is the root mean square error,
+* $x_{max}$ is the maximum value in the dataset,
+* $x_{min}$ is the minimum value in the dataset.
+
+The lower the rRMSE value, the better the fit of the model to the data, as this means less deviation between predictions and actual values in relation to the variability of the data.
+
+**Maximum error** - determines the maximum prediction error relative to actual values.
 
 #### Predictive ability of rules – metrics for survival analysis
 
 A single indicator, the Integrated Brier Score (IBS), is determined for
 the survival analysis problem.
 
-**Integrated Brier Score (IBS) -** is a measure used in survival
+**Integrated Brier Score (IBS)** - is a measure used in survival
 analysis to assess the quality of a model's prediction of survival time.
 The Integrated Brier Score includes the entire survival curve in the
 analysis. Unlike the standard Brier Score, which calculates error at
@@ -313,13 +372,13 @@ i.e. the average effectiveness of rules in identifying examples that
 truly belong to the class the rule points to, relative to all examples
 that the rule assigns to the class. This parameter takes values from 0
 to 1, where 1 is the best value. For detailed information on precision,
-see section 1.10.1.
+see section [Description of the rule set](./10-Description-of-the-results-obtained#description-of-the-rule-set).
 
 **Average rule coverage** - describes the average value of the ratio of
 the number of examples correctly classified by the rule to all examples
 belonging to the class indicated in the conclusion of the rule. Coverage
 takes values from 0 to 1. The higher the value, the better. For detailed
-information on coverage, see section 1.10.1.
+information on coverage, see section [Description of the rule set](./10-Description-of-the-results-obtained#description-of-the-rule-set).
 
 **Rule precision** - refers to the effectiveness of a rule in
 identifying examples that truly belong to the class the rule points to,
@@ -382,7 +441,8 @@ values. The importance of attributes, on the other hand, are the sum of
 the validities of the conditions describing the same attribute. For a
 detailed description of calculating the validity of features and
 attributes, see the following documentation:
-[<span class="underline">https://rulexai.readthedocs.io/en/latest/\_static/theoretical\_basis\_description.pdf</span>](https://rulexai.readthedocs.io/en/latest/_static/theoretical_basis_description.pdf)
+
+[https://rulexai.readthedocs.io/en/latest/_static/theoretical_basis_description.pdf](https://rulexai.readthedocs.io/en/latest/_static/theoretical_basis_description.pdf)
 
 In the case of the regression problem and survival analysis, we also
 have information about the importance of conditions and features, but
@@ -390,7 +450,7 @@ without class division. An example is shown below:
 
 ![](./images/media/image225.png)
 
-The information contained in the " Condition and attribute importance"
+The information contained in the "Condition and attribute importance"
 section allows us to better understand which features of the examples
 and their values are most relevant to the final decision.
 
@@ -415,42 +475,89 @@ The evaluation of the semantic similarity of rules 𝑟𝑖, 𝑟𝑗 is based o
 the information contained in the contingency table. Below is an example
 of such a contingency table.
 
-|           |     | \[r_{j}\] |     |         |
-| --------- | --- | --------- | --- | ------- |
-|           |     | yes       | not | Σ       |
-| \[r_{i}\] | yes | a         | b   | a+b     |
-|           | not | c         | d   | c+d     |
-|           | Σ   | a+c       | b+d | a+b+c+d |
+<div class="tg-wrap">
+  <table style="width: 100%; border-collapse: collapse;">
+    <colgroup>
+      <col style="width: 20%;">
+      <col style="width: 20%;">
+      <col style="width: 20%;">
+      <col style="width: 20%;">
+      <col style="width: 20%;">
+    </colgroup>
+    <tbody>
+      <tr>
+        <td style="text-align: center;">&nbsp;</td>
+        <td style="text-align: center;">&nbsp;</td>
+        <td colspan="2" style="text-align: center;">$r_j$</td>
+        <td style="text-align: center;">&nbsp;</td>
+      </tr>
+      <tr>
+        <td style="text-align: center;">&nbsp;</td>
+        <td style="text-align: center;">&nbsp;</td>
+        <td style="text-align: center;">yes</td>
+        <td style="text-align: center;">not</td>
+        <td style="text-align: center;">Σ</td>
+      </tr>
+      <tr>
+        <td rowspan="2" style="text-align: center;">$r_i$</td>
+        <td style="text-align: center;">yes</td>
+        <td style="text-align: center;">a</td>
+        <td style="text-align: center;">b</td>
+        <td style="text-align: center;">a+b</td>
+      </tr>
+      <tr>
+        <td style="text-align: center;">not</td>
+        <td style="text-align: center;">c</td>
+        <td style="text-align: center;">d</td>
+        <td style="text-align: center;">c+d</td>
+      </tr>
+      <tr>
+        <td style="text-align: center;">&nbsp;</td>
+        <td style="text-align: center;">Σ</td>
+        <td style="text-align: center;">a+c</td>
+        <td style="text-align: center;">b+d</td>
+        <td style="text-align: center;">a+b+c+d</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
 
 When testing **semantic similarity**, training examples are taken into
 account, covered by the rules being compared. The meaning of the cells
-in the contingency table is then as follows: \(\text{a~}\) is the number
-of examples covered by both rules, \(\text{b~}\)is the number of
-examples covered by the rule \(r_{i}\) and not covered by the rule
-\(r_{j}\), \(\text{c~}\)is the number of examples covered by the rule
-\(r_{j}\) and not covered by the rule \(r_{i}\), finally \(\text{d~}\)is
+in the contingency table is then as follows: $a$ is the number
+of examples covered by both rules, $b$ is the number of
+examples covered by the rule $r_{i}$ and not covered by the rule
+$r_{j}$, $c$ is the number of examples covered by the rule
+$r_{j}$ and not covered by the rule $r_{i}$, finally $d$ is
 the number of examples not covered by any rule.
 
-In \[Tsumoto S., Hirano S.: Visualization of Rules\`s Similarity using
-Multidimensional Scaling. Proc. of the 3rd IEEE Int. Conference on Data
-Mining. IEEE, 2003, pp. 339÷346\] Tsumoto suggests using one of seven
+In _Tsumoto S., Hirano S.: Visualization of Rules\`s Similarity using_
+_Multidimensional Scaling. Proc. of the 3rd IEEE Int. Conference on Data_
+_Mining. IEEE, 2003, pp. 339÷346_, Tsumoto suggests using one of seven
 measures for this purpose. These measures include the Jaccard
 coefficient, the correlation coefficient and the Kulczynski’s measure.
 These measures are available for the user to choose from in the
 application when comparing a set of rules. Below are formulas describing
 the measures in question.
 
-Jaccard coefficient
+Jaccard coefficient:
 
-\[\text{si}m_{\text{Jaccard}}\left( r_{i},\, r_{j} \right)\, = \,\frac{a}{a + b + c}\]
+$$
+sim_{Jaccard}\left( r_{i}, r_{j} \right) = \frac{a}{a + b + c}
+$$
 
-Correlation coefficient
+Correlation coefficient:
 
-\[\text{si}m_{\text{Corr}}\left( r_{i},\, r_{j} \right)\, = \,\frac{ad\, - \, bc}{\sqrt{\left( a + b \right)\left( c + d \right)\left( a + c \right)\left( b + d \right)}}\]
+$$
+sim_{Corr}\left( r_{i}, r_{j} \right) = \frac{ad - bc}{\sqrt{\left( a + b \right)\left( c + d \right)\left( a + c \right)\left( b + d \right)}}
+$$
 
 Kulczynski’s measure
 
-\[\text{si}m_{\text{Kulcz}}\left( r_{i},\, r_{j} \right)\, = \frac{1}{2}\left( \frac{a}{a + b} + \frac{a}{a + c} \right)\]
+$$
+sim_{Kulcz}\left( r_{i}, r_{j} \right) = \frac{1}{2}\left( \frac{a}{a + b} + \frac{a}{a + c} \right)
+$$
 
 The study of **syntactic similarity** involves analyzing the
 construction of premises. It is calculated based on the formula for a
@@ -491,7 +598,7 @@ attributes, and the values of these attributes cover similar ranges.
 Once we have a rule-based model, we can check how the model performs in
 making predictions on the selected set. A typical situation is to train
 the model on the training set and then verify it on the test set. This
-is what the " Prediction summary " tab is for.
+is what the "Prediction summary" tab is for.
 
 In the case under consideration, we built a set of rules on the training
 set separated from the "zoo" set. The other examples formed our test
@@ -508,7 +615,7 @@ for the test set.
 
 The first statistical result is the prediction measures calculated on
 the selected set. For a description of the indicators presented, see
-1.10.2.
+section [Predictive ability for rules](10-Description-of-the-results-obtained#predictive-ability-for-rules).
 
 ![](./images/media/image231.png)
 
@@ -525,7 +632,7 @@ Another component of prediction statistics is the confusion matrix. This
 is a table used in classification problems that shows the number of
 correct and incorrect classifications for each class. In the confusion
 matrix, the rows correspond to the actual classes and the columns to the
-predicted classes. Each cell *(i, j)* of the matrix contains the number
+predicted classes. Each cell (*i*, *j*) of the matrix contains the number
 of cases that belong to class *i* and have been classified as class *j*.
 If all the values in the confusion matrix greater than 0 are on the
 diagonal of the matrix it means that all examples have been classified
@@ -599,7 +706,7 @@ identified out of all existing positive cases. It is the proportion of
 true positive cases divided by the sum of true positive and false
 negative cases. In short, the recall measure shows the model's ability
 to detect all existing positive cases. Recall is calculated as the ratio
-\(\frac{\text{TP}}{TP + FN}\). It takes values from 0 to 1. The larger
+$\frac{TP}{TP + FN}$. It takes values from 0 to 1. The larger
 the value, the better.
 
 **Specificity** - is a measure that determines the ability of a
@@ -607,16 +714,16 @@ classifier to correctly identify negative cases. In other words,
 specificity measures the ability of a classifier to avoid FP (false
 positive) errors by identifying truly negative cases as negative. The
 best value of this measure is 1, and the worst is 0. Specificity is
-calculated as the ratio \(\frac{\text{TN}}{TN + FP}\).
+calculated as the ratio $\frac{TN}{TN + FP}$.
 
 **F1\_score** - is the harmonic mean between precision and recall. This
 is particularly useful, when there is a need to balance between
 precision and recall, which can be important in different contexts, such
 as when the costs of false positive and false negative errors are
 different. The F1 measure is calculated based on the formula
-\(2 \cdot \frac{\Pr ecision \cdot Recall}{\Pr ecision + Recall}\), where
-Precision is \(\frac{\text{TP}}{TP + FP}\) and Recall is
-\(\frac{\text{TP}}{TP + FN}\). It takes values from 0 to 1. The higher
+$2 \cdot \frac{Precision \cdot Recall}{Precision + Recall}$, where
+Precision is $\frac{TP}{TP + FP}$ and Recall is
+$\frac{TP}{TP + FN}$. It takes values from 0 to 1. The higher
 the value, the better.
 
 **G\_mean** - also known as geometric mean, is a measure used in
@@ -624,7 +731,7 @@ evaluating the performance of models in classification tasks, especially
 for unbalanced data where there is a large difference between the number
 of positive and negative cases. The formula for G mean can be written as
 the square root of the product of recall and specificity:
-\(Gmean\, = \,\sqrt{recall\, \cdot \, specificity}\)
+$Gmean = \sqrt{recall \cdot specificity}$.
 
 It takes values from 0 to 1. The larger the value, the more balanced the
 model is, meaning that the model is equally effective in identifying
@@ -636,7 +743,9 @@ particularly useful for unbalanced classes, where the number of
 instances of one class is much greater than the number of instances of
 the other class. The formula for MCC can be written as:
 
-\(MCC\, = \,\frac{TP \cdot TN - FP \cdot FN}{\sqrt{\left( TP + FP \right)\left( TP + FN \right)\left( TN + FP \right)\left( TN + FN \right)}}\).
+$$
+MCC = \frac{TP \cdot TN - FP \cdot FN}{\sqrt{\left( TP + FP \right)\left( TP + FN \right)\left( TN + FP \right)\left( TN + FN \right)}}
+$$
 
 It takes values from -1 to 1. MCC takes into account all elements of the
 confusion matrix and provides a single value that reflects the quality
@@ -648,7 +757,7 @@ indicate no relationship.
 positive cases. PPV measures the ratio of the number of true positive
 cases (True Positives, TP) to the sum of true positive cases and false
 positive cases (False Positives, FP). It can be written using the
-following formula: \(PPV = \frac{\text{TP}}{TP + FP}\). When the PPV
+following formula: $$PPV = \frac{TP}{TP + FP}$. When the PPV
 value is high, it means that most of the cases that the model classifies
 as positive are actually positive. This value is particularly important
 in situations where false positives can have serious consequences, such
@@ -665,7 +774,7 @@ the better.
 effectiveness of a model in identifying negative cases. NPV measures the
 ratio of True Negatives (TN) to the sum of True Negatives and False
 Negatives (FN). It can be written using the following formula:
-\(NPV = \frac{\text{TN}}{TN + FN}\). When NPV is high, it means that
+$NPV = \frac{TN}{TN + FN}$. When NPV is high, it means that
 most of the cases that the model classifies as negative are actually
 negative. NPV is particularly important in situations where erroneous
 negative results can have serious consequences. As with positive
@@ -673,32 +782,36 @@ predictive value (PPV), it is worth noting that NPV can be distorted by
 class imbalance. It takes values from 0 to 1. The higher the value, the
 better.
 
-**LR\_plus (LR+)** - Likelihood Ratio Positive . A high value of LR+
+**LR\_plus (LR+)** - Likelihood Ratio Positive. A high value of LR+
 suggests that the model distinguishes well between positive and negative
 cases, which translates into the model's effectiveness in correctly
 classifying positive cases. This ratio can be calculated based on the
-formula: Recall/(1- Specificity). It takes values from 0 to infinity.
+formula: $\frac{Recall}{1 - Specificity}$. It takes values from 0 to infinity.
 
 **LR\_minus (LR-)** - Likelihood Ratio Negative. LR- is used to evaluate
 the model's ability to correctly identify negative cases. A lower value
 of LR- means that the model distinguishes well between negative and
-positive cases. This indicator can be calculated based on the formula:
-(1 - Recall) / Specificity. It takes values from 0 to infinity.
+positive cases. This indicator can be calculated based on the formula: $\frac{1 - Recall}{Specificity}$. It takes values from 0 to infinity.
 
 **Odd\_ratio (OR)** - in the context of binary classification is the
 ratio of the chances for a positive test result to the chances for a
 negative test result. It is a form of comparison of the ratio between
 true positive and true negative cases and false positive and false
 negative cases. It is calculated using the formula
-\(OR\, = \,\frac{TP \cdot TN}{FP \cdot FN}\). It takes values from 0 to
-infinity. OR tells us the ratio of the chances of an event occurring in
-two different groups or test results. OR greater than 1 means increased
-chances, while OR less than 1 means decreased chances.
+
+$$
+OR = \frac{TP \cdot TN}{FP \cdot FN}
+$$
+
+It takes values from 0 to infinity. OR tells us the ratio of the chances of an event occurring in
+two different groups or test results. OR greater than 1 means increased chances, while OR less than 1 means decreased chances.
 
 **Relative risk (RR)** - the indicator can be calculated based on the
 formula:
 
-\(RR\, = \,\frac{\left( \frac{\text{TP}}{TP + FP} \right)}{\left( \frac{\text{FN}}{FN + TN} \right)}\).
+$$
+RR = \frac{\left( \frac{TP}{TP + FP} \right)}{\left( \frac{FN}{FN + TN} \right)}
+$$
 
 In the case of binary classification models, it specifies the ratio of
 the proportion of positive cases among all cases that the model has
@@ -727,12 +840,12 @@ information about the quality of the prediction on the selected set.
 
 The table shows the values of measures describing the quality and
 effectiveness of prediction. For a description of these indicators, see
-1.10.2.2.
+[Predictive ability of rules – metrics for regression](10-Description-of-the-results-obtained#predictive-ability-of-rules--metrics-for-regression).
 
 For survival analysis, the "Predictive summary" tab gives the Integrated
 Brier Score (IBS) value calculated on the selected dataset. The
 description and interpretation of this indicator are given in section
-1.10.2.3.
+[Predictive ability of rules – metrics for survival analysis](10-Description-of-the-results-obtained#predictive-ability-of-rules--metrics-for-survival-analysis).
 
 ![](./images/media/image237.png)
 
