@@ -1,6 +1,6 @@
 ## Report generation
 
-The application focuses on rule models and this is its main purpose.
+The application focuses on rule-based models and this is its main purpose.
 However, in order to meet the expectations of users who may want to
 check other ML models on their data and draw other conclusions from the
 data, a report module has been prepared.
@@ -24,12 +24,12 @@ select the report he is interested in.
 
 ![](./images/media/image245.png)
 
-### " Explorative data analysis " report
+### "Explorative data analysis" report
 
 After selecting this report, a window will appear in which the user
 should enter the name of the report. The auto-generated name appears in
 the name entry field. For this type of report, the user does not need to
-set any parameters
+set any parameters.
 
 ![](./images/media/image246.png)
 
@@ -37,7 +37,7 @@ After clicking "Generate report", the current view will be closed and
 the view of active processes will open. The generated report will appear
 on the project tree in the "Reports" section.
 
-### "Knowlegde discovery " report
+### "Knowlegde discovery" report
 
 After selecting this report, a window will appear in which the user
 should enter the name of the report. The auto-generated name will appear
@@ -63,8 +63,6 @@ report generation parameters and select the ML models they want to be
 included in the report.
 
 ![](./images/media/image248.png)
-
-####
 
 Parameter changes and enabling/disabling individual ML models are
 optional and not required. These are options for advanced users.
