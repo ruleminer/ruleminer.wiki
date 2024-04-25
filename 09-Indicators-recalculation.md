@@ -41,7 +41,7 @@ changed - it dropped from 13 to 12, which coincides with the fact that
 one rule was removed from the rule set.
 
 It is also worth noting that after editing the rule set in the tab next
-to its name, an asterisk appeared [](./images/media/image217.png). This
+to its name, an asterisk appeared ![](https://github.com/ruleminer/ruleminer/assets/18016634/ef68a609-e89a-4334-93f1-ec3b8c7596b7). This
 means that the rule set has been edited and is not saved (recalculating
 the indicators does not cause them to be saved to the database). The
 process of saving the rule set is described in [12 Saving the rule set](./12-Saving-the-rule-set).
