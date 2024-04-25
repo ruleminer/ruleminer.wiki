@@ -22,6 +22,8 @@ The following columns are available in the **Rules** table:
     pool of already existing ones, and at the same time there is an
     option **+Create a new label,** that allows you to add new label),
 
+    ![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/4c0d4319-ab10-4c1b-80e0-7d6faa4d59d8)
+
   - **Active** - allows you to disable a rule, when recalculating the
     results the rule will then not be taken into account,
 
@@ -40,6 +42,8 @@ icon![](./images/media/image73.png) , located in the upper right corner
 of the window, the user can select the indicators describing the rule he
 wants to display in the list of rules.
 
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/ad2d7ee0-0fd1-48d6-8ec8-95aee57a5137)
+
 As the same windows are used to present rules for classification,
 regression and survival, the window appearance for each of the above
 types of analysis is presented below.
@@ -56,12 +60,16 @@ Parameters available for classification:
 The appearance of the **Rules** tab for regression, for an example set
 of rules:
 
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/bffff072-1e4d-4896-a9b7-5f7495f6c803)
+
 Parameters available for regression:
 
 ![](./images/media/image80.png)
 
 The appearance of the **Rules** tab for survival analysis, for an
 example set of rules:
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/b502f54b-1a4b-4c12-92f7-ccf4391b7fe2)
 
 Parameters available for survival analysis:
 
@@ -75,10 +83,12 @@ single rule.
 **Note**: Details of rule operations, indicators and their
 interpretation are placed in the following sections.
 
+![](https://github.com/ruleminer/ruleminer/assets/18016634/a2c829fc-2b49-4002-b2ae-44fc3b67f6d9)
+
 The user, by clicking on the "pencil" in the **Operations** column, is
 taken to the rule editor view, where they can remove conditions from the
 rule, add new ones, change values in the conditions, etc. as described
-in Section 1.8.3.
+in Section [Editing a rule](08-Editing-the-rule-set#editing-a-rule).
 
   - The appearance of the rule editing window for classification:
 
@@ -146,6 +156,10 @@ A context menu is also available for each rule:
     analysis, its selection displays the Kaplan-Meier plot.
 
 ![](./images/media/image93.png)
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/d08bdc9c-c967-464a-863e-4d2e1a813b29)
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/32a89dc5-0fb0-46c4-989b-67e184e1aae9)
 
 **Note:** In the list of rules, the user can use multiselection, that
 is, he can select more than one row. In this situation, the selected
@@ -269,7 +283,11 @@ Appearance of the tab for classification:
 
 Appearance of the tab for regression:
 
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/98fd7c26-8f9e-4fc1-a585-1a29ee1d35d2)
+
 Appearance of the tab for survival analysis:
+
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/1733ff68-41ab-408c-a804-009c0d38e347)
 
 A context menu is available for each rule:
 
@@ -285,11 +303,19 @@ A context menu is available for each rule:
   - **Survival curve plot** - option available only for survival
     analysis.
 
+![](https://github.com/ruleminer/ruleminer/assets/18016634/be3fc2f9-32e1-4fb0-8241-8cb7882c1a09)
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/cbc59086-a4db-4dde-b0e7-1ef55f5fa27c)
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/f739d428-d15a-46f0-b720-c8bfb56301a0)
+
 **Note:** In the list of rules, the user can use multiselection, that
 is, he can select more than one row. In this situation, the selected
 context menu option will take into account all selected rows.
 
 ![](./images/media/image118.png)
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/0331a3fb-5ad7-4455-8901-f86b42ffd0aa)
 
 #### Data oveview
 
@@ -325,11 +351,17 @@ The **Rules comparison** tab allows you to compare rules from different
 rule sets. This allows you to see if there are rules within rule sets
 that are similar by construction or examples that they cover.
 
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/f788d1ab-52d7-4bf9-9ad6-37498d4c17c6)
+
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/5d67efa1-dbb5-4e5a-8c1c-2851527fe92c)
+
 **Syntactic** similarity examines how similar the form of the rules is,
 that is, whether the rules consist of the same attributes, values, etc.
 Thus, the textual form of the rules is examined. **Semantic**
 similarity, on the other hand, examines whether the same examples from
 the data set satisfy the conditions of the rules in question.
+
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/e9afa248-1ee1-431e-9076-83d29b65cb8c)
 
 If you choose the **one-to-many** comparison type, you can compare one
 rule from the current ruleset with multiple rules from another ruleset.
@@ -344,9 +376,13 @@ comparison), the user can choose the measure that will be used to
 calculate the similarity. The exact formulas of the measures and the
 differences between them are described in the documentation.
 
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/a8edb172-3564-4c69-835b-4032116b9407)
+
 After pressing the **Select ruleset** button, which is located below the
 list of rules, a window is opened where the user can indicate the
 ruleset for comparison.
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/92a13739-b157-4fc2-9493-4f17d7907be4)
 
 In the next step, after pressing the **Compare sets** button, the
 contents of the next collection are displayed.
@@ -365,6 +401,10 @@ A context menu is available for each rule:
   - **Survival curve plot -** option available only for survival
     analysis, when selected, a plot is displayed.
 
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/3060f3ee-f3f0-4aa2-a449-8181077b8c65)
+
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/42739184-3c1c-4d84-93a6-1e9b43e4d1ba)
+
 **Note:** In the list of rules, the user can use multiselection, that
 is, he can select more than one row. In such a situation, the selected
 context menu option will take into account all selected rows.
@@ -376,6 +416,8 @@ after selecting a set, the user can recalculate the similarity. To do
 this, press the **Calculate similarity** button, after which the results
 are recalculated and presented in the **rules similarity** table of
 **the selected rules**.
+
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/deb2681a-7f8d-4a20-8337-5ff369426d24)
 
 ### Prediction tab
 
