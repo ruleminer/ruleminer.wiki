@@ -448,6 +448,8 @@ and interpretation of their results can be found in the documentation.
 
 **Prediction summary** tab for regression:
 
+![](https://github.com/ruleminer/ruleminer/assets/18016634/bf5dd446-4c27-4e04-bf5c-ee15b18920ce)
+
 **Prediction summary** tab for survival analysis:
 
 ![](./images/media/image143.png)
@@ -455,6 +457,8 @@ and interpretation of their results can be found in the documentation.
 **Note:** Cross-validation results are available only if the user
 selected the **k-fold cross-validation** option during rule generation.
 They are visible at the bottom of the **Prediction summary** tab:
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/9276a471-5450-42ad-8dd0-6cb782ec6277)
 
 #### Training/test data collection
 
@@ -482,7 +486,11 @@ about the accuracy of the model in recognizing specific categories.
 Details on the measures and interpretation of their results can be found
 later in the documentation.
 
-![](./images/media/image146.png) ![](./images/media/image147.png)
+![](./images/media/image146.png) 
+
+Summarise for a specific class:
+
+![](./images/media/image147.png)
 
 #### Cross-validation results
 
@@ -492,6 +500,8 @@ division of the set into a training set and a test set, resulting in the
 creation of a separate set of rules. The measure values presented are
 the average results for the rule-based models that were created during
 the cross-validation process.
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/03203a38-2580-4921-a953-eb1e46582cf9)
 
 ### Visualization tab
 
@@ -519,43 +529,39 @@ the conditions found in this rule, until it reaches the conclusion of
 the rule. Rules and conditions to be visible on the graph can be
 selected from the panel on the left side.
 
+![obraz](https://github.com/ruleminer/ruleminer/assets/18016634/d319ba16-117d-45c5-a331-466819d18ee3)
+
 The following information is displayed on the edges coming out of the
 condition, depending on the type of problem
 
 1.  classification - the number of examples that meet the given
     condition is displayed, divided into classes:  
-    ![Obraz zawierający tekst, Jaskrawoniebieski, niebieskie, Czcionka
-    Opis wygenerowany automatycznie](./images/media/image151.png)  
+    ![](./images/media/image151.png)  
 
     We can check the order of which classes are covered by the given
-    numbers in the legend: ![Obraz zawierający tekst, narzędzie,
-    algebra, design Opis wygenerowany
-    automatycznie](./images/media/image152.png)  
+    numbers in the legend: 
+    ![](./images/media/image152.png)  
 
     In this case, we see that the condition covers 344 examples from the
     class **no** and 126 examples from the class **yes.**
 
 2.  regression - the mean and standard deviation of the decision
-    variable of examples satisfying the given condition are displayed
-    :  
+    variable of examples satisfying the given condition are displayed:  
+    ![](./images/media/image153.png)
 
-    ![Obraz zawierający tekst, Jaskrawoniebieski, Czcionka, niebieskie
-    Opis wygenerowany automatycznie](./images/media/image153.png)
-
-This is an example for the boston-housing set``[<span class="underline">(</span>](https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset)https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset), and it means that for houses, where the number of rooms (RM) is less than 4, the price of housing is 5,300 (data from the 1990s) +-200.
+    This is an example for the boston-housing set [https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset](https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset), and it means that for houses, where the number of rooms (RM) is less than 4, the price of housing is $25,300 (data from the 1990s) +- $2200.
 
 3.  survival - in the case of survival analysis, the edges of the graph
     display the value, where the survival curve for examples covered by
     the condition falls below 0.5. If the survival curve does not fall
     below 0.5 then "inf" is displayed :
 
-![Obraz zawierający Jaskrawoniebieski, zrzut ekranu Opis wygenerowany automatycznie](./images/media/image154.png)
+    ![](./images/media/image154.png)
 
 The user can also select several conditions by clicking on them
 (conditions highlighted in orange):
 
-![Obraz zawierający diagram, zrzut ekranu, krąg Opis wygenerowany
-automatycznie](./images/media/image155.png)
+![](./images/media/image155.png)
 
 After selecting conditions, additional information about the combination
 of the selected conditions will appear above the graph, depending on the
@@ -572,9 +578,7 @@ problem:
     - "n" - the number of examples from the other classes covered by the
     concatenation of the marked conditions,  
     - "P" - number of all examples from a given class
-    ![Obraz zawierający
-    tekst, paragon, linia, Czcionka Opis wygenerowany
-    automatycznie](./images/media/image156.png)
+    ![](./images/media/image156.png)
 
 2.  regression
 
@@ -582,16 +586,15 @@ problem:
     the case of predicting house prices - how many houses are in which
     price ranges) and what the mean and standard deviation of the
     decision variable are for examples covered by concatenating
-    conditions. ![Obraz zawierający zrzut ekranu, diagram, tekst, Wykres
-    Opis wygenerowany automatycznie](./images/media/image157.png)
+    conditions. 
+    ![](./images/media/image157.png)
 
 3.  survival 
 
     This is the survival curve drawn for examples meeting a combination
     of these conditions against the survival curve drawn from all
     examples  
-    ![Obraz zawierający zrzut ekranu, tekst, linia, diagram Opis
-    wygenerowany automatycznie](./images/media/image158.png)
+    ![](./images/media/image158.png)
 
 #### Importance tab
 
@@ -732,6 +735,8 @@ case of regression) or survival curve (in the case of survival analysis)
 for the example based on rule-based model. This view can be useful when,
 for example, a doctor has a new patient and wants to see what class the
 algorithm assigns this patient to and what rules will cover it.
+
+![](https://github.com/ruleminer/ruleminer/assets/18016634/47f2e96e-5166-4e46-9a0e-a5e4d1da5220)
 
 Appearance of the tab for **regression**.
 
