@@ -19,6 +19,8 @@ RuleMiner allows users to create three types of reports. These are:
 To generate a report, right-click in the project tree on the dataset for
 which you want to generate a report:
 
+![](https://github.com/ruleminer/ruleminer/assets/18016634/45796898-262d-4c06-ac2e-b82d133c5e61)
+
 When this option is selected, a view will appear on which the user can
 select the report he is interested in.
 
