@@ -1,5 +1,10 @@
 # RuleMiner - user manual
 
+
+![RuleMiner_logo_full](https://github.com/ruleminer/ruleminer/assets/18016634/b261f711-a17e-4384-b671-a88f2c6c18a7)
+
+
+
 RuleMiner is an analytical tool that helps model data using rules. It
 easily allows users to create, test and evaluate the effectiveness of
 rules, even without programming knowledge. Thanks to RuleMiner's
