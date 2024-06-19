@@ -11,7 +11,8 @@ the application logo ![](./images/media/image2.png) , they will be
 redirected to the first application window, from where they can already
 add a new project or open the projects they had added.
 
-![](https://github.com/ruleminer/ruleminer/assets/18016634/8f78310e-6762-475e-bb6d-a69993906a25)
+![Start page of RuleMiner application.](https://github.com/ruleminer/ruleminer/assets/18016634/f549135d-d9fc-4ce1-a159-ad178896c75f)
+
 
 Then complete the fields:
 
@@ -29,5 +30,6 @@ application - all these steps are described in the next section.
 **Note:** You cannot change the destination of the project due to
 destination-specific parameters and functionalities.
 
-![](./images/media/image5.png)
+![New project window.](https://github.com/ruleminer/ruleminer/assets/18016634/cec26ec4-22ed-4aef-8b8a-bac3029d9ad7)
+
 
