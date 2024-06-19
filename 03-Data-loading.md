@@ -9,14 +9,15 @@ existing project using the Add **New Dataset** button, and then go
 through the same steps of the wizard - **Choose File, Data Format,
 Column Configuration** and **Dataset Information**.
 
-![](./images/media/image6.png)
+![Steps of adding a dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/b41392c5-123b-4ec5-97fc-613fa2decbd1)
+
 
 ### Step _Choose file_
 
 In the **Choose File** step, the user can either point to a data file or
 drag and drop a data file (dataset) using the drag\&drop mechanism.
 
-![](./images/media/image8.png)
+![File upload](https://github.com/ruleminer/ruleminer/assets/18016634/c28d38d8-e27b-4a28-b547-2a342c85510f)
 
 **Note**: the current version of the software only allows loading
 CSV files. If the user has only an XLSX file, then from MS Excel, use
@@ -24,9 +25,9 @@ the **File\> Save As** option, and from the list of available types,
 select the **UTF-8 (comma-separated) CSV file (\*.csv)** option.
 
 At the same time, note that in the case described above, the separator
-will be a semicolon.
+will be a comma.
 
-![](./images/media/image10.png)
+![Uploaded CSV file.](https://github.com/ruleminer/ruleminer/assets/18016634/280e9b70-391f-4802-8fd3-261bdc21d9e4)
 
 After pointing or dragging the file, press the **Next** button to move
 to the next wizard window.
@@ -38,16 +39,16 @@ regarding the data file to be loaded:
 
 1.  **Does the file have a header?** - a tag indicating whether column
     headers are placed in the first row of the file. If this option is
-    checked, then automatically the values from the first row will
-    become column names, if not, then the column names will be created
-    automatically as 0,1,..., N-1; where N is the number of columns.
+    checked, then automatically, the values from the first row will
+    become column names. If not, then the column names will be created
+    automatically as 0,1,..., N-1, where N is the number of columns.
 
 2.  **Choose encoding** - the code page of the file UTF-8.
 
 **Note**: It is required that the CSV file has UTF-8 encoding.
 
-3.  **Separator** - a character that separates consecutive columns, in
-    CSV files it is usually a comma or semicolon.
+3.  **Separator** - a character that separates consecutive columns in
+    CSV files. It is usually a comma or semicolon.
 
 4.  **Decimal value** - a character that separates values in
     floating-point numbers, such as 1.23 (then select a period ”.”) or
@@ -69,7 +70,7 @@ the collection and the header.
 After completing the required information, the user should press the
 **Next** button to proceed to the next wizard window.
 
-![](./images/media/image11.png)
+![Data format configuration window.](https://github.com/ruleminer/ruleminer/assets/18016634/9b995fdd-7f58-4713-ae70-c00432dd82e2)
 
 ### Step _Column configuration_
 
@@ -78,9 +79,9 @@ information regarding the loaded columns.
 
 The user can choose what type the preset column is:
 
-  - **Numeric** - dedicated to integers and floating-point numbers,
+  - **Numerical** - dedicated to integers and floating-point numbers,
 
-  - **Categorical** - dedicated to character and logical fields.
+  - **Nominal** - dedicated to character and logical fields.
 
 From the drop-down list, the user can select the **decision column**.
 
@@ -90,7 +91,7 @@ attribute.
 
 **Note:** Once the dataset has been loaded, the column type can no
 longer be changed. If you want to change the column type to a different
-one, you need to load the dataset again and set the appropriate type for
+one, you must load the dataset again and set the appropriate type for
 the indicated column in the Column Configuration step.
 
 By using the **Previous** button or selecting the previous step number
@@ -101,7 +102,7 @@ previous steps.
 After completing the required information, the user should press
 **Next** to proceed to the next window.
 
-![](./images/media/image12.png)
+![Column configuration window.](https://github.com/ruleminer/ruleminer/assets/18016634/5afbf597-92d3-4b9d-b076-534c4bfed2b9)
 
 ### Step _Dataset information_
 
@@ -110,32 +111,21 @@ the loaded dataset.
 
 On the window, the user must:
 
-  - fill the **Dataset Name** field,
+  - fill the **Dataset name** field,
 
-  - fill the **Dataset Description** field.
+  - fill the **Dataset description** field.
 
 By using the **Previous** button or selecting the previous step number
 in the progress bar, the user can go back to the previous step of the
 wizard. By selecting another number, one can go back to one of the
 previous steps.
 
-![](./images/media/image13.png)
+![Dataset information window](https://github.com/ruleminer/ruleminer/assets/18016634/425a38fd-0688-4ae7-ae6e-378124982887)
 
 After filling in the required information, in order to save the project
-together with the loaded collection or the collection itself, the user
+together with the loaded dataset or the dataset itself, the user
 should press the **Save** button.
 
-After pressing **Save,** an information about uploading the dataset
-appears along with a request not to close the browser tab, while after
-loading the data, the user is asked **if they want to open the
-dataset**.
+After pressing **Save**, the project with a dataset will be shown in the RuleMiner application.
 
-![](./images/media/image14.png)
-
-When the **Open** button is pressed, the **Dataset** tab is opened,
-otherwise (when the **Cancel** button is pressed) a blank page is
-displayed. If data was loaded into an existing project, previously
-opened tabs will be displayed.
-
-![](./images/media/image15.png)
-
+![New project and an uploaded dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/7bcfe8bf-96b2-48e8-8d14-eaaa03480cc4)
