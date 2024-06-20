@@ -2,7 +2,7 @@
 
 After selecting a dataset on the main window, the following tabs are visible in the dataset view:
 
-  - **Dataset** - a preview of **the dataset**,
+  - **Dataset** - a preview of the dataset,
   - **Dataset statistics** - view the statistics of a dataset,
   - **Charts** - correlation matrix, graph for numerical attributes and nominal attributes.
 
@@ -30,7 +30,7 @@ The user can enable sorting by one column by clicking on the header of the selec
 
 To use the filtering option, click the magnifying glass icon located below the column header. Depending on the type of column, different filtering options are available.
 
-![Filtering options for nominal column.](https://github.com/ruleminer/ruleminer/assets/18016634/19908a01-f2b7-4acb-a88f-f17e44f71fe6) 
+![Filtering options for nominal column.](https://github.com/ruleminer/ruleminer/assets/18016634/19908a01-f2b7-4acb-a88f-f17e44f71fe6)
 ![Filtering options for numerical column.](https://github.com/ruleminer/ruleminer/assets/18016634/9a37ea34-de99-4b43-b8fb-4bcf2a2d241e)
 
 In addition, the user can classify the selected row using the **Classify** option available from the context menu. After selecting this option, the user is taken to the **Classify** tab available within
@@ -128,4 +128,3 @@ The main features of the chart for nominal attributes are:
   - **Selection of relevant features**: Analyzing charts for nominal attributes can also help select appropriate modeling features. You can analyze which categories have the most significant impact on class membership or which categories have the greatest differences between classes.
 
 ![A graph for nominal attributes.](https://github.com/ruleminer/ruleminer/assets/18016634/661f25c2-456b-4554-a34e-fed37b36cc2c)
-

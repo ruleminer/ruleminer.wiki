@@ -4,7 +4,7 @@
 1. [Introduction](./01-Introduction)
 2. [Project premise](./02-Project-premise)
 3. [Data loading](./03-Data-loading)
-4. [View and analysis of the dataset](./04-View-analysis-of-the-dataset)
+4. [View and analysis of the dataset](./04-View-and-analysis-of-the-dataset)
 5. [Operations on a dataset](./05-Operations-on-a-dataset)
 6. [Rule generation](./06-Rule-generation)
 7. [Description of the tabs with the most important functionalities](./07-Description-of-the-tabs-with-the-most-important-functionalities)
