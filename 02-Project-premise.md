@@ -6,10 +6,7 @@ project.
 To add a project, press the **New project** button located on the first
 application window.
 
-**Note:** If the user is on any other application window, after pressing
-the application logo ![](./images/media/image2.png) , they will be
-redirected to the first application window, from where they can already
-add a new project or open the projects they had added.
+**Note:** If the user is on any other application window after pressing the application logo ![RuleMiner logo.](https://github.com/ruleminer/ruleminer/assets/18016634/4300f499-78f4-451a-a989-1c845dfe3e46), they will be redirected to the first application window, from where they can already add a new project or open the projects they had added.
 
 ![Start page of RuleMiner application.](https://github.com/ruleminer/ruleminer/assets/18016634/f549135d-d9fc-4ce1-a159-ad178896c75f)
 
