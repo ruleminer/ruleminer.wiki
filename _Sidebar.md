@@ -8,7 +8,7 @@
 5. [Operations on a dataset](./05-Operations-on-a-dataset)
 6. [Rule generation](./06-Rule-generation)
 7. [Description of the tabs with the most important functionalities](./07-Description-of-the-tabs-with-the-most-important-functionalities)
-8. [Editing the rule set](./08-Editing-the-ruleset)
+8. [Editing the ruleset](./08-Editing-the-ruleset)
 9. [Indicators recalculation](./09-Indicators-recalculation)
 10. [Description of the results obtained](./10-Description-of-the-results-obtained)
 11. [Downloading the results](./11-Downloading-the-results)
