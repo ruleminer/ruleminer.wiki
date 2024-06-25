@@ -79,7 +79,7 @@ The user, by clicking on the "pencil" in the **Operations** column, is taken to 
 
 By clicking on "garbage can" in the **Operations** column, the user can remove the selected rule from the ruleset.
 
-![Removing the rule window.](https://github.com/ruleminer/ruleminer/assets/18016634/e3071cf8-63f2-43f7-95dc-b30fed9bd2c4)
+![Removing the rule window.](https://github.com/ruleminer/ruleminer/assets/18016634/1711aa35-9836-44cf-bc19-2b29124af0ea)
 
 If the user wants to see how the ruleset behaves without a particular rule but does not yet want to remove it completely, he can disable the rule by unchecking the checkmark in the Active column.
 
@@ -92,12 +92,12 @@ Eventually, after modifying the ruleset, the results shown in the view are no lo
 rules have been added, existing rules have been modified, the activity of selected rules has been disabled) - so the results tables are grayed
 out and an orange button appears to refresh the results. After pressing the refresh button for the modified ruleset, the indicators will be recalculated.
 
-![Rules table.](https://github.com/ruleminer/ruleminer/assets/18016634/7ea1e4a4-2237-4ff6-8854-1f8b1324be63)
+![Rules table.](https://github.com/ruleminer/ruleminer/assets/18016634/44e517ea-7f51-4ed3-ad0c-c2a0e18ad8e5)
 
 In addition, in the list of rules, the user has the option to enable sorting by one or more columns by clicking on the header of the selected
 column and then holding Shift, selecting consecutive headers. To disable sorting, select **Clear Sorting**.
 
-![Rules table with sorting.](https://github.com/ruleminer/ruleminer/assets/18016634/bfa53621-03f9-4ba0-8bc5-4e9413a14ffe)
+![Rules table with sorting.](https://github.com/ruleminer/ruleminer/assets/18016634/201d49dc-8ee4-444c-8441-79e56fecf107)
 
 A context menu is also available for each rule:
 
@@ -121,7 +121,7 @@ A context menu is also available for each rule:
 
 **Note:** In the list of rules, the user can use multiselection; that is, he can select more than one row. In this situation, the selected context menu option will take into account all selected rows.
 
-![Histogram.](https://github.com/ruleminer/ruleminer/assets/18016634/e8044416-bd08-4d13-b1bd-409241e96489)
+![Histogram.](https://github.com/ruleminer/ruleminer/assets/18016634/c95eebb3-a812-411d-ab44-4b8a5b5fd652)
 
 ![Kaplan-Meier plot.](https://github.com/ruleminer/ruleminer/assets/18016634/24349d51-bf37-48e4-92b1-37b62194a9f4)
 
@@ -161,7 +161,7 @@ Section appearance for survival analysis:
 
 The indicators in this window inform the user about the quality and characteristics of the generated rules. In the tables you can find information regarding the number of rules, the average number of conditions, the average precision of the rule, the average coverage of the rule, among others. Detailed information on these metrics and their interpretation can be found later in the documentation.
 
-![Ruleset characteristics.](https://github.com/ruleminer/ruleminer/assets/18016634/0b622a3e-545a-45ee-a236-d0b8ae459ffd)
+![Ruleset characteristics.](https://github.com/ruleminer/ruleminer/assets/18016634/d490c4a5-cb53-441a-b59c-8b00ba9f0503)
 
 ### Rule coverage tab
 
@@ -219,9 +219,9 @@ A context menu is available for each rule:
 
 **Note:** In the list of rules, the user can use multiselection; that is, he can select more than one row. In this situation, the selected context menu option will take into account all selected rows.
 
-![Histogram.](https://github.com/ruleminer/ruleminer/assets/18016634/9e790d48-6c8c-4179-845f-2776c1b7a28e)
+![Histogram for two selected rules.](https://github.com/ruleminer/ruleminer/assets/18016634/f079a49f-ec7b-498d-9b85-07959684e593)
 
-![Kaplan-Meier plot.](https://github.com/ruleminer/ruleminer/assets/18016634/2691d0a9-a4ba-4d96-874f-bfc69eeb10cb)
+![Kaplan-Meier plot for two selected rules.](https://github.com/ruleminer/ruleminer/assets/18016634/e134b74e-5024-4663-8e91-3687ad0e0c3c)
 
 #### Data overview
 
@@ -323,15 +323,15 @@ The section shows the statistics of the forecasts created for the selected datas
 The confusion matrix, on the other hand, represents how many times the model has accurately classified the data, helping you understand how well it is doing in making predictions. By reading the values from the intersection of the rows and columns, you can see how many examples of a given class have been classified by the model into another category. When all instances are on the main diagonal of the confusion matrix, it
 means that the model is working perfectly, with no errors in classification.
 
-![Training data statistics.](https://github.com/ruleminer/ruleminer/assets/18016634/cf5cf1b1-678a-4e3a-a782-e8d90a37bd0a)
+![Training data statistics.](https://github.com/ruleminer/ruleminer/assets/18016634/24461fdb-93f5-4424-a2e4-eb1cd9fa70e6)
 
 ##### Specific classes, including tested negative and tested positive
 
 Summaries present classification statistics for specific classes in the context of other classes. The measures presented provide information about the accuracy of the model in recognizing specific categories. Details on the measures and interpretation of their results can be found later in the documentation.
 
-![Summarise for class "no".](https://github.com/ruleminer/ruleminer/assets/18016634/bed156bf-fa14-4ce6-9503-47b0ee3bdbc8)
+![Summarise for class "no".](https://github.com/ruleminer/ruleminer/assets/18016634/94241310-f0f7-4734-9def-527d99a5f4c7)
 
-![Summarise for class "yes".](https://github.com/ruleminer/ruleminer/assets/18016634/c5fed74c-b493-4dec-903e-1facf8bbaea6)
+![Summarise for class "yes".](https://github.com/ruleminer/ruleminer/assets/18016634/4ff26bf6-f1e6-42ca-9020-55ebc55509a0)
 
 #### Cross-validation results
 
@@ -358,21 +358,24 @@ This tab allows you to visualize the rules in the form of a graph. Each of the p
 The following information is displayed on the edges coming out of the condition, depending on the type of problem.
 
 1.  classification - the number of examples that meet the given condition is displayed, divided into classes:  
-![Graph node for classification rule.](https://github.com/ruleminer/ruleminer/assets/18016634/637222c8-bb24-49f0-a787-bd7a83e30e92)
 
-    We can check the order of which classes are covered by the given numbers in the legend: 
-![Legend.](https://github.com/ruleminer/ruleminer/assets/18016634/8909665e-8a26-4227-8fb1-508c9564dbcc)
+![Graph node for classification rule.](https://github.com/ruleminer/ruleminer/assets/18016634/ff41ed51-9b35-448e-9677-9d5c20ffe1b8)
 
-    In this case, we see that the condition covers 344 examples from the class **no** and 126 examples from the class **yes.**
+We can check the order of which classes are covered by the given numbers in the legend: 
+
+![Legend.](https://github.com/ruleminer/ruleminer/assets/18016634/f520747a-b7a0-47e8-b1c5-4168932f0245)
+
+In this case, we see that the condition covers 344 examples from the class **no** and 126 examples from the class **yes.**
 
 2.  regression - the mean and standard deviation of the decision variable of examples satisfying the given condition are displayed:  
-![Graph node for regression rule.](https://github.com/ruleminer/ruleminer/assets/18016634/e2b8dc39-a5d4-429b-85bc-672bf72a5fc4)
 
-    This is an example for the Boston-housing set [https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset](https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset), and it means that for houses, where the number of rooms (RM) is less than 4, the price of housing is $25,300 (data from the 1990s) +- $2200.
+![Graph node for regression rule.](https://github.com/ruleminer/ruleminer/assets/18016634/163a1eff-a5e4-481c-89f2-ba79f876567d)
+
+This is an example for the Boston-housing set [https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset](https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset), and it means that for houses, where the number of rooms (RM) is less than 4, the price of housing is $22,560 (data from the 1990s) +- $9,200.
 
 3.  survival - in the case of survival analysis, the edges of the graph display the value, where the survival curve for examples covered by the condition falls below 0.5. If the survival curve does not fall below 0.5, then "inf" is displayed :
 
-![Graph nodes for survival rule.](https://github.com/ruleminer/ruleminer/assets/18016634/0098d4c9-5c27-4c20-b99e-b63e4928f0dc)
+![Graph nodes for survival rule.](https://github.com/ruleminer/ruleminer/assets/18016634/76ef3435-32eb-4d7d-8f81-5d3b30d2858b)
 
 The user can also select several conditions by clicking on them (conditions highlighted in orange):
 
