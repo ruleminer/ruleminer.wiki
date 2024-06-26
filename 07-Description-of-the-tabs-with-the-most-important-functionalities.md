@@ -63,7 +63,7 @@ that is, to enable and disable rules using the Active tag and to edit a single r
 
 ![Edit rule option.](https://github.com/ruleminer/ruleminer/assets/18016634/a2c829fc-2b49-4002-b2ae-44fc3b67f6d9)
 
-The user, by clicking on the "pencil" in the **Operations** column, is taken to the rule editor view, where they can remove conditions from the rule, add new ones, change values in the conditions, etc. as described in Section [Editing a rule](08-Editing-the-rule-set#editing-a-rule).
+The user, by clicking on the "pencil" in the **Operations** column, is taken to the rule editor view, where they can remove conditions from the rule, add new ones, change values in the conditions, etc. as described in Section [Editing a rule](08-Editing-the-ruleset#editing-a-rule).
 
   - The appearance of the rule editing window for classification:
 
@@ -143,7 +143,7 @@ Metrics for survival analysis:
 
 #### Importance
 
-The importance of conditions and attributes tells which conditions/attributes are the most important in the rules, that is, which the user should pay attention to first. The higher the value, the more important the condition/attribute is. A detailed description of the determination of importance and interpretation of the results can be found in the section [Importance of features and attributes](10-Description-of-the-results-obtained#importance-of-features-and-attributes). In the case of classification, importance is determined for each class separately.
+The importance of conditions and attributes tells which conditions/attributes are the most important in the rules, that is, which the user should pay attention to first. The higher the value, the more important the condition/attribute is. A detailed description of the determination of importance and interpretation of the results can be found in the section [Importance of conditions and attributes](10-Description-of-the-results-obtained#importance-of-conditions-and-attributes). In the case of classification, importance is determined for each class separately.
 
 Section appearance for classification:
 
@@ -347,7 +347,9 @@ The visualization tab consists of 3 sub-pages described in the following section
 
 2.  Importance - a tab that visualizes the validity of the conditions and attributes of the ruleset (visualization of the table from the rules view described in section [Importance](07-Description-of-the-tabs-with-the-most-important-functionalities#importance)).
 
+<!--
 3.  3D visualization - enables visualization of rule indicators in 3D space. It is also possible to control the chart using voice or camera. This is an innovative functionality under development.
+-->
 
 #### Ruleset
 
@@ -438,7 +440,7 @@ The purpose of this tab is to introduce an innovative functionality, that allows
 
 ##### Rule indicator chart
 
-This section will display a chart of indicators. By pressing the "Select Indicators" button, it is possible to select the indicators to be visualized. The chart can be in 2D or 3D form, so the user can select 2 or 3 indicators. These indicators correspond to the indicators that are in the rule table and are described in detail, in section [Description of the ruleset](10-Description-of-the-results-obtained#description-of-the-rule-set).
+This section will display a chart of indicators. By pressing the "Select Indicators" button, it is possible to select the indicators to be visualized. The chart can be in 2D or 3D form, so the user can select 2 or 3 indicators. These indicators correspond to the indicators that are in the rule table and are described in detail, in section [Description of the ruleset](10-Description-of-the-results-obtained#description-of-the-ruleset).
 
 ![Chart for rule indicators.](https://github.com/ruleminer/ruleminer/assets/18016634/78fccb13-159e-4f85-b0e1-f13941032119)
 
