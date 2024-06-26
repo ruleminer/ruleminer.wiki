@@ -188,7 +188,7 @@ After clicking the "Add rule" button, an editor will be displayed where you can 
 
 ![Window for manual rule creation.](https://github.com/ruleminer/ruleminer/assets/18016634/4db32248-c67c-43e1-b89f-8f4522b5fbb4)
 
-In the table to the right, the user can see how many people who meet a given rule (p) belong to each class in relation to the entire dataset (P). Here, you can see that 141 women who traveled first class survived, while 4 did not. For a detailed description of rulemaking, see [chapter 8](08-Editing-the-rule-set).
+In the table to the right, the user can see how many people who meet a given rule (p) belong to each class in relation to the entire dataset (P). Here, you can see that 141 women who traveled first class survived, while 4 did not. For a detailed description of rulemaking, see [chapter 8](08-Editing-the-ruleset).
 
 After clicking the "Add rule" button, the rule will be added to the table:
 
