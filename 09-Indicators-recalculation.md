@@ -18,5 +18,5 @@ After clicking on it, the indicators are recalculated in the corresponding table
 
 In this case, you can see that after the recalculation, the statistic for the number of rules in the table "Characteristics of the ruleset" changed—it dropped from 10 to 9, which coincides with the fact that one rule was removed from the ruleset.
 
-It is also worth noting that after editing the ruleset in the tab next to its name, an asterisk appeared![Asterisk next to the name of a ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/ef68a609-e89a-4334-93f1-ec3b8c7596b7). This means that the ruleset has been edited and is not saved (recalculating the indicators does not cause them to be saved to the database). The process of saving the ruleset is described in [12 Saving the ruleset](./12-Saving-the-rule-set).
+It is also worth noting that after editing the ruleset in the tab next to its name, an asterisk appeared![Asterisk next to the name of a ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/ef68a609-e89a-4334-93f1-ec3b8c7596b7). This means that the ruleset has been edited and is not saved (recalculating the indicators does not cause them to be saved to the database). The process of saving the ruleset is described in [12 Saving the ruleset](12-Saving-the-ruleset).
 
