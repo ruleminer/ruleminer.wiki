@@ -258,9 +258,9 @@ It provides basic information about the rule model created, but not in terms of 
 rule, the more detailed the rule is and can be more difficult to interpret.
 
 **Average rule precision** - describes the average precision of rules, i.e. the average effectiveness of rules in identifying examples that truly belong to the class the rule points to, relative to all examples that the rule assigns to the class. This parameter takes values from 0
-to 1, where 1 is the best value. For detailed information on precision, see section [Description of the ruleset](./10-Description-of-the-results-obtained#description-of-the-rule-set).
+to 1, where 1 is the best value. For detailed information on precision, see section [Description of the ruleset](10-Description-of-the-results-obtained#description-of-the-ruleset).
 
-**Average rule coverage** - describes the average value of the ratio of the number of examples correctly classified by the rule to all examples belonging to the class indicated in the conclusion of the rule. Coverage takes values from 0 to 1. The higher the value, the better. For detailed information on coverage, see section [Description of the ruleset](./10-Description-of-the-results-obtained#description-of-the-rule-set).
+**Average rule coverage** - describes the average value of the ratio of the number of examples correctly classified by the rule to all examples belonging to the class indicated in the conclusion of the rule. Coverage takes values from 0 to 1. The higher the value, the better. For detailed information on coverage, see section [Description of the ruleset](10-Description-of-the-results-obtained#description-of-the-ruleset).
 
 **Rule precision** - refers to the effectiveness of a rule in identifying examples that truly belong to the class the rule points to, relative to all the examples the rule assigns to the class. Precision can take values from 0 to 1, where the higher value means the better precision of the rule.
 
