@@ -30,7 +30,7 @@ Let's look at the second rule in our collection. It points to the class "insect"
 
 For a regression problem, different indicators describing the rule are displayed next to each rule than in the case of classification.
 
-![A ruleset for a regression dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/4d57890f-766e-462f-8d30-3a956c2214e3)
+![A ruleset for a regression dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/c3a8f6ca-8be8-4707-935b-5a5e4a874f2b)
 
 In addition to the premise and conclusion of the rule, we get the following information.
 
@@ -48,7 +48,7 @@ In addition to the premise and conclusion of the rule, we get the following info
 
 An example of rules for a survival analysis problem can be seen below.
 
-![A ruleset for a survival dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/de84e3bb-779c-47c9-95ff-21bfef043577)
+![A ruleset for a survival dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/13ed9d7d-fb09-4818-888f-c3c856eef4cd)
 
 With each premise of the rule, we have the following information:
 
@@ -63,7 +63,7 @@ Survival probability means the probability of non-occurrence of the event define
 
 The next step in analyzing the results is to check the values in the "Prediction quality for the dataset" field. Here are the values of the prediction quality measures of the created ruleset. The metrics presented are adjusted depending on the type of study - they are different for classification, regression, and survival analysis. The values of the metrics are calculated based on the selected dataset.
 
-![Prediction quality for the dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/e6f8e8fa-343f-4931-885b-29a7315aa755)
+![Prediction quality for the dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/4a548623-04e9-4092-938e-c918a7798da5)
 
 #### Predictive ability of rules – metrics for classification
 
@@ -162,7 +162,8 @@ It determines the ability of the classifier to identify all positive cases relat
 
 **Weighted Recall** - In this case, the Recall measure is determined separately for each class, and then a weighted average of these results is calculated. The weight is determined by the number of real examples belonging to each class. The best value is 1, and the worst is 0.
 
-![Capabilities of prediction for dataset](./images/media/image221.png)
+![Capabilities of prediction for dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/785efa96-b2ff-49ac-af58-f0f225b7bb88)
+
 
 Based on the results obtained on the "zoo" training set, it can be seen that the obtained rule model has very good quality - all indicators have values above 0.95.
 
@@ -247,7 +248,7 @@ the survival analysis problem.
 
 Another part of the analysis of the resulting ruleset may be looking at a table with information on the characteristics of the ruleset.
 
-![](./images/media/image222.png)
+![Ruleset characteristics.](https://github.com/ruleminer/ruleminer/assets/18016634/f50ceb36-711d-4e9a-b3a6-60558a8e0291)
 
 It provides basic information about the rule model created, but not in terms of its predictive ability, but general characteristics. All indicators will be described below.
 
@@ -271,13 +272,13 @@ because it means a higher number of significant rules.
 
 **Total number of conditions** - the number of all conditions found in the ruleset. The higher the value, the more extensive the rule-base model is.
 
-### Importance of features and attributes
+### Importance of conditions and attributes
 
 The system allows us to track which conditions and attributes are most relevant in a set of rules.
 
 In the context of classification, we get information about which features and conditions are most important in recognizing each decision class. Let's look at the following example.
 
-![](./images/media/image223.png)
+![Importance of conditions and attributes.](https://github.com/ruleminer/ruleminer/assets/18016634/8a13f075-ffd2-4e8c-8809-630f468c25e4)
 
 In the first table, we have information about which conditions are most important for the correct classification of a class. For example, in the first column, we see the conditions needed to classify an animal as a bird. You can see that the only condition is feathers *= {True}*, that is, the information that the animal has feathers.
 
@@ -287,7 +288,7 @@ Next to each attribute and condition we also have information about its importan
 
 For the set "zoo" the values in both tables are the same. However, this is not the case in every instance. Let's look at the importance of the conditions and attributes for a set of rules that classifies whether a Titanic passenger survived the disaster or not.
 
-![](./images/media/image224.png)
+![Importance of conditions and attributes.](https://github.com/ruleminer/ruleminer/assets/18016634/815619dc-811e-4f5f-b807-2cebcb041c67)
 
 It can be noted that the importance of conditions can take negative values. The importance of attributes, on the other hand, is the sum of the validities of the conditions describing the same attribute. For a detailed description of calculating the validity of features and attributes, see the following documentation:
 
@@ -295,7 +296,7 @@ It can be noted that the importance of conditions can take negative values. The 
 
 In the case of the regression problem and survival analysis, we also have information about the importance of conditions and features, but without class division. An example is shown below:
 
-![](./images/media/image225.png)
+![Importance of conditions and attributes for regression.](https://github.com/ruleminer/ruleminer/assets/18016634/261d9d70-5663-4b89-b03b-02cd24a60c8d)
 
 The information contained in the "Condition importance" section allows us to better understand which features of the examples and their values are most relevant to the final decision.
 
@@ -303,7 +304,7 @@ The information contained in the "Condition importance" section allows us to bet
 
 Often in the course of research we obtain several different versions of models, for example, we run a rule algorithm with different parameter settings. In this case, it is useful to compare the two obtained sets of rules. The "Rule comparison" tab is used for this purpose.
 
-![](./images/media/image226.png)
+![Rule comparison view.](https://github.com/ruleminer/ruleminer/assets/18016634/736c075a-deb6-4567-a654-1ad4a633604d)
 
 Between the two rules, we can consider semantic and syntactic similarities. The type of comparison can be selected as the first option visible in the settings bar. Next, we can choose whether we want to compare one rule from our main ruleset to selected rules from a second set or whether we want to compare multiple rules from one set to multiple rules from a second set. The last setting is to select a comparison metric. These metrics will be described below.
 
@@ -387,15 +388,15 @@ Syntactic and semantic similarity takes values from 0 to 1, where a value of 1 m
 
 Now let's look at a comparison of rules from two sets of rules that were created on the set "zoo". We want to make a syntactic comparison, that is, the comparison of the similarity of conditions in the premise. We make a comparison of one rule of the form
 
-![](./images/media/image227.png)
+![Selected rule which will be compared with others.](./images/media/image227.png)
 
 to the selected two rules from the second set of rules.
 
-![](./images/media/image228.png)
+![Selected rules for comparison.](./images/media/image228.png)
 
 When you select "Calculate similarity," you get similarity results calculated using a symmetric measure of syntactic rule similarity.
 
-![](./images/media/image229.png)
+![Rule comparison results.](https://github.com/ruleminer/ruleminer/assets/18016634/913e03fc-d16b-4717-bc72-ec03ac881db6)
 
 With the results from this tab, we can compare the similarity of two sets of rules. If we get a high value for semantic comparison, it means that the rules could be used to classify similar examples. If a high value is obtained for the syntactic comparison, it will mean that the rules are similar in terms of structure, i.e., they contain similar attributes, and the values of these attributes cover similar ranges.
 
@@ -405,14 +406,15 @@ Once we have a rule-based model, we can check how the model performs in making p
 
 In the case under consideration, we built a set of rules on the training set separated from the "zoo" set. The other examples formed our test set. In the prediction statistics tab, we pointed to this set as the test dataset.
 
-![](./images/media/image230.png)
+![Prediction summary view.](https://github.com/ruleminer/ruleminer/assets/18016634/7537758c-4bdf-4369-9fe3-2ad1e032a6a5)
+
 
 On the left side of the tab we get the results of the prediction statistics for the training set, and on the right side the statistics of the predictions obtained on the test set. The contents of these sections are the same, so we will trace the results obtained to the statistics for the test set.
 
 The first statistical result is the prediction measures calculated on the selected set. For a description of the indicators presented, see
 section [Predictive ability for rules](10-Description-of-the-results-obtained#predictive-ability-for-rules).
 
-![](./images/media/image231.png)
+![Prediction summary metrics.](https://github.com/ruleminer/ruleminer/assets/18016634/23088feb-5941-46ae-9966-b25c12ea7da5)
 
 The first step may be to check whether the results of the measures obtained on the test set differ significantly from the results of the measures obtained on the training set. If, on the training set, we obtained a very high quality of prediction, and on the test set, it is significantly lower, this may indicate overtraining of the model. In the case of the "zoo" set under consideration, on the test set, the Balanced Accuracy measure is 0.74, and on the training set, it is 0.96. This is a noticeable difference that may catch our attention.
 
@@ -420,17 +422,18 @@ Another component of prediction statistics is the confusion matrix. This is a ta
 
 The confusion matrix allows a quick assessment of classifier performance by identifying which classes are correctly classified and which classes are more likely to lead to errors. It is an important tool in assessing the quality of a classification model. Below is the confusion matrix for the "zoo" test set.
 
-![](./images/media/image232.png)
+![Confusion matrix.](https://github.com/ruleminer/ruleminer/assets/18016634/ac7384b0-e7cb-4054-9978-e5efa110251b)
+
 
 We can see that most of the examples are on the diagonal of the matrix, that is, they were classified correctly. However, we can also see that 3 examples were incorrectly classified as a mammal. This situation occurred for one example from the insect class, one example from the invertebrate class and one example from the reptile class. The matrix helps us locate instances with wrong predictions and see the scale of model mispredictions.
 
 Then, we can analyze the quality of classification for each specific class.
 
-![](./images/media/image233.png)
+![Selection of a specific class for prediction summary.](./images/media/image233.png)
 
 Below is a classification example for the class "insect". In this section, we treat the problem as if it was a two-class problem: we have examples from the selected class (in our case, the class "insect") and all other examples (the class "other").
 
-![](./images/media/image234.png)
+![Prediction summary for a specific class.](https://github.com/ruleminer/ruleminer/assets/18016634/9a31308f-c145-4cd7-a6b0-b4973b875de2)
 
 In the first part of this summary, we have a table with the results of the prediction measures. Each of these measures will be described below.
 
@@ -493,16 +496,16 @@ The above indicators provide an in-depth look at how effective the classificatio
 
 The second part of the statistics for a specific class contains the confusion matrix for the selected class. As described above, we treat the problem as if it were a two-class problem: we have examples from the selected class (in our case, the "insect" class) and all other examples (the "other" class). We can check how many examples are correctly or incorrectly classified in the selected class "insect".
 
-![](./images/media/image235.png)
+![Confusion matrix for a specific class.](https://github.com/ruleminer/ruleminer/assets/18016634/d56f003a-5351-45c5-8052-df4e3c7c533b)
 
-For the regression problem, the "Prediction quality" tab also provides information about the quality of the prediction on the selected set.
+For the regression problem, the "Prediction summary" tab also provides information about the quality of the prediction on the selected set.
 
-![](./images/media/image236.png)
+![Prediction summary for a regression problem.](https://github.com/ruleminer/ruleminer/assets/18016634/0a9a7bf3-a49d-4a2e-938b-9a2aa4542fda)
 
 The table shows the values of measures describing the quality and effectiveness of prediction. For a description of these indicators, see
 [Predictive ability of rules – metrics for regression](10-Description-of-the-results-obtained#predictive-ability-of-rules--metrics-for-regression).
 
 For survival analysis, the "Predictive quality" tab gives the Integrated Brier Score (IBS) value calculated on the selected dataset. The description and interpretation of this indicator are given in section [Predictive ability of rules – metrics for survival analysis](10-Description-of-the-results-obtained#predictive-ability-of-rules--metrics-for-survival-analysis).
 
-![](./images/media/image237.png)
+![Prediction summary for a survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/aae7de3c-3457-4c5b-8130-ade4048d350a)
 
