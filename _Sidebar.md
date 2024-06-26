@@ -12,5 +12,5 @@
 9. [Indicators recalculation](./09-Indicators-recalculation)
 10. [Description of the results obtained](./10-Description-of-the-results-obtained)
 11. [Downloading the results](./11-Downloading-the-results)
-12. [Saving the rule set](./12-Saving-the-rule-set)
+12. [Saving the ruleset](./12-Saving-the-ruleset)
 13. [Report generation](./13-Report-generation)
