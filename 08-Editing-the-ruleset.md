@@ -4,7 +4,7 @@ An important part of working with the system is the ability of modifying created
 
 ### Creating a new rule
 
-The user can create a new rule, when manually generating a set of rules (see section [Manual rule creation](https://github.com/ruleminer/ruleminer/wiki/06-Rule-generation#manual-ruleset-creation)) or add a new rule to an existing ruleset. This can be achieved by clicking under the rules table on the "+ Add rules" button.
+The user can create a new rule, when manually generating a set of rules (see section [Manual rule creation](06-Rule-generation#manual-rule-creation)) or add a new rule to an existing ruleset. This can be achieved by clicking under the rules table on the "+ Add rules" button.
 
 ![Add rules button.](https://github.com/ruleminer/ruleminer/assets/18016634/ead60e96-08db-4ef7-b15b-0719d4e25a0f)
 
@@ -38,7 +38,7 @@ After clicking the "Add rule" button, the rule will be added to the table:
 
 ![Added rule.](./images/media/image188.png)
 
-You can add several rules at the same time or select rules from an existing ruleset as described in the section [Adding a rule from another set](https://github.com/ruleminer/ruleminer/wiki/08-Editing-the-rule-set#adding-a-rule-from-another-set). After clicking the "Add rules" button, all rules (in this case, the rule IF sex = {male} AND pclass = {3rd} THEN class = no) will be added to the ruleset:
+You can add several rules at the same time or select rules from an existing ruleset as described in the section [Adding a rule from another set](08-Editing-the-ruleset#adding-a-rule-from-another-set). After clicking the "Add rules" button, all rules (in this case, the rule IF sex = {male} AND pclass = {3rd} THEN class = no) will be added to the ruleset:
 
 ![List of rules with added rule.](./images/media/image189.png)
 
@@ -113,11 +113,11 @@ After:
 
 ![Indicators of a ruleset with selected active rules.](https://github.com/ruleminer/ruleminer/assets/18016634/718bb659-761e-4777-9d98-e3f3fe8d2aa8)
 
-The ability to disable rule gives you the ability to see how a ruleset will behave without the rules in question, without having to delete or lose them. You can restore the activity of a rule at any time. Note that if you save the ruleset (which is described in detail in section [12 Saving the ruleset](https://github.com/ruleminer/ruleminer/wiki/12-Saving-the-rule-set)) only active rules are saved.
+The ability to disable rule gives you the ability to see how a ruleset will behave without the rules in question, without having to delete or lose them. You can restore the activity of a rule at any time. Note that if you save the ruleset (which is described in detail in section [12 Saving the ruleset](12-Saving-the-ruleset)) only active rules are saved.
 
 ### Moving rules between rulesets
 
-The system also has the ability to move rules between rulesets. This functionality is similar to the functionality of adding rules from another ruleset described in the section [Moving rules between rulesets](https://github.com/ruleminer/ruleminer/wiki/08-Editing-the-rule-set#adding-a-rule-from-another-set), but can make your work easier.
+The system also has the ability to move rules between rulesets. This functionality is similar to the functionality of adding rules from another ruleset described in the section [Moving rules between rulesets](08-Editing-the-ruleset#moving-rules-between-rulesets), but can make your work easier.
 
 This functionality can be useful, for example, when the user wants to create one set of rules from the best rules from different sets.
 
