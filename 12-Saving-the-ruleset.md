@@ -1,6 +1,6 @@
 ## Saving the ruleset
 
-As described in chapter [08 Editing the ruleset](../08-Editing-the-ruleset), it is possible to edit a set of rules. Changes made by the user are not continuously saved and inserted into the database. If a user edits a ruleset and does not save it, it will be edited only on the user’s computer. Edited rulesets that have not yet been saved in the database are marked with an asterisk ![Asterisk next to the ruleset name.](./images/media/image217.png).
+As described in chapter [08 Editing the ruleset](08-Editing-the-ruleset), it is possible to edit a set of rules. Changes made by the user are not continuously saved and inserted into the database. If a user edits a ruleset and does not save it, it will be edited only on the user’s computer. Edited rulesets that have not yet been saved in the database are marked with an asterisk ![Asterisk next to the ruleset name.](./images/media/image217.png).
 
 The user's work with the system should look like this: they work with the ruleset by changing the form of rules, adding rules, deleting rules,
 etc., and recalculating the indicators on an ongoing basis. When they reach a satisfactory result, they should click the icon![Saving icon.](./images/media/image242.png). Then, the ruleset will be saved and can be returned from any computer. If the user finds that the changes made are not satisfactory in their opinion, they can close the given tab of the ruleset without saving. When they reopen it, the last saved version of the ruleset will be displayed.
