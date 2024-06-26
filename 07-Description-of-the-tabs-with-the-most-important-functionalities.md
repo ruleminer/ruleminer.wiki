@@ -429,6 +429,7 @@ In the case of classifications, it is also possible to choose for which classes 
 
 ![Importnace for classes.](https://github.com/ruleminer/ruleminer/assets/18016634/0395dd0a-a38b-410b-bc1e-7a6670bfb474)
 
+<!--
 #### 3D visualization tab
 
 The purpose of this tab is to introduce an innovative functionality, that allows the user to control the application using voice and gestures. In the first phase, the user can control a 3D or 2D chart. Such control will enable the user to more easily view of the chart and draw conclusions from it. The following sections describe each section of this tab.
@@ -480,6 +481,8 @@ A given command will be active until another command is spoken or pressed. You c
 
 Under the Command List, the recognized text and the confidence with which it was identified will be displayed. 
 In the case of a 2D chart, the "Z" button is disabled, and if the recognized word is "Z", a message will be displayed that "The 2D chart cannot be rotated around the Z axis."
+
+--> 
 
 ### Explain decisions tab
 
