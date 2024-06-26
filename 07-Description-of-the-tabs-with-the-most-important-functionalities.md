@@ -379,7 +379,8 @@ This is an example for the Boston-housing set [https://www.kaggle.com/code/prasa
 
 The user can also select several conditions by clicking on them (conditions highlighted in orange):
 
-![Selected nodes of a graph.](https://github.com/ruleminer/ruleminer/assets/18016634/5907a102-485e-4d2e-94b5-6d24faa1246c)
+![Selected nodes of a graph.](https://github.com/ruleminer/ruleminer/assets/18016634/5b5800a0-08f1-4310-a5bf-856fa8330ae2)
+
 
 After selecting conditions, additional information about the combination of the selected conditions will appear above the graph, depending on the problem:
 
@@ -389,18 +390,22 @@ After selecting conditions, additional information about the combination of the 
 
     - "p" - the number of examples from a given class covered by the concatenation of the marked conditions,  
     - "n" - the number of examples from the other classes covered by the concatenation of the marked conditions,  
-    - "P" - number of all examples from a given class ![A table with class coverage metrics.](https://github.com/ruleminer/ruleminer/assets/18016634/4835c5e7-ce95-48f3-8703-73f808c519cf)
+    - "P" - number of all examples from a given class 
+
+![A table with class coverage metrics.](https://github.com/ruleminer/ruleminer/assets/18016634/d303caed-41ab-444b-bc97-e7e8f45196fd)
 
 2.  regression
 
-    A table showing the distribution of the decision variable (e.g., in the case of predicting house prices - how many houses are in which
-    price ranges) and what the mean and standard deviation of the decision variable are for examples covered by concatenating
-    conditions. ![The distribution of the decision variable for regression ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/378fbd34-ca27-471f-a519-2521b9f250e3)
+    A table showing the distribution of the decision variable (e.g., in the case of predicting house prices - how many houses are in which price ranges) and what the mean and standard deviation of the decision variable are for examples covered by concatenating conditions. 
+
+![The distribution of the decision variable for regression ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/4dccfd78-d13a-4bb5-89af-4ec16c7885fe)
+
 
 3.  survival 
 
-    This is the survival curve drawn for examples meeting a combination of these conditions against the survival curve drawn from all
-    examples ![Survival curve for examples meeting a combination of conditions.](https://github.com/ruleminer/ruleminer/assets/18016634/9b2837e2-51fe-4dd3-a368-1631b4afb6a5)
+    This is the survival curve drawn for examples meeting a combination of these conditions against the survival curve drawn from all examples 
+
+![Survival curve for examples meeting a combination of conditions.](https://github.com/ruleminer/ruleminer/assets/18016634/d9105cdc-0e20-4e88-9d6c-411bf7b65ab5)
 
 #### Importance tab
 
@@ -408,21 +413,21 @@ On this tab you can visually see the importance of conditions and attributes. Th
 
 At the top of the tab, it is possible to choose whether you want to see the importance of attributes or conditions:
 
-![Selection of importance for attributes or for conditions.](https://github.com/ruleminer/ruleminer/assets/18016634/3a4e8c0c-6662-436a-840e-47678c20f161)
+![Selection of importance for attributes or for conditions.](https://github.com/ruleminer/ruleminer/assets/18016634/65b0161c-a26e-4325-8a15-197b73db6683)
 
 The importance of the conditions/attributes is displayed on the chart:
 
-![A chart of importance.](https://github.com/ruleminer/ruleminer/assets/18016634/d312337b-dfae-4b73-af5d-8068a5cd4023)
+![A chart of importance.](https://github.com/ruleminer/ruleminer/assets/18016634/ec6d8519-f2cd-47c2-a846-9d6595dc78b5)
 
 Attribute/condition names are on the Y axis, while importance values are on the X axis. The further to the right the importance bar goes, the more important the given condition/attribute is.
 
 On the left side, you can choose how many of the most important conditions/attributes should be visible on the chart:
 
-![A chart of importance with a limited number of displayed attributes/conditions.](https://github.com/ruleminer/ruleminer/assets/18016634/a40459b0-c580-472c-8991-422d2b74e90e)
+![A chart of importance with a limited number of displayed attributes.](https://github.com/ruleminer/ruleminer/assets/18016634/e5bb910c-0886-4ae8-85df-d4712a178e26)
 
-In the case of classifications, it is also possible to choose for which classes the charts are to be drawn since in the case of classifications, validity is counted within a class:
+In the case of classifications, it is also possible to choose for which classes the charts are to be drawn since, in the case of classifications, validity is counted within a class:
 
-![Importnace for classes.](https://github.com/ruleminer/ruleminer/assets/18016634/d8337bc8-74b6-4a76-88c8-a255d8098f4c)
+![Importnace for classes.](https://github.com/ruleminer/ruleminer/assets/18016634/0395dd0a-a38b-410b-bc1e-7a6670bfb474)
 
 #### 3D visualization tab
 
