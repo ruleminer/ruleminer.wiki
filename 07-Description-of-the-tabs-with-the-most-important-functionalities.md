@@ -175,7 +175,11 @@ In the Rules table, the user can see the set of rules. The set of rules displaye
 
   - **Active** - a column showing which rules are active, that is, are taken into account when counting indicators. It is the same as the Active column found in the table on the Rules view, and if a rule is unchecked there, it should also be visible as marked here. On this view, the user will not be able to edit this column.
 
-  - **Filter dataset** - in this column the user can select which rules he wants to filter the dataset with. If he selects, for example, the first rule, only rows, that meet the conditions of this rule will appear in the table below containing the dataset. The user can select any number of rules here. If he selects nothing then the entire set will be shown.
+  - **Filter dataset** - in this column the user can select which rules he wants to filter the dataset with. If he selects, for example, the first rule, only rows, that meet the conditions of this rule will appear in the table below containing the dataset. The user can select any number of rules here. If he selects nothing then the entire set will be shown. The user can also select several rules. Depending on the option selected in the Data Overview section:
+
+  ![](TODO_image)
+
+  In the table, examples that meet any of the selected rules or all selected rules will appear.
 
   - **Show coverage** - in this column the user can select which rules should be visible in the table on the left in the **Data overview** section. The user can select up to 20 rules here.
 
@@ -296,6 +300,10 @@ For each line, there is a context menu containing an **Explain Example** option,
 
 ![Explain decisions tab.](https://github.com/ruleminer/ruleminer/assets/18016634/95ddf8b6-fbef-47b0-a78f-3c5785d0d2b7)
 
+In the Prediction section for external/temporary datasets provided by the user, you can upload a dataset from the computer and make predictions for it. This process is described in detail in chapter TODO.
+
+![](TODO_image)
+
 ### Prediction quality tab
 
 The section shows the statistics of the forecasts created for the training set and the test set. The tables contain the values of the quality measures of the forecasts that were obtained. Details on the measures and interpretation of their results can be found in the documentation.
@@ -363,7 +371,7 @@ The following information is displayed on the edges coming out of the condition,
 
 ![Graph node for classification rule.](https://github.com/ruleminer/ruleminer/assets/18016634/ff41ed51-9b35-448e-9677-9d5c20ffe1b8)
 
-We can check the order of which classes are covered by the given numbers in the legend: 
+We can check the order of which classes are covered by the given numbers in the legend:
 
 ![Legend.](https://github.com/ruleminer/ruleminer/assets/18016634/f520747a-b7a0-47e8-b1c5-4168932f0245)
 
@@ -392,20 +400,20 @@ After selecting conditions, additional information about the combination of the 
 
     - "p" - the number of examples from a given class covered by the concatenation of the marked conditions,  
     - "n" - the number of examples from the other classes covered by the concatenation of the marked conditions,  
-    - "P" - number of all examples from a given class 
+    - "P" - number of all examples from a given class
 
 ![A table with class coverage metrics.](https://github.com/ruleminer/ruleminer/assets/18016634/d303caed-41ab-444b-bc97-e7e8f45196fd)
 
 2.  regression
 
-    A table showing the distribution of the decision variable (e.g., in the case of predicting house prices - how many houses are in which price ranges) and what the mean and standard deviation of the decision variable are for examples covered by concatenating conditions. 
+    A table showing the distribution of the decision variable (e.g., in the case of predicting house prices - how many houses are in which price ranges) and what the mean and standard deviation of the decision variable are for examples covered by concatenating conditions.
 
 ![The distribution of the decision variable for regression ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/4dccfd78-d13a-4bb5-89af-4ec16c7885fe)
 
 
-3.  survival 
+3.  survival
 
-    This is the survival curve drawn for examples meeting a combination of these conditions against the survival curve drawn from all examples 
+    This is the survival curve drawn for examples meeting a combination of these conditions against the survival curve drawn from all examples
 
 ![Survival curve for examples meeting a combination of conditions.](https://github.com/ruleminer/ruleminer/assets/18016634/d9105cdc-0e20-4e88-9d6c-411bf7b65ab5)
 
@@ -448,7 +456,7 @@ This section will display a chart of indicators. By pressing the "Select Indicat
 
 ##### Controlling the chart with gestures
 
-In this section, when the camera is turned on (the button in the upper right corner of the section), a real-time image will be displayed from the camera along with the recognized gestures. When you press the button, the camera will be activated, and the gesture recognition process will start. If you have previously activated the application (chart) control by voice or button, it will be automatically disabled. If a new indicator is selected from the list or a selected indicator is removed during gesture recognition, the prediction will end. 
+In this section, when the camera is turned on (the button in the upper right corner of the section), a real-time image will be displayed from the camera along with the recognized gestures. When you press the button, the camera will be activated, and the gesture recognition process will start. If you have previously activated the application (chart) control by voice or button, it will be automatically disabled. If a new indicator is selected from the list or a selected indicator is removed during gesture recognition, the prediction will end.
 
 ![Window of chart control using gestures.](https://github.com/ruleminer/ruleminer/assets/18016634/8cdb9593-bbee-4de8-971f-8cc154f8fbdc)
 
@@ -481,10 +489,10 @@ When the "Turn microphone on" button is clicked, speech recognition will start. 
 
 A given command will be active until another command is spoken or pressed. You can also click "Turn off prediction", then the execution of the given command will stop and speech recognition will end. If a new indicator is selected from the list or a selected indicator is removed during speech recognition, the process will end. This also applies to the buttons.
 
-Under the Command List, the recognized text and the confidence with which it was identified will be displayed. 
+Under the Command List, the recognized text and the confidence with which it was identified will be displayed.
 In the case of a 2D chart, the "Z" button is disabled, and if the recognized word is "Z", a message will be displayed that "The 2D chart cannot be rotated around the Z axis."
 
---> 
+-->
 
 ### Explain decisions tab
 
@@ -521,4 +529,3 @@ The **Description** tab provides some basic information about the ruleset:
 ![Description tab.](https://github.com/ruleminer/ruleminer/assets/18016634/840593ac-6700-4a62-94ed-d73b4ea1ff82)
 
 The user can change the name and description of the ruleset, and approve the changes by pressing the **Save** button.
-

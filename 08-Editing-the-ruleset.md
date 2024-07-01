@@ -34,6 +34,12 @@ Created rule:
 
 In the table to the right, the user can see how many people who meet a given rule (p) belong to each class in relation to the entire dataset (P). Here you can see that 422 men, who travelled in third class, did not survive, and only 88 survived.
 
+In addition, on the right side of the editor you can see metrics evaluating the rule's quality. These are the same metrics that are currently selected and visible in the rules table on the Rules tab. When a condition is added or edited, an indication of how much the value of the metric has improved (green) or worsened (red) will appear next to the value of the metrics.
+
+During rule creation, the user can also undo or redo the editing using the arrows.
+
+![Undo and redo icons.](TODO image)
+
 After clicking the "Add rule" button, the rule will be added to the table:
 
 ![Added rule.](./images/media/image188.png)
@@ -61,6 +67,12 @@ After clicking "Accept" these rules will be added to the table.
 ![Added rules.](./images/media/image193.png)
 
 After clicking the "Add rule" button, all rules will be added to the rules table.
+
+If a ruleset is selected that is linked to a different dataset than the one for which the editing is taking place, it will be possible to select on which dataset the displayed metrics describing the rules should be counted:
+
+![](TODO_image)
+
+Thanks to this functionality, the user will be able to choose the best rules generated on a given set (Original dataset) or those that will be the best on the set to which the edited ruleset is attached (Currently selected dataset).
 
 ### Editing a rule
 
@@ -91,6 +103,12 @@ For numeric attributes:
 Rule with added condition:
 
 ![Rule with added condition.](https://github.com/ruleminer/ruleminer/assets/18016634/1f2f89ed-b637-494a-92fc-670f0a1eb8f8)
+
+In addition, on the right side of the editor you can see metrics evaluating the rule's quality. These are the same metrics that are currently selected and visible in the rules table on the Rules tab. When a condition is added or edited, an indication of how much the value of the metric has improved (green) or worsened (red) will appear next to the value of the metrics.  
+
+During rule editing, the user can also undo or redo the editing using the arrows.
+
+![Undo and redo icons.](TODO image)
 
 After clicking "Save edit", the rule will be modified in the rule table:
 
@@ -126,7 +144,7 @@ Suppose a user has 3 different sets of rules (generated with different parameter
 1\. Duplication of one of the rulesets:
 
 ![Context menu of a ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/19455a7f-e229-432c-ae3e-660a4281220c)
-  
+
 ![Duplicate ruleset window.](https://github.com/ruleminer/ruleminer/assets/18016634/20a1ea6e-0bc5-4139-b1c0-c7b926613fa7)
 
 ![Duplicated ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/5ec2d683-36e3-40df-9804-a2bdd901b062)
@@ -155,3 +173,25 @@ The rules will be moved to the selected ruleset, and it will be opened and displ
 
 5\. Step 4 can be repeated for more sets.
 
+### Filtering a ruleset
+
+When a ruleset consists of dozens or hundreds of rules, the main goal of induction, which is knowledge discovery, is achieved in an illusory manner. It is difficult to analyze such a number of rules and extract the most important information from them. To solve this problem, the application has implemented filtering algorithms that allow reducing the size of the ruleset while maintaining its predictive and descriptive abilities. To filter the ruleset, in the project tree right-click on the ruleset and select the "Filter" option.
+
+A modal window will open.
+
+In this window, provide the name of the filtered ruleset (a new filtered ruleset will be saved, the original set will remain intact) and optionally a description. Then choose one of the 3 filtering algorithms:
+
+* **Coverage**: This filtering method involves sorting the rules describing the decision class in a non-decreasing order based on a specified quality criterion and using the obtained order to build the coverage of examples covered by the input ruleset. The coverage is built according to the order of the rules in the ranking. After adding another rule to the filtered ruleset, all examples covered by this rule are removed from the example set. The filtered ruleset grows until the rules contained in it cover all examples covered by the input ruleset.
+* **Forward**: This method is an ascending method in which rulesets describing decision classes are iteratively expanded. A rule is added to the resulting ruleset if its addition increases the quality of the set. Quality is assessed by:
+  * For classification problems: *Balanced accuracy*
+  * For regression problems: *MSE*
+  * For survival problems: *Integrated Brier Score*
+
+The filtering process ends when all rules are considered or is interrupted if the resulting ruleset has the same quality as the input set. Rules are added to the resulting set according to the order established by the quality assessment measure
+* **Backward**: A method similar to the Forward method, but working on a descending basis. If removing a rule does not decrease the classifier's quality, it is removed.
+
+If the Forward or Backward algorithm is chosen, there is an additional option to specify by what percentage the quality of the ruleset prediction can decrease.
+
+When all elements are filled in, click the button:
+
+After clicking the button, the ruleset filtering task will start, which can be tracked in the Processes view described in the chapter TODO.

@@ -130,7 +130,7 @@ In the "In each rule" field, you can enter a number that specifies the maximum n
 
 3\. " On the other hand, the user wouldn't want the algorithm to take into account the age of the traveler in case the person didn't survive the crash"
 
-In the case of such knowledge, the user can enter a forbidden attribute, that is, an attribute that will not be taken into account when generating rules: 
+In the case of such knowledge, the user can enter a forbidden attribute, that is, an attribute that will not be taken into account when generating rules:
 
 ![Window for selecting the class for forbidden attributes.](https://github.com/ruleminer/ruleminer/assets/18016634/b6bf856e-d9a7-471d-acbc-6a5ec2492077)
 
@@ -208,6 +208,12 @@ After clicking "Accept", these rules will be added to the table.
 
 ![View of added rules to a ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/998f5f51-6b56-4852-b08a-75db29e3118c)
 
+If a ruleset is selected that is linked to a different dataset than the one for which the creation of a new ruleset is taking place, it will be possible to select on which dataset the displayed metrics describing the rules should be counted:
+
+![](TODO_image)
+
+Thanks to this functionality, the user will be able to choose the best rules generated on a given set (Original dataset) or those that will be the best on the set for which the new ruleset is being created (Currently selected dataset).
+
 #### Rule generation
 
 After completing the sections listed above, the user can click the "Generate" button. When pressed, the current view will be closed. Active rule generation processes can be seen on the processes tab, after
@@ -219,3 +225,26 @@ clicking the Processes button in the lower left corner of the application:
 
 If the Generate button is inactive or nothing happens when you click it, check that you have named the ruleset and accepted the answers in the survey.
 
+### Tracking the progress of ruleset generation
+
+Generating rules is a complex process. Depending on the size of the dataset and the parameters set, generation can take from a few seconds to several hours. To ensure the user does not have to wait several hours for results in a pessimistic scenario, an option to track the progress of ruleset generation and the ability to interrupt generation while retaining the rules generated so far has been added.  
+
+After starting the rule generation process (described in the TODO point), a new task will appear in the Processes tab:
+
+![](TODO_image)
+
+By clicking on a task line, you can expand it and see the details:
+
+![](TODO_image)
+
+In the first phase of the task, the dataset is loaded and processed. Therefore, there is no information about rule generation yet. When generation starts, an additional section will appear in the task details (this section will show after refreshing the view - after the time displayed on the timer expires or after manually refreshing the button in the upper right corner of the section):
+
+![](TODO_image)
+
+In this section, information about the number of rules generated so far, the number of uncovered examples, and the total number of examples in the dataset is displayed. This information is not updated in real-time but at a set interval. This functionality is intended for sets that generate over a longer period, so it was decided that real-time updates are not necessary. By analyzing this data, the user can see that X rules have been generated, covering X percent of the dataset. They may then decide that such a set is satisfactory and no longer want to wait for the results. They can then click the Stop button, and the generation will be interrupted while retaining the rules generated so far. After clicking the Stop button, the task status will change to "stopping":
+
+![](TODO_image)
+
+During the stopping process, all necessary metrics will be recalculated for the generated ruleset and saved to the database. Therefore, stopping may take a moment. When the stopping process is complete, the task will move to the List of completed processes with the status "stopped":
+
+![](TODO_image)

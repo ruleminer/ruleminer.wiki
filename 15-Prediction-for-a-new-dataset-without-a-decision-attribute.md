@@ -1,0 +1,35 @@
+## Prediction for a new dataset without a decision attribute
+
+A ruleset is generated on a dataset with a label (decision attribute). This label can be in the form of text (classification) or a number (regression). The application allows for uploading datasets without a label for prediction using a previously generated ruleset.  
+
+The uploaded dataset must contain the same attributes as the ruleset. This process proceeds as follows:
+
+1. **Uploading the dataset**: The file containing the data is uploaded from the user's computer to the application server.
+2. **Making predictions**: Predictions are made on the server based on the uploaded dataset using the previously created ruleset.
+3. **Downloading the file with predictions and deleting the dataset**: After making the predictions, the uploaded dataset with the added prediction column is downloaded to the user's computer, and the dataset is then deleted from the server.
+
+A user who created their rule model can use this functionality to make predictions on new data, which is particularly useful in situations where new data is regularly collected. For example:
+
+* **Own Company**: A business owner can create an ML model to predict product demand. After creating the model, they can regularly upload new sales data to get current demand forecasts, which helps better manage inventory and optimize purchasing processes.
+
+* **Scientific Research**: A scientist can create an ML model to analyze data from experiments. After collecting new data, they can upload it to the application to get immediate prediction results, accelerating the analysis process and allowing for faster conclusions.Dzięki tej funkcjonalności, użytkownicy mają możliwość efektywnego wykorzystania swoich modeli regułowych do uzyskiwania wartościowych prognoz na podstawie nowych, nieetykietowanych danych, co znacząco zwiększa użyteczność i wszechstronność aplikacji.
+
+Thanks to this functionality, users can effectively use their rule models to obtain valuable forecasts based on new, unlabeled data, significantly increasing the application's usability and versatility.
+
+To make predictions for an external dataset without a decision attribute, go to the Prediction tab. Then, in the Prediction for external/temporary datasets provided by the user section, set the information about the dataset. This information is identical to the information filled in when uploading a dataset in the usual path, described in point TODO.
+
+![](TODO_image)
+
+After filling in the information and selecting the dataset, click the button:
+
+![](TODO_image)
+
+During the prediction process, the button will be grayed out, and an icon will spin.
+
+![](TODO_image)
+
+After the prediction is complete, a message will be displayed in the application:
+
+![](TODO_image)
+
+and the dataset with the added prediction column will be automatically downloaded.
