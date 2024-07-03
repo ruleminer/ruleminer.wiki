@@ -61,10 +61,15 @@ If the conclusion is not clearly specified, the estimation of survival probabili
 
 ##### Classification
 
+![Example of prepared classification rules.](https://github.com/ruleminer/ruleminer/assets/18016634/546c77f9-2b31-4268-aa45-b38f7cfa588e)
+
 ##### Regression
+
+![Example of prepared regression rules.](https://github.com/ruleminer/ruleminer/assets/18016634/1222ede5-24cd-4503-a5a1-2586deed2448)
 
 ##### Survival
 
+![Example of prepared survival rules.](https://github.com/ruleminer/ruleminer/assets/18016634/b4930c2a-1668-4ca1-8615-e68ce162369b)
 
 #### Recommendations
 
@@ -601,8 +606,12 @@ Thanks to this .json file structure, the application can import rulesets and the
 
 To import a ruleset in the application, right-click on the dataset in the project tree and select the "Import a ruleset" option.
 
+![Import a ruleset option.](https://github.com/ruleminer/ruleminer/assets/18016634/2cab2176-3d78-408b-b2ae-4c31fe4d46ec)
+
 A modal window will open.
+
+![Import a ruleset window.](https://github.com/ruleminer/ruleminer/assets/18016634/c70f1b82-f4d7-47ff-8f11-8e98bbd999f8)
 
 In this window, provide the name of the filtered ruleset, optionally a description, and select a measure to resolve conflicts during prediction. Then, the user can drag and drop or click to choose the file containing the ruleset they want to import.
 
-After filling in all the information and selecting the file, it will be possible to click the "Import" button. After clicking the button, the ruleset import task will start, which can be tracked in the Processes view described in the chapter TODO.
+After filling in all the information and selecting the file, it will be possible to click the "Import" button. After clicking the button, the ruleset import task will start, which can be tracked in the Processes view described in the chapter [17 Process tracking](17-Process-tracking).
