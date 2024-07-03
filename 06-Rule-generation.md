@@ -210,7 +210,7 @@ After clicking "Accept", these rules will be added to the table.
 
 If a ruleset is selected that is linked to a different dataset than the one for which the creation of a new ruleset is taking place, it will be possible to select on which dataset the displayed metrics describing the rules should be counted:
 
-![](TODO_image)
+![The selection of a dataset for displayed metrics.](https://github.com/ruleminer/ruleminer/assets/18016634/1c9b4eff-3f58-4376-a31f-0444e062b93e)
 
 Thanks to this functionality, the user will be able to choose the best rules generated on a given set (Original dataset) or those that will be the best on the set for which the new ruleset is being created (Currently selected dataset).
 
@@ -229,22 +229,22 @@ If the Generate button is inactive or nothing happens when you click it, check t
 
 Generating rules is a complex process. Depending on the size of the dataset and the parameters set, generation can take from a few seconds to several hours. To ensure the user does not have to wait several hours for results in a pessimistic scenario, an option to track the progress of ruleset generation and the ability to interrupt generation while retaining the rules generated so far has been added.  
 
-After starting the rule generation process (described in the TODO point), a new task will appear in the Processes tab:
+After starting the rule generation process (described in the [*Generating rules using an algorithm*](06-Rule-generation#generating-rules-using-an-algorithm) section), a new task will appear in the Processes tab:
 
-![](TODO_image)
+![List of active processes.](https://github.com/ruleminer/ruleminer/assets/18016634/66eec63a-1e13-49e4-8d49-12757dae6849)
 
 By clicking on a task line, you can expand it and see the details:
 
-![](TODO_image)
+![List of active processes.](https://github.com/ruleminer/ruleminer/assets/18016634/86a8ab2e-7d00-4728-9c62-0d8d5b934a24)
 
 In the first phase of the task, the dataset is loaded and processed. Therefore, there is no information about rule generation yet. When generation starts, an additional section will appear in the task details (this section will show after refreshing the view - after the time displayed on the timer expires or after manually refreshing the button in the upper right corner of the section):
 
-![](TODO_image)
+![Additional information about the rule generation process.](https://github.com/ruleminer/ruleminer/assets/18016634/8c16e21a-a9dd-40ad-a27b-cd3a5eb728cc)
 
 In this section, information about the number of rules generated so far, the number of uncovered examples, and the total number of examples in the dataset is displayed. This information is not updated in real-time but at a set interval. This functionality is intended for sets that generate over a longer period, so it was decided that real-time updates are not necessary. By analyzing this data, the user can see that X rules have been generated, covering X percent of the dataset. They may then decide that such a set is satisfactory and no longer want to wait for the results. They can then click the Stop button, and the generation will be interrupted while retaining the rules generated so far. After clicking the Stop button, the task status will change to "stopping":
 
-![](TODO_image)
+!["Stopping" task status.](https://github.com/ruleminer/ruleminer/assets/18016634/629fa4b5-8de9-4e18-9b14-54d61c0c93e7)
 
 During the stopping process, all necessary metrics will be recalculated for the generated ruleset and saved to the database. Therefore, stopping may take a moment. When the stopping process is complete, the task will move to the List of completed processes with the status "stopped":
 
-![](TODO_image)
+!["Stopped" task status.](https://github.com/ruleminer/ruleminer/assets/18016634/33beeb6f-560a-4e9f-8811-9b717a750d8f)
