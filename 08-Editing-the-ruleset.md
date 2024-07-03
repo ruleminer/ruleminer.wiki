@@ -38,7 +38,7 @@ In addition, on the right side of the editor you can see metrics evaluating the 
 
 During rule creation, the user can also undo or redo the editing using the arrows.
 
-![Undo and redo icons.](TODO image)
+![Undo and redo icons.](https://github.com/ruleminer/ruleminer/assets/18016634/cab462a0-04fa-4152-a132-5d1feccf7dc1)
 
 After clicking the "Add rule" button, the rule will be added to the table:
 
@@ -70,7 +70,7 @@ After clicking the "Add rule" button, all rules will be added to the rules table
 
 If a ruleset is selected that is linked to a different dataset than the one for which the editing is taking place, it will be possible to select on which dataset the displayed metrics describing the rules should be counted:
 
-![](TODO_image)
+![Select rules from the ruleset modal.](https://github.com/ruleminer/ruleminer/assets/18016634/a0cb6696-ad93-4cdc-8d0a-60f76644c631)
 
 Thanks to this functionality, the user will be able to choose the best rules generated on a given set (Original dataset) or those that will be the best on the set to which the edited ruleset is attached (Currently selected dataset).
 
@@ -102,13 +102,13 @@ For numeric attributes:
 
 Rule with added condition:
 
-![Rule with added condition.](https://github.com/ruleminer/ruleminer/assets/18016634/1f2f89ed-b637-494a-92fc-670f0a1eb8f8)
+![Rule with added condition.](https://github.com/ruleminer/ruleminer/assets/18016634/3a9aa2a7-7f05-43d5-8dad-c7dcc9bd923e)
 
 In addition, on the right side of the editor you can see metrics evaluating the rule's quality. These are the same metrics that are currently selected and visible in the rules table on the Rules tab. When a condition is added or edited, an indication of how much the value of the metric has improved (green) or worsened (red) will appear next to the value of the metrics.  
 
 During rule editing, the user can also undo or redo the editing using the arrows.
 
-![Undo and redo icons.](TODO image)
+![Undo and redo icons.](https://github.com/ruleminer/ruleminer/assets/18016634/223fce20-5a03-4cd5-abb3-97ade431c7bf)
 
 After clicking "Save edit", the rule will be modified in the rule table:
 
@@ -177,7 +177,11 @@ The rules will be moved to the selected ruleset, and it will be opened and displ
 
 When a ruleset consists of dozens or hundreds of rules, the main goal of induction, which is knowledge discovery, is achieved in an illusory manner. It is difficult to analyze such a number of rules and extract the most important information from them. To solve this problem, the application has implemented filtering algorithms that allow reducing the size of the ruleset while maintaining its predictive and descriptive abilities. To filter the ruleset, in the project tree right-click on the ruleset and select the "Filter" option.
 
+![Filter a ruleset option.](https://github.com/ruleminer/ruleminer/assets/18016634/e1ed9aa2-8719-4305-a3be-d00f95cd8ee8)
+
 A modal window will open.
+
+![Filter a ruleset window.](https://github.com/ruleminer/ruleminer/assets/18016634/59173621-6a68-4bf5-a506-badbf530ff83)
 
 In this window, provide the name of the filtered ruleset (a new filtered ruleset will be saved, the original set will remain intact) and optionally a description. Then choose one of the 3 filtering algorithms:
 
@@ -192,6 +196,10 @@ The filtering process ends when all rules are considered or is interrupted if th
 
 If the Forward or Backward algorithm is chosen, there is an additional option to specify by what percentage the quality of the ruleset prediction can decrease.
 
+![Acceptable percentage decrease in prediction quality after filtering option.](https://github.com/ruleminer/ruleminer/assets/18016634/3f0d308a-6f4d-4608-8857-62787a17165d)
+
 When all elements are filled in, click the button:
 
-After clicking the button, the ruleset filtering task will start, which can be tracked in the Processes view described in the chapter TODO.
+![Run filtering algorithm button.](https://github.com/ruleminer/ruleminer/assets/18016634/369def25-7fd7-4cfb-ab17-e51e27ccb8cf)
+
+After clicking the button, the ruleset filtering task will start, which can be tracked in the Processes view described in chapter [17 Process tracking](https://github.com/ruleminer/ruleminer/wiki/17-Process-tracking).
