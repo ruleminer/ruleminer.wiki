@@ -177,7 +177,7 @@ In the Rules table, the user can see the set of rules. The set of rules displaye
 
   - **Filter dataset** - in this column the user can select which rules he wants to filter the dataset with. If he selects, for example, the first rule, only rows, that meet the conditions of this rule will appear in the table below containing the dataset. The user can select any number of rules here. If he selects nothing then the entire set will be shown. The user can also select several rules. Depending on the option selected in the Data Overview section:
 
-  ![](TODO_image)
+  ![Data overview section about covered examples.](https://github.com/ruleminer/ruleminer/assets/18016634/7a1e39b7-4359-4f76-bdec-34170db4e456)
 
   In the table, examples that meet any of the selected rules or all selected rules will appear.
 
@@ -300,9 +300,9 @@ For each line, there is a context menu containing an **Explain Example** option,
 
 ![Explain decisions tab.](https://github.com/ruleminer/ruleminer/assets/18016634/95ddf8b6-fbef-47b0-a78f-3c5785d0d2b7)
 
-In the Prediction section for external/temporary datasets provided by the user, you can upload a dataset from the computer and make predictions for it. This process is described in detail in chapter TODO.
+In the Prediction section for external/temporary datasets provided by the user, you can upload a dataset from the computer and make predictions for it. This process is described in detail in chapter [15 Prediction for a new dataset without a decision attribute](15-Prediction-for-a-new-dataset-without-a-decision-attribute).
 
-![](TODO_image)
+![Prediction for external/temporary datasets provided by the user window.](https://github.com/ruleminer/ruleminer/assets/18016634/9eb1ccec-40b1-4c01-b734-71c3a0334a09)
 
 ### Prediction quality tab
 
