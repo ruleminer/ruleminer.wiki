@@ -1,10 +1,8 @@
 ## Project premise
 
-The first step a user must take to use RuleMiner software is to add a
-project.
+The first step a user must take to use RuleMiner software is to define a project.
 
-To add a project, press the **New project** button located on the first
-application window.
+Press the **New project** button on the first application window to add a project.
 
 **Note:** If the user is on any other application window after pressing the application logo ![RuleMiner logo.](https://github.com/ruleminer/ruleminer/assets/18016634/4300f499-78f4-451a-a989-1c845dfe3e46), they will be redirected to the first application window, from where they can already add a new project or open the projects they had added.
 
@@ -20,8 +18,8 @@ First of all, specify the **purpose of the project**, that is, whether
 the project will contain classification, regression, or survival data,
 and press the **Next** button.
 
-In the next steps, the user can point to a dataset with data, specify
-data types, set the decision attribute and load the data into the
+In the following steps, the user can point to a dataset with data, specify
+data types, set the decision attribute, and load the data into the
 application - all these steps are described in the next section.
 
 **Note:** You cannot change the destination of the project due to
