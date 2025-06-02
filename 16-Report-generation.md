@@ -4,15 +4,13 @@ The application focuses on rule-based models, and this is its main purpose. Howe
 
 RuleMiner allows users to create three types of reports. These are:
 
-  - Explorative data analysis report - the report gives insight into basic data statistics.
-
-  - Knowledge discovery report - the report helps discover patterns of interest contained in the data.
-
-  - Predictive analysis report - the report allows you to assess the predictive ability of various models, not just rule-based models.
+- Explorative data analysis report - the report gives insight into basic data statistics.
+- Knowledge discovery report - the report helps discover patterns of interest contained in the data.
+- Predictive analysis report - the report allows you to assess the predictive ability of various models, not just rule-based models.
 
 To generate a report, right-click in the project tree on the dataset for which you want to generate a report:
 
-![Generate reports option from the context menu.](https://github.com/ruleminer/ruleminer/assets/18016634/0e9bd5e5-4e17-4922-8728-5249f65a8a29)
+![1748610731793](image/16-Report-generation/1748610731793.png)
 
 When this option is selected, a view will appear where the user can select the report he is interested in.
 
@@ -30,7 +28,9 @@ After clicking "Generate report", the current view will close, and the view of a
 
 After selecting this report, a window will appear in which the user should enter the report's name. The auto-generated name will appear in the name entry field. For this type of report, the user can edit the report generation parameters and select the sections that should appear in the report:
 
-![Knowledge discovery report configuration.](https://github.com/ruleminer/ruleminer/assets/18016634/e84c11b4-ff07-4400-99fa-de4824b0cf46)
+![1748610792188](image/16-Report-generation/1748610792188.png)
+
+![1748610814143](image/16-Report-generation/1748610814143.png)
 
 Parameter changes and enabling/disabling individual report sections are optional and not required. These are options for advanced users.
 
@@ -40,7 +40,9 @@ After clicking "Generate report", the current view will close, and the view of a
 
 After selecting this report, a window will appear in which the user should enter the name of the report. The auto-generated name will appear in the name entry field. For this type of report, the user can edit the report generation parameters and select the ML models they want to be included in the report.
 
-![Predictive Analysis report configuration.](https://github.com/ruleminer/ruleminer/assets/18016634/40ffa7ac-c218-47f5-bcc1-5d632047cec8)
+![1748610862721](image/16-Report-generation/1748610862721.png)
+
+![1748610876380](image/16-Report-generation/1748610876380.png)
 
 Parameter changes and enabling/disabling individual ML models are optional and not required. These are options for advanced users.
 

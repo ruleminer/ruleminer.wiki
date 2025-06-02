@@ -1,8 +1,8 @@
-##  Description of the results obtained
+## Description of the results obtained
 
 We will present the analysis of the obtained results based on the rules created on the "zoo" set. This set contains information on various species of animals and their diagnostic characteristics, such as whether the animal has fur, whether it produces milk, whether it is a flying animal, whether it has teeth, etc. The goal is to classify animals based on these characteristics. The collection contains a description of 101 animals, which are assigned to 7 categories: mammals, fish, birds, invertebrates, insects, amphibians, and reptiles.
 
-The "zoo" set was divided into two sets: a training set containing about 70% of all examples and a test set containing the remaining examples. A rule model was created based on the training set. 
+The "zoo" set was divided into two sets: a training set containing about 70% of all examples and a test set containing the remaining examples. A rule model was created based on the training set.
 
 ### Description of the ruleset
 
@@ -12,7 +12,7 @@ The "Rules" section shows all the rules that comprise the rule model. The rules 
 
 On the "Rules" tab, we can track all the rules created by the system. There are 10 rules generated for this dataset.
 
-![A ruleset for a classification dataset.](./images/media/image218.png)
+![1748606275625](image/10-Description-of-the-results-obtained/1748606275625.png)
 
 Next to each rule is information about the precision and coverage of the rule.
 
@@ -26,11 +26,11 @@ Hypothetically, let's assume that we have a rule that covers 20 examples, i.e., 
 
 Let's look at the second rule in our collection. It points to the class "insect". The coverage of this rule is 0.83. All examples belonging to the class in the training set are 6. The rule "r2" covers 5 examples (that is, for 5 examples, the rule points to the class "insect"), and these 5 examples actually have the class "insect". In this case, the coverage will be calculated as 5/6=0.8(3).
 
-####  Description of the ruleset - regression
+#### Description of the ruleset - regression
 
 For a regression problem, different indicators describing the rule are displayed next to each rule than in the case of classification.
 
-![A ruleset for a regression dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/c3a8f6ca-8be8-4707-935b-5a5e4a874f2b)
+![1748606299412](image/10-Description-of-the-results-obtained/1748606299412.png)
 
 In addition to the premise and conclusion of the rule, we get the following information.
 
@@ -48,7 +48,7 @@ In addition to the premise and conclusion of the rule, we get the following info
 
 An example of rules for a survival analysis problem can be seen below.
 
-![A ruleset for a survival dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/13ed9d7d-fb09-4818-888f-c3c856eef4cd)
+![1748606317953](image/10-Description-of-the-results-obtained/1748606317953.png)
 
 With each premise of the rule, we have the following information:
 
@@ -73,51 +73,41 @@ The terms TP, TN, FP and FN are commonly used in the context of evaluating the p
 
 **TP (True Positives)** - True positive cases:
 
-  - In the case of binary classification: TP denotes the number of cases that were correctly classified as positive (true positives), that is, cases that belong to a positive class and were correctly identified as such by the classifier.
-
-  - In the case of multi-class classification: TP means the number of cases that were correctly assigned to the correct positive class (true positives) for the class.
+- In the case of binary classification: TP denotes the number of cases that were correctly classified as positive (true positives), that is, cases that belong to a positive class and were correctly identified as such by the classifier.
+- In the case of multi-class classification: TP means the number of cases that were correctly assigned to the correct positive class (true positives) for the class.
 
 **TN (True Negatives)** - True negative cases:
 
-  - In binary classification: TN denotes the number of cases that were correctly classified as negative (true negatives), that is, cases that do not belong to the positive class and were correctly identified as negative by the classifier.
-
-  - In multi-class classification: TN means the number of cases that were correctly assigned to a negative class (true negatives) for each class.
+- In binary classification: TN denotes the number of cases that were correctly classified as negative (true negatives), that is, cases that do not belong to the positive class and were correctly identified as negative by the classifier.
+- In multi-class classification: TN means the number of cases that were correctly assigned to a negative class (true negatives) for each class.
 
 **FP (False Positives)** - False positive cases:
 
-  - In binary classification: FP denotes the number of cases that were misclassified as positive (false positives), i.e. cases that do not belong to the positive class but were misidentified as positive by the classifier.
-
-  - In multi-class classification: FP denotes the number of cases that were erroneously assigned to a given positive class (false positives) for a given class.
+- In binary classification: FP denotes the number of cases that were misclassified as positive (false positives), i.e. cases that do not belong to the positive class but were misidentified as positive by the classifier.
+- In multi-class classification: FP denotes the number of cases that were erroneously assigned to a given positive class (false positives) for a given class.
 
 **FN (False Negatives)** - False negative cases:
 
-  - In binary classification: FN denotes the number of cases that were misclassified as negative (false negatives), i.e. cases that belong to the positive class but were misidentified as negative by the classifier.
-
-  - In multi-class classification: FN indicates the number of cases that were erroneously missed and not assigned to the correct positive class (false negatives) for the class.
+- In binary classification: FN denotes the number of cases that were misclassified as negative (false negatives), i.e. cases that belong to the positive class but were misidentified as negative by the classifier.
+- In multi-class classification: FN indicates the number of cases that were erroneously missed and not assigned to the correct positive class (false negatives) for the class.
 
 To sum up:
 
-  - TP is the number of truly positive cases.
-
-  - TN is the number of truly negative cases.
-
-  - FP is the number of false-positive cases.
-
-  - FN is the number of false negative cases.
+- TP is the number of truly positive cases.
+- TN is the number of truly negative cases.
+- FP is the number of false-positive cases.
+- FN is the number of false negative cases.
 
 To illustrate this with an example, we want to identify animals that belong to the class "mammal". If we would like to determine the values of TP, TN, FP, and FN for this class, then:
 
-  - TP would be the number of examples (animals) that are mammals and
-    which the model correctly classified into the class of mammals.
-
-  - TN would be the number of animals that are actually not mammals and
-    that the model correctly assigned to a class other than "mammal."
-
-  - FP would be the number of examples that do not belong to the class
-    "mammal", but the model classified them in this class.
-
-  - FN would be the number of animals that are mammals, but the model
-    assigned them erroneously to another class of animals.
+- TP would be the number of examples (animals) that are mammals and
+  which the model correctly classified into the class of mammals.
+- TN would be the number of animals that are actually not mammals and
+  that the model correctly assigned to a class other than "mammal."
+- FP would be the number of examples that do not belong to the class
+  "mammal", but the model classified them in this class.
+- FN would be the number of animals that are mammals, but the model
+  assigned them erroneously to another class of animals.
 
 The following will describe all the indicators found in the "Capabilities of prediction for dataset" table for the classification problem.
 
@@ -164,7 +154,6 @@ It determines the ability of the classifier to identify all positive cases relat
 
 ![Capabilities of prediction for dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/785efa96-b2ff-49ac-af58-f0f225b7bb88)
 
-
 Based on the results obtained on the "zoo" training set, it can be seen that the obtained rule model has very good quality - all indicators have values above 0.95.
 
 #### Predictive ability of rules – metrics for regression
@@ -180,7 +169,7 @@ $$
 
 MAE measures the average of forecast error in original units, which makes it easy to understand and interpret. The smaller the MAE value, the better the fit of the regression model to the data, as this means less skewness between forecasts and actual values.
 
-**R<sup>2</sup>** - The R<sup>2</sup> measure (also called the coefficient of determination) describes how much of the variance in the values predicted by the model can be explained by the independent variables included in the model. This measure gives information about the fit of the model. The best value is 1 and indicates a perfect fit of the model to the data, i.e. that all variance in the target data is explained by the model. R<sup>2</sup> = 0 means that the model does not explain any variance in the target data; that is, the model does no better in predicting the data than the simple average of the target values. An R<sup>2</sup> value less than 0 means that the model is worse than the simple average of the target values. Formally, R<sup>2</sup> is calculated as 1 minus the ratio of the sum of squares of model errors (SSE - Sum of Squares Error) to the sum of squares of differences between the target values and their mean (SST - Total Sum of Squares). This can be represented by the formula:
+**R`<sup>`2`</sup>`** - The R`<sup>`2`</sup>` measure (also called the coefficient of determination) describes how much of the variance in the values predicted by the model can be explained by the independent variables included in the model. This measure gives information about the fit of the model. The best value is 1 and indicates a perfect fit of the model to the data, i.e. that all variance in the target data is explained by the model. R`<sup>`2`</sup>` = 0 means that the model does not explain any variance in the target data; that is, the model does no better in predicting the data than the simple average of the target values. An R`<sup>`2`</sup>` value less than 0 means that the model is worse than the simple average of the target values. Formally, R`<sup>`2`</sup>` is calculated as 1 minus the ratio of the sum of squares of model errors (SSE - Sum of Squares Error) to the sum of squares of differences between the target values and their mean (SST - Total Sum of Squares). This can be represented by the formula:
 
 $$
 R^{2} = 1 - \frac{
@@ -304,7 +293,7 @@ The information contained in the "Condition importance" section allows us to bet
 
 Often in the course of research we obtain several different versions of models, for example, we run a rule algorithm with different parameter settings. In this case, it is useful to compare the two obtained sets of rules. The "Rule comparison" tab is used for this purpose.
 
-![Rule comparison view.](https://github.com/ruleminer/ruleminer/assets/18016634/736c075a-deb6-4567-a654-1ad4a633604d)
+![1748606352443](image/10-Description-of-the-results-obtained/1748606352443.png)
 
 Between the two rules, we can consider semantic and syntactic similarities. The type of comparison can be selected as the first option visible in the settings bar. Next, we can choose whether we want to compare one rule from our main ruleset to selected rules from a second set or whether we want to compare multiple rules from one set to multiple rules from a second set. The last setting is to select a comparison metric. These metrics will be described below.
 
@@ -321,14 +310,14 @@ The evaluation of the semantic similarity of rules 𝑟𝑖, 𝑟𝑗 is based o
     </colgroup>
     <tbody>
       <tr>
-        <td style="text-align: center;">&nbsp;</td>
-        <td style="text-align: center;">&nbsp;</td>
+        <td style="text-align: center;"> </td>
+        <td style="text-align: center;"> </td>
         <td colspan="2" style="text-align: center;">$r_j$</td>
-        <td style="text-align: center;">&nbsp;</td>
+        <td style="text-align: center;"> </td>
       </tr>
       <tr>
-        <td style="text-align: center;">&nbsp;</td>
-        <td style="text-align: center;">&nbsp;</td>
+        <td style="text-align: center;"> </td>
+        <td style="text-align: center;"> </td>
         <td style="text-align: center;">yes</td>
         <td style="text-align: center;">not</td>
         <td style="text-align: center;">Σ</td>
@@ -347,7 +336,7 @@ The evaluation of the semantic similarity of rules 𝑟𝑖, 𝑟𝑗 is based o
         <td style="text-align: center;">c+d</td>
       </tr>
       <tr>
-        <td style="text-align: center;">&nbsp;</td>
+        <td style="text-align: center;"> </td>
         <td style="text-align: center;">Σ</td>
         <td style="text-align: center;">a+c</td>
         <td style="text-align: center;">b+d</td>
@@ -356,7 +345,6 @@ The evaluation of the semantic similarity of rules 𝑟𝑖, 𝑟𝑗 is based o
     </tbody>
   </table>
 </div>
-
 
 When testing **semantic similarity**, training examples are taken into account, covered by the rules being compared. The meaning of the cells in the contingency table is then as follows: $a$ is the number of examples covered by both rules, $b$ is the number of examples covered by the rule $r_{i}$ and not covered by the rule $r_{j}$, $c$ is the number of examples covered by the rule $r_{j}$ and not covered by the rule  $r_{i}$, finally $d$ is the number of examples not covered by any rule.
 
@@ -408,7 +396,6 @@ In the case under consideration, we built a set of rules on the training set sep
 
 ![Prediction summary view.](https://github.com/ruleminer/ruleminer/assets/18016634/7537758c-4bdf-4369-9fe3-2ad1e032a6a5)
 
-
 On the left side of the tab we get the results of the prediction statistics for the training set, and on the right side the statistics of the predictions obtained on the test set. The contents of these sections are the same, so we will trace the results obtained to the statistics for the test set.
 
 The first statistical result is the prediction measures calculated on the selected set. For a description of the indicators presented, see
@@ -423,7 +410,6 @@ Another component of prediction statistics is the confusion matrix. This is a ta
 The confusion matrix allows a quick assessment of classifier performance by identifying which classes are correctly classified and which classes are more likely to lead to errors. It is an important tool in assessing the quality of a classification model. Below is the confusion matrix for the "zoo" test set.
 
 ![Confusion matrix.](https://github.com/ruleminer/ruleminer/assets/18016634/ac7384b0-e7cb-4054-9978-e5efa110251b)
-
 
 We can see that most of the examples are on the diagonal of the matrix, that is, they were classified correctly. However, we can also see that 3 examples were incorrectly classified as a mammal. This situation occurred for one example from the insect class, one example from the invertebrate class and one example from the reptile class. The matrix helps us locate instances with wrong predictions and see the scale of model mispredictions.
 
@@ -451,7 +437,7 @@ In the first part of this summary, we have a table with the results of the predi
 
 **F1\_score** - is the harmonic mean between precision and recall. This is particularly useful, when there is a need to balance between precision and recall, which can be important in different contexts, such as when the costs of false positive and false negative errors are different. The F1 measure is calculated based on the formula $2 \cdot \frac{Precision \cdot Recall}{Precision + Recall}$, where Precision is $\frac{TP}{TP + FP}$ and Recall is $\frac{TP}{TP + FN}$. It takes values from 0 to 1. The higher the value, the better.
 
-**Gmean** - also known as geometric mean, is a measure used in evaluating the performance of models in classification tasks, especially for unbalanced data where there is a large difference between the number of positive and negative cases. The formula for G mean can be written as the square root of the product of recall and specificity: 
+**Gmean** - also known as geometric mean, is a measure used in evaluating the performance of models in classification tasks, especially for unbalanced data where there is a large difference between the number of positive and negative cases. The formula for G mean can be written as the square root of the product of recall and specificity:
 $Gmean = \sqrt{recall \cdot specificity}$.
 
 It takes values from 0 to 1. The larger the value, the more balanced the model is, meaning that the model is equally effective in identifying both positive and negative cases.
@@ -464,12 +450,18 @@ $$
 
 It takes values from -1 to 1. MCC takes into account all elements of the confusion matrix and provides a single value that reflects the quality of the classification. Values close to 1 indicate a perfect match, values close to -1 indicate an inverse match, and values close to 0 indicate no relationship.
 
-**PPV** - Positive Predictive Value, is a measure used in identifying positive cases. PPV measures the ratio of the number of true positive cases (True Positives, TP) to the sum of true positive cases and false positive cases (False Positives, FP). It can be written using the following formula: $$PPV = \frac{TP}{TP + FP}$$. When the PPV value is high, it means that most cases the model classifies as positive are actually positive. This value is particularly important in situations where false positives can have serious consequences, such as in medical diagnostics. However, it is worth noting that PPV can be distorted by class imbalance, meaning that when the number of false positive (FP) cases is low compared to the number of true positive (TP) cases, PPV may be overestimated. Therefore, it is recommended that PPV be analyzed in the context of other measures, such as recall and F1 score, to gain a more complete understanding of the performance of the
-classification model. It takes values from 0 to 1. The higher the value,
-the better.
+**PPV** - Positive Predictive Value, is a measure used in identifying positive cases. PPV measures the ratio of the number of true positive cases (True Positives, TP) to the sum of true positive cases and false positive cases (False Positives, FP). It can be written using the following formula: 
 
-**NPV** - Negative Predictive Value, is a measure used to evaluate the effectiveness of a model in identifying negative cases. NPV measures the ratio of True Negatives (TN) to the sum of True Negatives and False Negatives (FN). It can be written using the following formula: 
-$NPV = \frac{TN}{TN + FN}$. 
+$$
+PPV = \frac{TP}{TP + FP}
+$$
+
+. When the PPV value is high, it means that most cases the model classifies as positive are actually positive. This value is particularly important in situations where false positives can have serious consequences, such as in medical diagnostics. However, it is worth noting that PPV can be distorted by class imbalance, meaning that when the number of false positive (FP) cases is low compared to the number of true positive (TP) cases, PPV may be overestimated. Therefore, it is recommended that PPV be analyzed in the context of other measures, such as recall and F1 score, to gain a more complete understanding of the performance of the
+classification model. It takes values from 0 to 1. The higher the value,
+the better.![1748606275625](image/10-Description-of-the-results-obtained/1748606275625.png)
+
+**NPV** - Negative Predictive Value, is a measure used to evaluate the effectiveness of a model in identifying negative cases. NPV measures the ratio of True Negatives (TN) to the sum of True Negatives and False Negatives (FN). It can be written using the following formula:
+$NPV = \frac{TN}{TN + FN}$.
 When NPV is high, it means that most of the cases that the model classifies as negative are actually negative. NPV is particularly important in situations where erroneous negative results can have serious consequences. As with positive predictive value (PPV), it is worth noting that NPV can be distorted by class imbalance. It takes values from 0 to 1. The higher the value, the better.
 
 **LR\_plus (LR+)** - Likelihood Ratio Positive. A high value of LR+ suggests that the model distinguishes well between positive and negative cases, which translates into the model's effectiveness in correctly classifying positive cases. This ratio can be calculated based on the formula: $\frac{Recall}{1 - Specificity}$. It takes values from 0 to infinity.
@@ -508,4 +500,3 @@ The table shows the values of measures describing the quality and effectiveness 
 For survival analysis, the "Predictive quality" tab gives the Integrated Brier Score (IBS) value calculated on the selected dataset. The description and interpretation of this indicator are given in section [Predictive ability of rules – metrics for survival analysis](10-Description-of-the-results-obtained#predictive-ability-of-rules--metrics-for-survival-analysis).
 
 ![Prediction summary for a survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/aae7de3c-3457-4c5b-8130-ade4048d350a)
-

@@ -2,7 +2,7 @@
 
 One of the main functionalities of the application is the ability to generate rules based on a dataset. To do this, right-click on the dataset for which you want to generate rules and then select "Generate a ruleset".
 
-![Generate a ruleset option.](https://github.com/ruleminer/ruleminer/assets/18016634/bfdb9921-4c77-4623-b5ad-193b952f96b0)
+![1748591665745](image/06-Rule-generation/1748591665745.png)
 
 After clicking this option, a window will be displayed:
 
@@ -10,13 +10,12 @@ After clicking this option, a window will be displayed:
 
 In the menu on the left, the user has two options for generating a set of rules:
 
-  - RuleKit - When this option is selected, rules will be generated
-    automatically using the RuleKit algorithm.
-
-  - Manually - When you select this option, you can create a ruleset
-    yourself. You can do this by creating more rules using the editor,
-    or you can select rules from existing rulesets that match the
-    dataset in question.
+- RuleKit - When this option is selected, rules will be generated
+  automatically using the RuleKit algorithm.
+- Manually - When you select this option, you can create a ruleset
+  yourself. You can do this by creating more rules using the editor,
+  or you can select rules from existing rulesets that match the
+  dataset in question.
 
 The following steps describe how to generate a set of rules with an algorithm and manually.
 
@@ -40,7 +39,6 @@ In the next step, the parameters of the algorithm are selected. You can use a qu
 
 ![Fourth step of a questionnaire for ruleset generation.](https://github.com/ruleminer/ruleminer/assets/18016634/95b708d9-b668-4a4b-a0fa-a2bb1352c467)
 
-
 The parameters of the algorithm are automatically selected based on the answers provided in the survey. If the user does not complete the survey, but initiates rule generation by clicking the Generate button, the default answers will be sent.
 
 A more advanced user can choose the parameters himself using Advanced option.
@@ -58,45 +56,31 @@ inputting their knowledge. In this tutorial, this will be demonstrated using the
 
 This collection contains the following columns:
 
-  - Pclass - determines what class the person was traveling in,
-    available values: 1st, 2nd, 3rd, crew
-
-  - Age - specifies the age of the person, available values: adult,
-    child
-
-  - Sex - determines the sex of the person, available values: male,
-    female
-
-  - Class - decision attribute that determines whether a person survived
-    the Titanic disaster, available values: yes, no
+- Pclass - determines what class the person was traveling in,
+  available values: 1st, 2nd, 3rd, crew
+- Age - specifies the age of the person, available values: adult,
+  child
+- Sex - determines the sex of the person, available values: male,
+  female
+- Class - decision attribute that determines whether a person survived
+  the Titanic disaster, available values: yes, no
 
 On the user's knowledge input view, the user has the following options available:
 
 ![User-driven rule induction window.](https://github.com/ruleminer/ruleminer/assets/18016634/65c5d296-7a19-4c4d-a918-91478e60fe98)
 
-  - **User-defined rules** - User-specified rules that describe the dataset.
-
-  - **User forbidden conditions** - Conditions not allowed; these conditions can not appear on the rule premises.
-
-  - **User preferred condition** - Conditions the user indicates as important. The conditions should be included in the rule premise in the first place.
-
-  - **User forbidden attributes** - Attributes deemed by the user to be forbidden. The generated rules cannot include conditions built based on these attributes.
-
-  - **User preferred attributes** - Attributes indicated by the user as important. The elementary conditions of the generated rules should primarily be built based on these attributes.
-
-  - **The maximum number of conditions built based on preferred attributes (per rule)** - The maximum number of conditions built based on preferred attributes (per rule). 0 indicates no restriction.
-
-  - **The maximum number of preferred conditions per rule** - The maximum number of preferred conditions in a rule. 0 indicates no restrictions.
-
-  - **Induce rules for the remaining classes (pertains to classification)** - Boolean variable indicating whether automatic induction should be performed for classes for which no user's knowledge has been defined (classification only).
-
-  - **Add conditions to the existing rules** - Enabling this option will allow the existing rules to be expanded with new elementary conditions.
-
-  - **Add preferred conditions to the existing rules** - Enabling this option will allow the existing rules to be expanded with conditions and attributes preferred by the user.
-
-  - **Allow the induction of new rules in a fully automatic manner** - Boolean variable indicating whether new rules should be generated in a fully automatic manner without using user preference information.
-
-  - **Allow induction of new rules that contain preferred conditions or are based on preferred attributes** - Boolean variable indicating whether new rules should be induced with the use of preferred conditions and attributes.
+- **User-defined rules** - User-specified rules that describe the dataset.
+- **User forbidden conditions** - Conditions not allowed; these conditions can not appear on the rule premises.
+- **User preferred condition** - Conditions the user indicates as important. The conditions should be included in the rule premise in the first place.
+- **User forbidden attributes** - Attributes deemed by the user to be forbidden. The generated rules cannot include conditions built based on these attributes.
+- **User preferred attributes** - Attributes indicated by the user as important. The elementary conditions of the generated rules should primarily be built based on these attributes.
+- **The maximum number of conditions built based on preferred attributes (per rule)** - The maximum number of conditions built based on preferred attributes (per rule). 0 indicates no restriction.
+- **The maximum number of preferred conditions per rule** - The maximum number of preferred conditions in a rule. 0 indicates no restrictions.
+- **Induce rules for the remaining classes (pertains to classification)** - Boolean variable indicating whether automatic induction should be performed for classes for which no user's knowledge has been defined (classification only).
+- **Add conditions to the existing rules** - Enabling this option will allow the existing rules to be expanded with new elementary conditions.
+- **Add preferred conditions to the existing rules** - Enabling this option will allow the existing rules to be expanded with conditions and attributes preferred by the user.
+- **Allow the induction of new rules in a fully automatic manner** - Boolean variable indicating whether new rules should be generated in a fully automatic manner without using user preference information.
+- **Allow induction of new rules that contain preferred conditions or are based on preferred attributes** - Boolean variable indicating whether new rules should be induced with the use of preferred conditions and attributes.
 
 Let's assume theoretically that the user knows that women survived the crash. The user also guesses that the greatest impact on survival was that the person was traveling first class. On the other hand, the user wouldn't want the algorithm to take into account the age of the traveler in case the person didn't survive the crash because the user doesn't think it's relevant. In addition to their knowledge, the user would also like the algorithm to generate rules that they think best describe the dataset, and they would like the algorithm to be able to extend the user's rules with new conditions, such as those women who traveled first and second class survived, but those traveling third class did not (this will be new knowledge to the user, since to his knowledge all women survived the crash). He would also like the algorithm to generate rules for survivors and fatalities. The user's knowledge input could thus look like the following:
 
@@ -107,7 +91,6 @@ The user enters this rule as a User Rule:
 ![Add user-defined rules option.](https://github.com/ruleminer/ruleminer/assets/18016634/633a4132-f62d-4246-ac0d-6892e7565dbb)
 
 ![Window for defining a new rule by the user.](https://github.com/ruleminer/ruleminer/assets/18016634/84ac1c1c-7d53-4845-a697-8ae34269bf2e)
-
 
 The "Let the algorithm refine the values" option applies to numeric conditions and indicates
 whether the algorithm can change the range of values in the condition.
@@ -143,15 +126,11 @@ To meet these requirements, the user should enable the following options:
 
 Below is a description of what the options mean:
 
-  - **Induce rules for the remaining classes (pertains to classification)** - Boolean variable indicating whether automatic induction should be performed for classes for which no user's knowledge has been defined (classification only).
-
-  - **Add conditions to the existing rules** - Enabling this option will allow the existing rules to be expanded with new elementary conditions.
-
-  - **Add preferred conditions to the existing rules** -  Enabling this option will allow the existing rules to be expanded with conditions and attributes preferred by the user.
-
-  - **Allow the induction of new rules in a fully automatic manner** - Boolean variable indicating whether new rules should be generated in a fully automatic manner without using user preference information.
-
-  - **Allow induction of new rules that contain preferred conditions or are based on preferred attributes** - Boolean variable indicating whether new rules should be induced with the use of preferred conditions and attributes.
+- **Induce rules for the remaining classes (pertains to classification)** - Boolean variable indicating whether automatic induction should be performed for classes for which no user's knowledge has been defined (classification only).
+- **Add conditions to the existing rules** - Enabling this option will allow the existing rules to be expanded with new elementary conditions.
+- **Add preferred conditions to the existing rules** -  Enabling this option will allow the existing rules to be expanded with conditions and attributes preferred by the user.
+- **Allow the induction of new rules in a fully automatic manner** - Boolean variable indicating whether new rules should be generated in a fully automatic manner without using user preference information.
+- **Allow induction of new rules that contain preferred conditions or are based on preferred attributes** - Boolean variable indicating whether new rules should be induced with the use of preferred conditions and attributes.
 
 #### Selection of attributes to be omitted
 
@@ -170,9 +149,9 @@ Cross-validation is a statistical technique used in model analysis that involves
 After completing the sections listed above, the user can click the "Generate" button. When pressed, the current view will be closed. Active rule generation processes can be seen on the processes tab, after
 clicking the Processes button in the lower left corner of the application:
 
-!["Processes" button.](./images/media/image63.png)
+![](./images/media/image63.png)
 
-![List of active processes.](./images/media/image64.png)
+![1748591813096](image/06-Rule-generation/1748591813096.png)
 
 If the Generate button is inactive or nothing happens, when you click it, check that you have named the ruleset and accepted the answers in the survey.
 
@@ -219,15 +198,15 @@ Thanks to this functionality, the user will be able to choose the best rules gen
 After completing the sections listed above, the user can click the "Generate" button. When pressed, the current view will be closed. Active rule generation processes can be seen on the processes tab, after
 clicking the Processes button in the lower left corner of the application:
 
-!["Processes" button.](./images/media/image63.png)
+![](./images/media/image63.png)
 
-![List of active processes.](./images/media/image64.png)
+![1748591813096](image/06-Rule-generation/1748591813096.png)
 
 If the Generate button is inactive or nothing happens when you click it, check that you have named the ruleset and accepted the answers in the survey.
 
 ### Tracking the progress of ruleset generation
 
-Generating rules is a complex process. Depending on the size of the dataset and the parameters set, generation can take from a few seconds to several hours. To ensure the user does not have to wait several hours for results in a pessimistic scenario, an option to track the progress of ruleset generation and the ability to interrupt generation while retaining the rules generated so far has been added.  
+Generating rules is a complex process. Depending on the size of the dataset and the parameters set, generation can take from a few seconds to several hours. To ensure the user does not have to wait several hours for results in a pessimistic scenario, an option to track the progress of ruleset generation and the ability to interrupt generation while retaining the rules generated so far has been added.
 
 After starting the rule generation process (described in the [*Generating rules using an algorithm*](06-Rule-generation#generating-rules-using-an-algorithm) section), a new task will appear in the Processes tab:
 
@@ -243,8 +222,8 @@ In the first phase of the task, the dataset is loaded and processed. Therefore, 
 
 In this section, information about the number of rules generated so far, the number of uncovered examples, and the total number of examples in the dataset is displayed. This information is not updated in real-time but at a set interval. This functionality is intended for sets that generate over a longer period, so it was decided that real-time updates are not necessary. By analyzing this data, the user can see that X rules have been generated, covering X percent of the dataset. They may then decide that such a set is satisfactory and no longer want to wait for the results. They can then click the Stop button, and the generation will be interrupted while retaining the rules generated so far. After clicking the Stop button, the task status will change to "stopping":
 
-!["Stopping" task status.](https://github.com/ruleminer/ruleminer/assets/18016634/629fa4b5-8de9-4e18-9b14-54d61c0c93e7)
+![](https://github.com/ruleminer/ruleminer/assets/18016634/629fa4b5-8de9-4e18-9b14-54d61c0c93e7)
 
 During the stopping process, all necessary metrics will be recalculated for the generated ruleset and saved to the database. Therefore, stopping may take a moment. When the stopping process is complete, the task will move to the List of completed processes with the status "stopped":
 
-!["Stopped" task status.](https://github.com/ruleminer/ruleminer/assets/18016634/33beeb6f-560a-4e9f-8811-9b717a750d8f)
+![](https://github.com/ruleminer/ruleminer/assets/18016634/33beeb6f-560a-4e9f-8811-9b717a750d8f)

@@ -8,41 +8,34 @@ Once a rule has been selected, the user can modify it, complete the labels for i
 
 The following columns are available in the **Rules** table:
 
-  - **\#** - rule identifier,
+- **\#** - rule identifier,
+- **Operations** - allows you to edit (pencil) or delete (garbage can) a rule,
+- **Labels** - with the help of labels, the user can mark the selected rules (the **+** sign allows you to add a label from the pool of already existing ones, and at the same time, there is an option **+Create a new label,** that allows you to add new label),
 
-  - **Operations** - allows you to edit (pencil) or delete (garbage can) a rule,
-
-  - **Labels** - with the help of labels, the user can mark the selected rules (the **+** sign allows you to add a label from the pool of already existing ones, and at the same time, there is an option **+Create a new label,** that allows you to add new label),
-
-    ![Lebels.](https://github.com/ruleminer/ruleminer/assets/18016634/4c0d4319-ab10-4c1b-80e0-7d6faa4d59d8)
-
-  - **Active** - allows you to disable a rule; when recalculating the results, the rule will then not be taken into account,
-
-  - **Rule premise** - part of the rule containing conditions,
-
-  - **Rule conclusion** - the conclusion of the rule; in the case of classification, it is the class into which the rule classifies the given example; in the case of regression it is a number,
-
-  - **Precision** - the precision of the rule,
-
-  - **Coverage** - coverage of the rule.
+  ![Labels.](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748597779251.png)
+- **Active** - allows you to disable a rule; when recalculating the results, the rule will then not be taken into account,
+- **Rule premise** - part of the rule containing conditions,
+- **Rule conclusion** - the conclusion of the rule; in the case of classification, it is the class into which the rule classifies the given example; in the case of regression it is a number,
+- **Precision** - the precision of the rule,
+- **Coverage** - coverage of the rule.
 
 After clicking on the **Column Chooser** icon![Column chooser icon.](https://github.com/ruleminer/ruleminer/assets/18016634/82883ff6-6cf2-4c6d-89c5-1a3790bbd07f), located in the upper right corner of the window, the user can select the indicators describing the rule he wants to display in the list of rules.
 
-![Column chooser menu.](https://github.com/ruleminer/ruleminer/assets/18016634/ad2d7ee0-0fd1-48d6-8ec8-95aee57a5137)
+![1748597804249](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748597804249.png)
 
 As the same windows are used to present rules for classification, regression and survival, the window appearance for each of the above types of analysis is presented below.
 
 The appearance of the **Rules** tab for classification, for an example set of rules:
 
-![Rules tab for classification.](https://github.com/ruleminer/ruleminer/assets/18016634/cb64f02b-e6e7-44e2-8a19-e4027716cdee)
+![1748597860539](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748597860539.png)
 
 Parameters available for classification:
 
-![Parameters available for rules tab for classification.](https://github.com/ruleminer/ruleminer/assets/18016634/0617c456-dadd-469f-9fd2-8cf1f0e27df1)
+![1748597908676](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748597908676.png)
 
 The appearance of the **Rules** tab for regression, for an example set of rules:
 
-![Rules tab for regression.](https://github.com/ruleminer/ruleminer/assets/18016634/a8f52a15-cff5-4a0a-9ba7-98d4891c9395)
+![1748597946708](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748597946708.png)
 
 Parameters available for regression:
 
@@ -50,32 +43,32 @@ Parameters available for regression:
 
 The appearance of the **Rules** tab for survival analysis, for an example set of rules:
 
-![Rules tab for survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/9ea9996d-b8b3-48a6-b0ef-9fd8e3daa385)
+![1748598655900](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748598655900.png)
 
 Parameters available for survival analysis:
 
-![Parameters available for rules tab for survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/4b1a6fbb-1da1-4b5f-9835-b7b6ce78c337)
+![1748598717441](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748598717441.png)
 
 Regardless of the type of analysis, an important functionality available on the Rules tab is the ability to modify the set of analyzed rules -
 that is, to enable and disable rules using the Active tag and to edit a single rule.
 
 **Note**: Details of rule operations, indicators, and their interpretation are included in the following sections.
 
-![Edit rule option.](https://github.com/ruleminer/ruleminer/assets/18016634/a2c829fc-2b49-4002-b2ae-44fc3b67f6d9)
+![1748598772332](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748598772332.png)
 
 The user, by clicking on the "pencil" in the **Operations** column, is taken to the rule editor view, where they can remove conditions from the rule, add new ones, change values in the conditions, etc. as described in Section [Editing a rule](08-Editing-the-ruleset#editing-a-rule).
 
-  - The appearance of the rule editing window for classification:
+- The appearance of the rule editing window for classification:
 
-![The appearance of the rule editing window for classification.](https://github.com/ruleminer/ruleminer/assets/18016634/d0a93acb-3994-4831-a77e-1454809bb8e3)
+![1748598806816](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748598806816.png)
 
-  - The appearance of the rule editing window for regression:
+- The appearance of the rule editing window for regression:
 
-![The appearance of the rule editing window for regression.](https://github.com/ruleminer/ruleminer/assets/18016634/12a7a329-1ad5-4e1e-a1e3-01706979b0af)
+![1748598829111](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748598829111.png)
 
-  - The appearance of the rule editing window for survival analysis:
+- The appearance of the rule editing window for survival analysis:
 
-![The appearance of the rule editing window for survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/861ef1ac-9b01-46f5-8d0b-058b0878b632)
+![1748598849206](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748598849206.png)
 
 By clicking on "garbage can" in the **Operations** column, the user can remove the selected rule from the ruleset.
 
@@ -92,32 +85,27 @@ Eventually, after modifying the ruleset, the results shown in the view are no lo
 rules have been added, existing rules have been modified, the activity of selected rules has been disabled) - so the results tables are grayed
 out and an orange button appears to refresh the results. After pressing the refresh button for the modified ruleset, the indicators will be recalculated.
 
-![Rules table.](https://github.com/ruleminer/ruleminer/assets/18016634/44e517ea-7f51-4ed3-ad0c-c2a0e18ad8e5)
+![Rules Tab](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600655750.png)
 
 In addition, in the list of rules, the user has the option to enable sorting by one or more columns by clicking on the header of the selected
 column and then holding Shift, selecting consecutive headers. To disable sorting, select **Clear Sorting**.
 
-![Rules table with sorting.](https://github.com/ruleminer/ruleminer/assets/18016634/201d49dc-8ee4-444c-8441-79e56fecf107)
+![1748600676560](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600676560.png)
 
 A context menu is also available for each rule:
 
-  - **Rule coverage** - when selected, this option takes you to the **Rule Coverage** tab,
+- **Rule coverage** - when selected, this option takes you to the **Rule Coverage** tab,
+- **Rule comparison** - when selected, this option takes you to the **Rule Comparison** tab,
+- **Visualization** - when this option is selected, it takes you to the **Visualization** tab,
+- **Histogram** - option available only for regression; its selection displays the histogram for the decision attribute,
+- **Copy** - the option allows you to copy the indicated rule to another ruleset existing within the same dataset,
+- **Survival curve plot -** option is available only for survival analysis; its selection displays the Kaplan-Meier plot.
 
-  - **Rule comparison** - when selected, this option takes you to the **Rule Comparison** tab,
+![1748600718942](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600718942.png)
 
-  - **Visualization** - when this option is selected, it takes you to the **Visualization** tab,
+![1748600754559](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600754559.png)
 
-  - **Histogram** - option available only for regression; its selection displays the histogram for the decision attribute,
-
-  - **Copy** - the option allows you to copy the indicated rule to another ruleset existing within the same dataset,
-
-  - **Survival curve plot -** option is available only for survival analysis; its selection displays the Kaplan-Meier plot.
-
-![Context menu for classification rules.](https://github.com/ruleminer/ruleminer/assets/18016634/7a2f65dd-66f5-41a0-a6df-a47ac99f5617)
-
-![Context menu for regression rules.](https://github.com/ruleminer/ruleminer/assets/18016634/6c8a5a88-f219-4e45-9b92-8d0e5fe5492d)
-
-![Context menu for survival rules.](https://github.com/ruleminer/ruleminer/assets/18016634/8a088493-a65a-44d6-a38d-078bd09b5f87)
+![1748600786851](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600786851.png)
 
 **Note:** In the list of rules, the user can use multiselection; that is, he can select more than one row. In this situation, the selected context menu option will take into account all selected rows.
 
@@ -131,15 +119,15 @@ On the Rules tab, there is also a section called **Prediction quality for the da
 
 Metrics for classification:
 
-![Prediction quality metrics for classification.](https://github.com/ruleminer/ruleminer/assets/18016634/10121da7-2514-4f75-86b8-c13c7c6392d8)
+![1748600828100](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600828100.png)
 
 Metrics for regression:
 
-![Prediction quality metrics for regression.](https://github.com/ruleminer/ruleminer/assets/18016634/732d6d3e-48fb-4a74-ada7-a69eca24dd91)
+![1748600869123](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600869123.png)
 
 Metrics for survival analysis:
 
-![Prediction quality metrics for survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/fa8392af-896a-4b94-8ef6-c58fee2fe16b)
+![1748600885765](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600885765.png)
 
 #### Importance
 
@@ -147,21 +135,21 @@ The importance of conditions and attributes tells which conditions/attributes ar
 
 Section appearance for classification:
 
-![Importance section for classification.](https://github.com/ruleminer/ruleminer/assets/18016634/00072bee-9156-4413-b1f3-3be97e2ba134)
+![1748600951539](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600951539.png)
 
 Section appearance for regression:
 
-![Importance section for regression.](https://github.com/ruleminer/ruleminer/assets/18016634/6d64155e-296c-4a0a-8df3-cd6c4cbfe1ba)
+![1748600933248](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600933248.png)
 
 Section appearance for survival analysis:
 
-![Importance section for survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/99974911-c1be-4676-b196-0e54e00635a9)
+![1748600913818](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600913818.png)
 
 #### Ruleset characteristics
 
 The indicators in this window inform the user about the quality and characteristics of the generated rules. In the tables you can find information regarding the number of rules, the average number of conditions, the average precision of the rule, the average coverage of the rule, among others. Detailed information on these metrics and their interpretation can be found later in the documentation.
 
-![Ruleset characteristics.](https://github.com/ruleminer/ruleminer/assets/18016634/d490c4a5-cb53-441a-b59c-8b00ba9f0503)
+![1748600965987](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748600965987.png)
 
 ### Rule coverage tab
 
@@ -169,57 +157,51 @@ After going to the Rule coverage tab, the user can see the interaction of rules 
 
 In the Rules table, the user can see the set of rules. The set of rules displayed there is the same as the set of rules displayed on the Rules tab. The ruleset table contains the following columns:
 
-  - **Operations** - allows you to edit (pencil) or delete (garbage can) the rule.
-
-  - **Labels** - labels given to rules by the user, e.g., best, to check, etc.
-
-  - **Active** - a column showing which rules are active, that is, are taken into account when counting indicators. It is the same as the Active column found in the table on the Rules view, and if a rule is unchecked there, it should also be visible as marked here. On this view, the user will not be able to edit this column.
-
-  - **Filter dataset** - in this column the user can select which rules he wants to filter the dataset with. If he selects, for example, the first rule, only rows, that meet the conditions of this rule will appear in the table below containing the dataset. The user can select any number of rules here. If he selects nothing then the entire set will be shown. The user can also select several rules. Depending on the option selected in the Data Overview section:
+- **Operations** - allows you to edit (pencil) or delete (garbage can) the rule.
+- **Labels** - labels given to rules by the user, e.g., best, to check, etc.
+- **Active** - a column showing which rules are active, that is, are taken into account when counting indicators. It is the same as the Active column found in the table on the Rules view, and if a rule is unchecked there, it should also be visible as marked here. On this view, the user will not be able to edit this column.
+- **Filter dataset** - in this column the user can select which rules he wants to filter the dataset with. If he selects, for example, the first rule, only rows, that meet the conditions of this rule will appear in the table below containing the dataset. The user can select any number of rules here. If he selects nothing then the entire set will be shown. The user can also select several rules. Depending on the option selected in the Data Overview section:
 
   ![Data overview section about covered examples.](https://github.com/ruleminer/ruleminer/assets/18016634/7a1e39b7-4359-4f76-bdec-34170db4e456)
 
   In the table, examples that meet any of the selected rules or all selected rules will appear.
-
-  - **Show coverage** - in this column the user can select which rules should be visible in the table on the left in the **Data overview** section. The user can select up to 20 rules here.
-
-  - **Rule premise -** the part of the rule containing conditions.
-
-  - **Rule name -** this is automatically generated and should be displayed in the header of the corresponding column in the table on the left in the Data overview section for the selected rules. Also, the color will be the same as that displayed in this table.
-
-  - **Rule conclusion**- the conclusion of the rule.
-
-  - **Precision** - the precision of the rule, the column is the same as the Active column found in the table on the Rules view and should have the same values.
-
-  - **Coverage**- the coverage of the rule. The column is identical to the Active column found in the table on the Rules view and should have the same values.
+- **Show coverage** - in this column the user can select which rules should be visible in the table on the left in the **Data overview** section. The user can select up to 20 rules here.
+- **Rule premise -** the part of the rule containing conditions.
+- **Rule name -** this is automatically generated and should be displayed in the header of the corresponding column in the table on the left in the Data overview section for the selected rules. Also, the color will be the same as that displayed in this table.
+- **Rule conclusion**- the conclusion of the rule.
+- **Precision** - the precision of the rule, the column is the same as the Active column found in the table on the Rules view and should have the same values.
+- **Coverage**- the coverage of the rule. The column is identical to the Active column found in the table on the Rules view and should have the same values.
 
 Appearance of the tab for classification:
 
-![Rule coverage tab for classification.](https://github.com/ruleminer/ruleminer/assets/18016634/888f3728-6b5a-45c9-997e-ccc8f7009330)
+![1748601049784](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601049784.png)
+
+![1748601064764](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601064764.png)
 
 Appearance of the tab for regression:
 
-![Rule coverage tab for regression.](https://github.com/ruleminer/ruleminer/assets/18016634/07b28ab7-e8a0-4fcf-86da-7f00cea0af9e)
+![1748601096201](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601096201.png)
+
+![1748601105240](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601105240.png)
 
 Appearance of the tab for survival analysis:
 
-![Rule coverage tab for survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/7c8bc8f8-3a29-4037-ac01-d2397ba80b8a)
+![1748601152577](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601152577.png)
+
+![1748601161212](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601161212.png)
 
 A context menu is available for each rule:
 
-  - **Rule comparison** - when this option is selected, it takes you to the **Rule comparison** tab,
+- **Rule comparison** - when this option is selected, it takes you to the **Rule comparison** tab,
+- **Visualization** - when selected takes you to the **Visualization** tab,
+- **Histogram** - option available only for regression, causes a schedule to be displayed,
+- **Survival curve plot** - option available only for survival analysis.
 
-  - **Visualization** - when selected takes you to the **Visualization** tab,
+![1748601298414](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601298414.png)
 
-  - **Histogram** - option available only for regression, causes a schedule to be displayed,
+![1748601255026](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601255026.png)
 
-  - **Survival curve plot** - option available only for survival analysis.
-
-![Rule coverage context menu for classification.](https://github.com/ruleminer/ruleminer/assets/18016634/71fda66a-06e3-4d3f-a0c9-edb9d79f9d2d)
-
-![Rule coverage context menu for regression.](https://github.com/ruleminer/ruleminer/assets/18016634/6eb78b50-0b5b-428b-8d6a-dddac7a9beb6)
-
-![Rule coverage context menu for survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/cfa4a2b8-38bb-4b88-a60a-91dc260be19a)
+![1748601215088](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601215088.png)
 
 **Note:** In the list of rules, the user can use multiselection; that is, he can select more than one row. In this situation, the selected context menu option will take into account all selected rows.
 
@@ -231,13 +213,11 @@ A context menu is available for each rule:
 
 In the **Data overview** section, the user can see a table:
 
-  - On the left are columns indicating which examples are covered by given rules. If, for a given rule and row from the table on the right, a record is colored, it means that this rule covers that example. The columns and colors of the markings are the same as those used in the "Filter dataset" column.
+- On the left are columns indicating which examples are covered by given rules. If, for a given rule and row from the table on the right, a record is colored, it means that this rule covers that example. The columns and colors of the markings are the same as those used in the "Filter dataset" column.
+- **Covered by x rules** - the number of rules covering a given example (all active rules are taken into account).
+- **Prediction**- in the case of classification, the class predicted by a set of rules for a given example; in the case of regression, the predicted numerical value.
 
-  - **Covered by x rules** - the number of rules covering a given example (all active rules are taken into account).
-
-  - **Prediction**- in the case of classification, the class predicted by a set of rules for a given example; in the case of regression, the predicted numerical value.
-
-![Data overview window.](https://github.com/ruleminer/ruleminer/assets/18016634/2bcdc9b9-0d57-4858-a9b0-6119516dff5f)
+![1748601349132](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601349132.png)
 
 By clicking on the![Save icon.](https://github.com/ruleminer/ruleminer/assets/18016634/edb31581-a431-48c8-bb29-b7d57f36017a) icon (Save filtered dataset) in the **Data overview** section, the user has the option to save the dataset filtered by the ruleset. The user cannot overwrite an existing dataset; only save the dataset as a new dataset.
 
@@ -247,7 +227,7 @@ By clicking on the![Save icon.](https://github.com/ruleminer/ruleminer/assets/18
 
 The **Rules comparison** tab allows you to compare rules from different rule sets. This allows you to see if there are rules within rule sets that are similar by construction or examples that they cover.
 
-![Rule comparison tab for syntatic similarity.](https://github.com/ruleminer/ruleminer/assets/18016634/d1f11c63-6cda-4e8d-9fd9-238c1e5b9f54)
+![1748601410547](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748601410547.png)
 
 ![Rule comparison tab for semantic similarity.](https://github.com/ruleminer/ruleminer/assets/18016634/af3dc288-d841-4af8-82d0-c1c9a8cd2e35)
 
@@ -260,7 +240,7 @@ of the most similar rules.
 
 From the list **Chosen metric** (available only for semantic comparison), the user can choose the measure that will be used to calculate the similarity.
 
-![Selected rules for comparision.](https://github.com/ruleminer/ruleminer/assets/18016634/dad8c0e6-d56d-4e3e-ad31-a7d290c0e00b)
+![1748602734612](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748602734612.png)
 
 After pressing the **Select ruleset** button, which is located below the list of rules, a window is opened where the user can indicate the ruleset for comparison.
 
@@ -270,15 +250,12 @@ In the next step, after pressing the **Compare sets** button, the contents of th
 
 A context menu is available for each rule:
 
-  - **Rules coverage** - selecting this option takes you to the **Rule coverage** tab,
+- **Rules coverage** - selecting this option takes you to the **Rule coverage** tab,
+- **Visualization** - selecting this option takes you to the **Visualization** tab,
+- **Histogram** - option available only for regression; when selected, a histogram is displayed,
+- **Survival curve plot -** option is available only for survival analysis; when selected, a plot is displayed.
 
-  - **Visualization** - selecting this option takes you to the **Visualization** tab,
-
-  - **Histogram** - option available only for regression; when selected, a histogram is displayed,
-
-  - **Survival curve plot -** option is available only for survival analysis; when selected, a plot is displayed.
-
-![Context menu for a rule in a comparision tab.](https://github.com/ruleminer/ruleminer/assets/18016634/f52fd0df-e3aa-4135-9619-b68fe1ba9cba)
+![1748602763399](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748602763399.png)
 
 ![Histogram.](https://github.com/ruleminer/ruleminer/assets/18016634/da311bc7-6fff-4770-ad7d-3b9def6ec147)
 
@@ -288,17 +265,17 @@ A context menu is available for each rule:
 
 After specifying the similarity type, relationship type, and metric and after selecting a set, the user can recalculate the similarity. To do this, press the **Calculate similarity** button, after which the results are recalculated and presented in the **rules similarity** table of **the selected rules**.
 
-![Calculating similarity view.](https://github.com/ruleminer/ruleminer/assets/18016634/2ae80389-24b9-432e-b4c9-2d7e7359ef49)
+![1748602829114](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748602829114.png)
 
 ### Prediction tab
 
 After navigating to the **Prediction** tab, the user can see a detailed analysis of the predictive capabilities of the ruleset selected from the list - the window is used to make predictions using a previously generated rule-based model on the selected dataset. In other words, for the indicated dataset, the application uses the knowledge it has previously learned to provide predictions or decisions.
 
-![Explain example option from context menu.](https://github.com/ruleminer/ruleminer/assets/18016634/6ddbb894-29ee-4934-b010-a5826371fc7d)
+![1748602871753](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748602871753.png)
 
 For each line, there is a context menu containing an **Explain Example** option, which, when selected, takes you to the **Explain decisions** tab.
 
-![Explain decisions tab.](https://github.com/ruleminer/ruleminer/assets/18016634/95ddf8b6-fbef-47b0-a78f-3c5785d0d2b7)
+![1748602891630](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748602891630.png)
 
 In the Prediction section for external/temporary datasets provided by the user, you can upload a dataset from the computer and make predictions for it. This process is described in detail in chapter [15 Prediction for a new dataset without a decision attribute](15-Prediction-for-a-new-dataset-without-a-decision-attribute).
 
@@ -310,19 +287,21 @@ The section shows the statistics of the forecasts created for the training set a
 
 **Prediction quality** tab for classification:
 
-![Prediction quality tab for classification.](https://github.com/ruleminer/ruleminer/assets/18016634/e68ee95a-a135-420c-aeb9-06a7aa9ec520)
+![1748602946101](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748602946101.png)
+
+![1748602962138](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748602962138.png)
 
 **Prediction quality** tab for regression:
 
-![Prediction quality tab for regression.](https://github.com/ruleminer/ruleminer/assets/18016634/b287664e-9820-402b-8349-c7035f64cd05)
+![1748602995694](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748602995694.png)
 
 **Prediction quality** tab for survival analysis:
 
-![Prediction quality tab for survival analysis.](https://github.com/ruleminer/ruleminer/assets/18016634/d131949d-38d1-40ac-bdbd-10368b455df8)
+![1748603027632](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748603027632.png)
 
 **Note:** Cross-validation results are available only if the user selected the **k-fold cross-validation** option during rule generation. They are visible at the bottom of the **Prediction summary** tab:
 
-![Cross-validation results view.](https://github.com/ruleminer/ruleminer/assets/18016634/2dacac97-0351-4c27-a448-131c14600a0f)
+![1748603091400](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748603091400.png)
 
 #### Training/test data collection
 
@@ -331,15 +310,15 @@ The section shows the statistics of the forecasts created for the selected datas
 The confusion matrix, on the other hand, represents how many times the model has accurately classified the data, helping you understand how well it is doing in making predictions. By reading the values from the intersection of the rows and columns, you can see how many examples of a given class have been classified by the model into another category. When all instances are on the main diagonal of the confusion matrix, it
 means that the model is working perfectly, with no errors in classification.
 
-![Training data statistics.](https://github.com/ruleminer/ruleminer/assets/18016634/24461fdb-93f5-4424-a2e4-eb1cd9fa70e6)
+![1748603203748](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748603203748.png)
 
 ##### Specific classes, including tested negative and tested positive
 
 Summaries present classification statistics for specific classes in the context of other classes. The measures presented provide information about the accuracy of the model in recognizing specific categories. Details on the measures and interpretation of their results can be found later in the documentation.
 
-![Summarise for class "no".](https://github.com/ruleminer/ruleminer/assets/18016634/94241310-f0f7-4734-9def-527d99a5f4c7)
+![1748603232599](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748603232599.png)
 
-![Summarise for class "yes".](https://github.com/ruleminer/ruleminer/assets/18016634/4ff26bf6-f1e6-42ca-9020-55ebc55509a0)
+![Summarise for class ](https://github.com/ruleminer/ruleminer/assets/18016634/4ff26bf6-f1e6-42ca-9020-55ebc55509a0)
 
 #### Cross-validation results
 
@@ -351,9 +330,8 @@ The table shows the prediction quality results obtained during cross-validation.
 
 The visualization tab consists of 3 sub-pages described in the following sections. Each sub-page is briefly described below:
 
-1.  Ruleset - a tab containing visualization of a set of rules in the form of a graph.
-
-2.  Importance - a tab that visualizes the validity of the conditions and attributes of the ruleset (visualization of the table from the rules view described in section [Importance](07-Description-of-the-tabs-with-the-most-important-functionalities#importance)).
+1. Ruleset - a tab containing visualization of a set of rules in the form of a graph.
+2. Importance - a tab that visualizes the validity of the conditions and attributes of the ruleset (visualization of the table from the rules view described in section [Importance](07-Description-of-the-tabs-with-the-most-important-functionalities#importance)).
 
 <!--
 3.  3D visualization - enables visualization of rule indicators in 3D space. It is also possible to control the chart using voice or camera. This is an innovative functionality under development.
@@ -363,11 +341,11 @@ The visualization tab consists of 3 sub-pages described in the following section
 
 This tab allows you to visualize the rules in the form of a graph. Each of the paths of this graph relates to one of the rules. Individual rules (paths) are marked with different colors. A given path starts with the name of the rule and then passes through the subsequent nodes, which are the conditions found in this rule, until it reaches the conclusion of the rule. Rules and conditions to be visible on the graph can be selected from the panel on the left side.
 
-![Ruleset visualization view.](https://github.com/ruleminer/ruleminer/assets/18016634/70d39314-9c7c-4bf7-a790-3cf35470b886)
+![1748605625568](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748605625568.png)
 
 The following information is displayed on the edges coming out of the condition, depending on the type of problem.
 
-1.  classification - the number of examples that meet the given condition is displayed, divided into classes:  
+1. classification - the number of examples that meet the given condition is displayed, divided into classes:
 
 ![Graph node for classification rule.](https://github.com/ruleminer/ruleminer/assets/18016634/ff41ed51-9b35-448e-9677-9d5c20ffe1b8)
 
@@ -377,13 +355,13 @@ We can check the order of which classes are covered by the given numbers in the 
 
 In this case, we see that the condition covers 344 examples from the class **no** and 126 examples from the class **yes.**
 
-2.  regression - the mean and standard deviation of the decision variable of examples satisfying the given condition are displayed:  
+2. regression - the mean and standard deviation of the decision variable of examples satisfying the given condition are displayed:
 
 ![Graph node for regression rule.](https://github.com/ruleminer/ruleminer/assets/18016634/163a1eff-a5e4-481c-89f2-ba79f876567d)
 
 This is an example for the Boston-housing set [https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset](https://www.kaggle.com/code/prasadperera/the-boston-housing-dataset), and it means that for houses, where the number of rooms (RM) is less than 4, the price of housing is $22,560 (data from the 1990s) +- $9,200.
 
-3.  survival - in the case of survival analysis, the edges of the graph display the value, where the survival curve for examples covered by the condition falls below 0.5. If the survival curve does not fall below 0.5, then "inf" is displayed :
+3. survival - in the case of survival analysis, the edges of the graph display the value, where the survival curve for examples covered by the condition falls below 0.5. If the survival curve does not fall below 0.5, then "inf" is displayed :
 
 ![Graph nodes for survival rule.](https://github.com/ruleminer/ruleminer/assets/18016634/76ef3435-32eb-4d7d-8f81-5d3b30d2858b)
 
@@ -391,29 +369,27 @@ The user can also select several conditions by clicking on them (conditions high
 
 ![Selected nodes of a graph.](https://github.com/ruleminer/ruleminer/assets/18016634/5b5800a0-08f1-4310-a5bf-856fa8330ae2)
 
-
 After selecting conditions, additional information about the combination of the selected conditions will appear above the graph, depending on the problem:
 
-1.  classification  
+1. classification
 
-    A table showing how many examples from a given class meet a combination of these conditions, along with additional measures. The most important designations:
+   A table showing how many examples from a given class meet a combination of these conditions, along with additional measures. The most important designations:
 
-    - "p" - the number of examples from a given class covered by the concatenation of the marked conditions,  
-    - "n" - the number of examples from the other classes covered by the concatenation of the marked conditions,  
-    - "P" - number of all examples from a given class
+   - "p" - the number of examples from a given class covered by the concatenation of the marked conditions,
+   - "n" - the number of examples from the other classes covered by the concatenation of the marked conditions,
+   - "P" - number of all examples from a given class
 
 ![A table with class coverage metrics.](https://github.com/ruleminer/ruleminer/assets/18016634/d303caed-41ab-444b-bc97-e7e8f45196fd)
 
-2.  regression
+2. regression
 
-    A table showing the distribution of the decision variable (e.g., in the case of predicting house prices - how many houses are in which price ranges) and what the mean and standard deviation of the decision variable are for examples covered by concatenating conditions.
+   A table showing the distribution of the decision variable (e.g., in the case of predicting house prices - how many houses are in which price ranges) and what the mean and standard deviation of the decision variable are for examples covered by concatenating conditions.
 
 ![The distribution of the decision variable for regression ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/4dccfd78-d13a-4bb5-89af-4ec16c7885fe)
 
+3. survival
 
-3.  survival
-
-    This is the survival curve drawn for examples meeting a combination of these conditions against the survival curve drawn from all examples
+   This is the survival curve drawn for examples meeting a combination of these conditions against the survival curve drawn from all examples
 
 ![Survival curve for examples meeting a combination of conditions.](https://github.com/ruleminer/ruleminer/assets/18016634/d9105cdc-0e20-4e88-9d6c-411bf7b65ab5)
 
@@ -498,11 +474,11 @@ In the case of a 2D chart, the "Z" button is disabled, and if the recognized wor
 
 After going to the **Explain decisions** tab, the user can input the example with any data and see which rules cover the example. The user will also see the predicted class (in the case of classification) or value (in the case of regression) or survival curve (in the case of survival analysis) for the example based on a rule-based model. This view can be useful when, for example, a doctor has a new patient and wants to see what class the algorithm assigns this patient to and what rules will cover it.
 
-![Explain decisions tab for classification.](https://github.com/ruleminer/ruleminer/assets/18016634/71437485-41dc-472b-a5e2-544eeeb3ab69)
+![1748605744920](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748605744920.png)
 
 Appearance of the tab for **regression**.
 
-![Explain decisions tab for regression.](https://github.com/ruleminer/ruleminer/assets/18016634/43621312-12a7-4ab9-8029-d7b50e524ad5)
+![1748605689018](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748605689018.png)
 
 When you press **Add another example**, and then press **+ Select example from dataset**:
 
@@ -522,9 +498,8 @@ calculated for the selected example.
 
 The **Description** tab provides some basic information about the ruleset:
 
-  - The name and description of the ruleset,
-
-  - Details of ruleset generation - information about how the ruleset is generated.
+- The name and description of the ruleset,
+- Details of ruleset generation - information about how the ruleset is generated.
 
 ![Description tab.](https://github.com/ruleminer/ruleminer/assets/18016634/840593ac-6700-4a62-94ed-d73b4ea1ff82)
 

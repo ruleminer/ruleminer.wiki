@@ -60,11 +60,11 @@ And then on the displayed window by selecting the option "Select rules from exis
 
 And then, after selecting a set of rules, select the rules of interest from it:
 
-![Selection of rules.](https://github.com/ruleminer/ruleminer/assets/18016634/b1ebd45a-9463-46db-9ae0-14a51d8e6a94)
+![1748605855402](image/08-Editing-the-ruleset/1748605855402.png)
 
 After clicking "Accept" these rules will be added to the table.
 
-![Added rules.](./images/media/image193.png)
+![1748605871259](image/08-Editing-the-ruleset/1748605871259.png)
 
 After clicking the "Add rule" button, all rules will be added to the rules table.
 
@@ -104,7 +104,7 @@ Rule with added condition:
 
 ![Rule with added condition.](https://github.com/ruleminer/ruleminer/assets/18016634/3a9aa2a7-7f05-43d5-8dad-c7dcc9bd923e)
 
-In addition, on the right side of the editor you can see metrics evaluating the rule's quality. These are the same metrics that are currently selected and visible in the rules table on the Rules tab. When a condition is added or edited, an indication of how much the value of the metric has improved (green) or worsened (red) will appear next to the value of the metrics.  
+In addition, on the right side of the editor you can see metrics evaluating the rule's quality. These are the same metrics that are currently selected and visible in the rules table on the Rules tab. When a condition is added or edited, an indication of how much the value of the metric has improved (green) or worsened (red) will appear next to the value of the metrics.
 
 During rule editing, the user can also undo or redo the editing using the arrows.
 
@@ -118,18 +118,18 @@ After clicking "Save edit", the rule will be modified in the rule table:
 
 There is an Active column in the rules table. By default, all rules are active and are part of the ruleset. However, you can disable the activity of a rule by unchecking the checkbox in the Active column. Then this rule is not taken into account when recalculating indicators.
 
-![A ruleset with all active rules.](./images/media/image200.png)
+![1748605941278](image/08-Editing-the-ruleset/1748605941278.png)
 
 To show this, in the following set of rules, 5 rules that indicate the class "no" were excluded. The indices describing the model's prediction
 quality and the set of rules changed after the conversion (the conversion of the indices is described in Section [09 Indicators recalculation](09-Indicators-recalculation)) as follows:
 
 Before:
 
-![Indicators of a ruleset with all active rules.](https://github.com/ruleminer/ruleminer/assets/18016634/64042a69-f075-46ef-8a03-d6aec064b630)
+![1748605982933](image/08-Editing-the-ruleset/1748605982933.png)
 
 After:
 
-![Indicators of a ruleset with selected active rules.](https://github.com/ruleminer/ruleminer/assets/18016634/718bb659-761e-4777-9d98-e3f3fe8d2aa8)
+![1748605996978](image/08-Editing-the-ruleset/1748605996978.png)
 
 The ability to disable rule gives you the ability to see how a ruleset will behave without the rules in question, without having to delete or lose them. You can restore the activity of a rule at any time. Note that if you save the ruleset (which is described in detail in section [12 Saving the ruleset](12-Saving-the-ruleset)) only active rules are saved.
 
@@ -143,19 +143,19 @@ Suppose a user has 3 different sets of rules (generated with different parameter
 
 1\. Duplication of one of the rulesets:
 
-![Context menu of a ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/19455a7f-e229-432c-ae3e-660a4281220c)
+![1748606035878](image/08-Editing-the-ruleset/1748606035878.png)
 
 ![Duplicate ruleset window.](https://github.com/ruleminer/ruleminer/assets/18016634/20a1ea6e-0bc5-4139-b1c0-c7b926613fa7)
 
-![Duplicated ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/5ec2d683-36e3-40df-9804-a2bdd901b062)
+![1748606062072](image/08-Editing-the-ruleset/1748606062072.png)
 
 2\. On this set, sort the rules by precision. This can be done by clicking on the column name "Precision". It is possible to sort by several columns at the same time - then you need to press "shift" and select one by one the columns by which you want to sort:
 
-![A ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/ccc509f8-2699-4ffc-86b6-b80d9b57a200)
+![1748606094868](image/08-Editing-the-ruleset/1748606094868.png)
 
 3\. Remove rules from the set that do not meet the assumptions, i.e. have a precision of less than 0.75:
 
-![Ruleset with removed selected rules.](https://github.com/ruleminer/ruleminer/assets/18016634/8dfe40bb-2324-4672-b1fa-28f6fdca233e)
+![1748606119498](image/08-Editing-the-ruleset/1748606119498.png)
 
 4\. Then switch to another set of rules from which you want to select rules, sort it by Precision and select rules that meet the assumptions. A given rule can be selected by clicking on it using the left mouse button. If you want to select several rules at the same time, you can use shift (then all rules are selected between those on which you click while holding shift) or Ctrl (then the rules that you click while holding Ctrl will be selected).
 
@@ -192,6 +192,7 @@ In this window, provide the name of the filtered ruleset (a new filtered ruleset
   * For survival problems: *Integrated Brier Score*
 
 The filtering process ends when all rules are considered or is interrupted if the resulting ruleset has the same quality as the input set. Rules are added to the resulting set according to the order established by the quality assessment measure
+
 * **Backward**: A method similar to the Forward method, but working on a descending basis. If removing a rule does not decrease the classifier's quality, it is removed.
 
 If the Forward or Backward algorithm is chosen, there is an additional option to specify by what percentage the quality of the ruleset prediction can decrease.

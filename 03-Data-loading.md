@@ -2,7 +2,7 @@
 
 Since the RuleMiner tool is used to generate rules based on datasets
 loaded into the application, in order to get started the user must load
-the dataset for which rule will be generated.  
+the dataset for which rule will be generated.
 The user can either load the data while adding a new project (the next
 steps of the wizard that supports adding a new project) or add it to an
 existing project using the Add **New Dataset** button, and then go
@@ -10,7 +10,6 @@ through the same steps of the wizard - **Choose File, Data Format,
 Column Configuration** and **Dataset Information**.
 
 ![Steps of adding a dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/b41392c5-123b-4ec5-97fc-613fa2decbd1)
-
 
 ### Step _Choose file_
 
@@ -37,31 +36,29 @@ to the next wizard window.
 In the **Data Format** step, the user must specify basic information
 regarding the data file to be loaded:
 
-1.  **Does the file have a header?** - a tag indicating whether column
-    headers are placed in the first row of the file. If this option is
-    checked, then automatically, the values from the first row will
-    become column names. If not, then the column names will be created
-    automatically as 0,1,..., N-1, where N is the number of columns.
-
-2.  **Choose encoding** - the code page of the file UTF-8.
+1. **Does the file have a header?** - a tag indicating whether column
+   headers are placed in the first row of the file. If this option is
+   checked, then automatically, the values from the first row will
+   become column names. If not, then the column names will be created
+   automatically as 0,1,..., N-1, where N is the number of columns.
+2. **Choose encoding** - the code page of the file UTF-8.
 
 **Note**: It is required that the CSV file has UTF-8 encoding.
 
-3.  **Separator** - a character that separates consecutive columns in
-    CSV files. It is usually a comma or semicolon.
-
-4.  **Decimal value** - a character that separates values in
-    floating-point numbers, such as 1.23 (then select a period ”.”) or
-    1,23 (then select a comma “,”).
+3. **Separator** - a character that separates consecutive columns in
+   CSV files. It is usually a comma or semicolon.
+4. **Decimal value** - a character that separates values in
+   floating-point numbers, such as 1.23 (then select a period ”.”) or
+   1,23 (then select a comma “,”).
 
 **Note**: If a comma is selected and the delimiter is also a comma,
 floating point values should be passed in quotation marks.
 
-5.  **Missing values**- specifies which character indicates missing
-    (unknown) values. In some datasets, missing values are marked, for
-    example, as a question mark "?" - in such a situation, a question
-    mark should be placed in the field. If the user does not enter
-    anything, only empty values are considered as missing values.
+5. **Missing values**- specifies which character indicates missing
+   (unknown) values. In some datasets, missing values are marked, for
+   example, as a question mark "?" - in such a situation, a question
+   mark should be placed in the field. If the user does not enter
+   anything, only empty values are considered as missing values.
 
 Using the **Previous** button, the user can go back to the previous step
 of the wizard. The **Preview** table presents the first nine rows from
@@ -79,9 +76,8 @@ information regarding the loaded columns.
 
 The user can choose what type the preset column is:
 
-  - **Numerical** - dedicated to integers and floating-point numbers,
-
-  - **Nominal** - dedicated to character and logical fields.
+- **Numerical** - dedicated to integers and floating-point numbers,
+- **Nominal** - dedicated to character and logical fields.
 
 From the drop-down list, the user can select the **decision column**.
 
@@ -102,7 +98,7 @@ previous steps.
 After completing the required information, the user should press
 **Next** to proceed to the next window.
 
-![Column configuration window.](https://github.com/ruleminer/ruleminer/assets/18016634/5afbf597-92d3-4b9d-b076-534c4bfed2b9)
+![1748516198971](image/03-Data-loading/1748516198971.png)
 
 ### Step _Dataset information_
 
@@ -111,16 +107,15 @@ the loaded dataset.
 
 On the window, the user must:
 
-  - fill the **Dataset name** field,
-
-  - fill the **Dataset description** field.
+- fill the **Dataset name** field,
+- fill the **Dataset description** field.
 
 By using the **Previous** button or selecting the previous step number
 in the progress bar, the user can go back to the previous step of the
 wizard. By selecting another number, one can go back to one of the
 previous steps.
 
-![Dataset information window](https://github.com/ruleminer/ruleminer/assets/18016634/425a38fd-0688-4ae7-ae6e-378124982887)
+![1748516247265](image/03-Data-loading/1748516247265.png)
 
 After filling in the required information, in order to save the project
 together with the loaded dataset or the dataset itself, the user
@@ -128,4 +123,4 @@ should press the **Save** button.
 
 After pressing **Save**, the project with a dataset will be shown in the RuleMiner application.
 
-![New project and an uploaded dataset.](https://github.com/ruleminer/ruleminer/assets/18016634/7bcfe8bf-96b2-48e8-8d14-eaaa03480cc4)
+![1748590849253](image/03-Data-loading/1748590849253.png)

@@ -1,6 +1,6 @@
 ## Prediction for a new dataset without a decision attribute
 
-A ruleset is generated on a dataset with a label (decision attribute). This label can be text (classification) or a number (regression). The application allows for uploading datasets without a label for prediction using a previously generated ruleset.  
+A ruleset is generated on a dataset with a label (decision attribute). This label can be text (classification) or a number (regression). The application allows for uploading datasets without a label for prediction using a previously generated ruleset.
 
 The uploaded dataset must contain the same attributes as the ruleset. This process proceeds as follows:
 
@@ -11,7 +11,6 @@ The uploaded dataset must contain the same attributes as the ruleset. This proce
 A user who created their rule model can use this functionality to make predictions on new data, which is particularly useful in situations where new data is regularly collected. For example:
 
 * **Own Company**: A business owner can create an ML model to predict product demand. After creating the model, they can regularly upload new sales data to get current demand forecasts, which helps better manage inventory and optimize purchasing processes.
-
 * **Scientific Research**: A scientist can create an ML model to analyze data from experiments. After collecting new data, they can upload it to the application to get immediate prediction results, accelerating the analysis process and allowing for faster conclusions.Dzięki tej funkcjonalności, użytkownicy mają możliwość efektywnego wykorzystania swoich modeli regułowych do uzyskiwania wartościowych prognoz na podstawie nowych, nieetykietowanych danych, co znacząco zwiększa użyteczność i wszechstronność aplikacji.
 
 Thanks to this functionality, users can effectively use their rule models to obtain valuable forecasts based on new, unlabeled data, significantly increasing the application's usability and versatility.
@@ -26,7 +25,7 @@ After filling in the information and selecting the dataset, click the button:
 
 During the prediction process, the button will be grayed out, and an icon will spin.
 
-![Generating icon.](https://github.com/ruleminer/ruleminer/assets/18016634/5cb3c87c-739e-4c2c-a192-0ac399d7909f)
+![1748610706956](image/15-Prediction-for-a-new-dataset-without-a-decision-attribute/1748610706956.png)
 
 After the prediction is complete, a message will be displayed in the application:
 

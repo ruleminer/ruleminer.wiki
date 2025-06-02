@@ -53,9 +53,9 @@ In survival analysis, the conclusion specifies the estimated survival probabilit
 * **probabilities**: A list of numerical values representing the estimated survival probabilities at successive time points.
 * **times**: A list of numerical values corresponding to the times for which the survival probabilities are specified.
 
-If the conclusion is not clearly specified, the estimation of survival probabilities and times will be automatically performed by the application.  
+If the conclusion is not clearly specified, the estimation of survival probabilities and times will be automatically performed by the application.
 
-<ins>For survival problems, it is recommended not to set the conclusion.</ins>
+`<ins>`For survival problems, it is recommended not to set the conclusion.`</ins>`
 
 #### Examples of prepared rules
 
@@ -79,7 +79,7 @@ If the conclusion is not clearly specified, the estimation of survival probabili
 
 ### File format .json
 
-A .json file can be created manually, automatically using own tool, or using the decision-rules library: [https://github.com/ruleminer/decision-rules](https://github.com/ruleminer/decision-rules). It is recommended to use the decision-rules library.  
+A .json file can be created manually, automatically using own tool, or using the decision-rules library: [https://github.com/ruleminer/decision-rules](https://github.com/ruleminer/decision-rules). It is recommended to use the decision-rules library.
 
 The .json file format varies depending on the problem.
 
@@ -231,7 +231,7 @@ Each rule contains the following fields:
     * **negated**: Information on whether the condition is negated.
     * **attributes**: Indices of attributes used in the condition.
     * **left**: Left side of the comparison in the numerical condition.
-    * **right**: Right side of the comparison in the numerical condition  
+    * **right**: Right side of the comparison in the numerical condition
     * **left_closed**: Information on whether the interval on the left side is closed.
     * **right_closed**: Information on whether the interval on the right side is closed.
 * **conclusion**: The conclusion of the rule.
@@ -355,6 +355,7 @@ Each rule contains the following fields:
 * **uuid**: Unique identifier of the rule.
 * **string**: Textual description of the rule in the IF ... THEN ... format.
 * **premise**: The condition of the rule, which can be of type compound or elementary.
+
   * **type**: Type of condition (compound or elementary).
   * **operator**: Logical operator (CONJUNCTION for "AND", DISJUNCTION for "OR").
   * **subconditions**: List of subconditions if the condition is of type compound.
@@ -367,6 +368,7 @@ Each rule contains the following fields:
     * **left_closed**: Information on whether the interval on the left side is closed.
     * **right_closed**: Information on whether the interval on the right side is closed.
 * **conclusion**: The conclusion of the rule.
+
   * **low**: Lower bound of the predicted value.
   * **high**: Upper bound of the predicted value.
   * **fixed**: Information on whether the value is fixed.
@@ -377,7 +379,6 @@ Each rule contains the following fields:
   * **train_covered_y_mean**: Mean value of the decision attribute in the training set.
 
   Thanks to this .json file structure, the application can import rulesets and their metadata, allowing flexible management and analysis of rules.
-
 
 #### Survival
 
@@ -472,21 +473,14 @@ The *meta* section contains information about attributes, the decision attribute
 ```
 
 * **attributes**: List of all attributes used in the rules.
-
 * **decision_attribute**: The name of the decision attribute predicted by the rules.
-
 * **default_conclusion**: Default conclusion containing detailed survival data
 
-    * **times**: List of survival times.
-
-    * **events_count**: Number of events at a given time.
-
-    * **at_risk_count**: Number of individuals at risk at a given time.
-
-    * **probabilities**: Probability of survival at a given time.
-
-    * **censored_count**: Number of censored individuals at a given  
-
+  * **times**: List of survival times.
+  * **events_count**: Number of events at a given time.
+  * **at_risk_count**: Number of individuals at risk at a given time.
+  * **probabilities**: Probability of survival at a given time.
+  * **censored_count**: Number of censored individuals at a given
 * **survival_time_attribute*: The name of the attribute describing survival time.
 
 ##### *Rules* section
@@ -606,11 +600,11 @@ Thanks to this .json file structure, the application can import rulesets and the
 
 To import a ruleset in the application, right-click on the dataset in the project tree and select the "Import a ruleset" option.
 
-![Import a ruleset option.](https://github.com/ruleminer/ruleminer/assets/18016634/2cab2176-3d78-408b-b2ae-4c31fe4d46ec)
+![1748609623610](image/13-Import-ruleset/1748609623610.png)
 
 A modal window will open.
 
-![Import a ruleset window.](https://github.com/ruleminer/ruleminer/assets/18016634/c70f1b82-f4d7-47ff-8f11-8e98bbd999f8)
+![1748609637570](image/13-Import-ruleset/1748609637570.png)
 
 In this window, provide the name of the filtered ruleset, optionally a description, and select a measure to resolve conflicts during prediction. Then, the user can drag and drop or click to choose the file containing the ruleset they want to import.
 

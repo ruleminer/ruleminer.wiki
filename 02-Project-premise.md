@@ -6,13 +6,12 @@ Press the **New project** button on the first application window to add a projec
 
 **Note:** If the user is on any other application window after pressing the application logo ![RuleMiner logo.](https://github.com/ruleminer/ruleminer/assets/18016634/4300f499-78f4-451a-a989-1c845dfe3e46), they will be redirected to the first application window, from where they can already add a new project or open the projects they had added.
 
-![Start page of RuleMiner application.](https://github.com/ruleminer/ruleminer/assets/18016634/f549135d-d9fc-4ce1-a159-ad178896c75f)
-
+![1748510036823](image/02-Project-premise/1748510036823.png)
 
 Then complete the fields:
 
-  - The name of the project
-  - Project description
+- The name of the project
+- Project description
 
 First of all, specify the **purpose of the project**, that is, whether
 the project will contain classification, regression, or survival data,
@@ -26,5 +25,3 @@ application - all these steps are described in the next section.
 destination-specific parameters and functionalities.
 
 ![New project window.](https://github.com/ruleminer/ruleminer/assets/18016634/cec26ec4-22ed-4aef-8b8a-bac3029d9ad7)
-
-
