@@ -12,7 +12,7 @@ The "Rules" section shows all the rules that comprise the rule model. The rules 
 
 On the "Rules" tab, we can track all the rules created by the system. There are 10 rules generated for this dataset.
 
-![1748606275625](image/10-Description-of-the-results-obtained/1748606275625.png)
+![1749456561162](image/10-Description-of-the-results-obtained/1749456561162.png)
 
 Next to each rule is information about the precision and coverage of the rule.
 
@@ -169,7 +169,7 @@ $$
 
 MAE measures the average of forecast error in original units, which makes it easy to understand and interpret. The smaller the MAE value, the better the fit of the regression model to the data, as this means less skewness between forecasts and actual values.
 
-**R`<sup>`2`</sup>`** - The R`<sup>`2`</sup>` measure (also called the coefficient of determination) describes how much of the variance in the values predicted by the model can be explained by the independent variables included in the model. This measure gives information about the fit of the model. The best value is 1 and indicates a perfect fit of the model to the data, i.e. that all variance in the target data is explained by the model. R`<sup>`2`</sup>` = 0 means that the model does not explain any variance in the target data; that is, the model does no better in predicting the data than the simple average of the target values. An R`<sup>`2`</sup>` value less than 0 means that the model is worse than the simple average of the target values. Formally, R`<sup>`2`</sup>` is calculated as 1 minus the ratio of the sum of squares of model errors (SSE - Sum of Squares Error) to the sum of squares of differences between the target values and their mean (SST - Total Sum of Squares). This can be represented by the formula:
+**R `<sup>`2 `</sup>`** - The R `<sup>`2 `</sup>` measure (also called the coefficient of determination) describes how much of the variance in the values predicted by the model can be explained by the independent variables included in the model. This measure gives information about the fit of the model. The best value is 1 and indicates a perfect fit of the model to the data, i.e. that all variance in the target data is explained by the model. R `<sup>`2 `</sup>` = 0 means that the model does not explain any variance in the target data; that is, the model does no better in predicting the data than the simple average of the target values. An R `<sup>`2 `</sup>` value less than 0 means that the model is worse than the simple average of the target values. Formally, R `<sup>`2 `</sup>` is calculated as 1 minus the ratio of the sum of squares of model errors (SSE - Sum of Squares Error) to the sum of squares of differences between the target values and their mean (SST - Total Sum of Squares). This can be represented by the formula:
 
 $$
 R^{2} = 1 - \frac{
@@ -450,7 +450,7 @@ $$
 
 It takes values from -1 to 1. MCC takes into account all elements of the confusion matrix and provides a single value that reflects the quality of the classification. Values close to 1 indicate a perfect match, values close to -1 indicate an inverse match, and values close to 0 indicate no relationship.
 
-**PPV** - Positive Predictive Value, is a measure used in identifying positive cases. PPV measures the ratio of the number of true positive cases (True Positives, TP) to the sum of true positive cases and false positive cases (False Positives, FP). It can be written using the following formula: 
+**PPV** - Positive Predictive Value, is a measure used in identifying positive cases. PPV measures the ratio of the number of true positive cases (True Positives, TP) to the sum of true positive cases and false positive cases (False Positives, FP). It can be written using the following formula:
 
 $$
 PPV = \frac{TP}{TP + FP}

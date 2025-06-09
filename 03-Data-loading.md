@@ -123,4 +123,4 @@ should press the **Save** button.
 
 After pressing **Save**, the project with a dataset will be shown in the RuleMiner application.
 
-![1748590849253](image/03-Data-loading/1748590849253.png)
+![1749132354677](image/03-Data-loading/1749132354677.png)

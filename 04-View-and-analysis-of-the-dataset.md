@@ -16,7 +16,7 @@ For each set, the number of columns and rows are displayed.
 
 ![1748590888440](image/04-View-and-analysis-of-the-dataset/1748590888440.png)
 
-Using standard mechanisms, i.e., sorting, the user can view the contents of the loaded dataset. With filtering, they can limit the range of data shown, and with the **Show column selection** option, they can include/exclude the columns of their choice.
+Using standard mechanisms, i.e., sorting, the user can view the contents of the loaded dataset. With filtering, they can limit the range of data shown, and with the **Column selection** option, they can include/exclude the columns of their choice.
 
 ![1748590909152](image/04-View-and-analysis-of-the-dataset/1748590909152.png)
 

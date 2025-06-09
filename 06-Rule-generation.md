@@ -151,7 +151,8 @@ clicking the Processes button in the lower left corner of the application:
 
 ![](./images/media/image63.png)
 
-![1748591813096](image/06-Rule-generation/1748591813096.png)
+![Generate a ruleset option.](https://github.com/ruleminer/ruleminer/assets/18016634/bfdb9921-4c77-4623-b5ad-193b952f96b0)
+
 
 If the Generate button is inactive or nothing happens, when you click it, check that you have named the ruleset and accepted the answers in the survey.
 
@@ -200,7 +201,7 @@ clicking the Processes button in the lower left corner of the application:
 
 ![](./images/media/image63.png)
 
-![1748591813096](image/06-Rule-generation/1748591813096.png)
+![Generate a ruleset option.](https://github.com/ruleminer/ruleminer/assets/18016634/bfdb9921-4c77-4623-b5ad-193b952f96b0)
 
 If the Generate button is inactive or nothing happens when you click it, check that you have named the ruleset and accepted the answers in the survey.
 

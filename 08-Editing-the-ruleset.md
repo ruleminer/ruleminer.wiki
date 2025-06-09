@@ -56,15 +56,15 @@ In addition to creating a new rule, the user can also add a rule from an existin
 
 And then on the displayed window by selecting the option "Select rules from existing ruleset". After pressing it, a tree will appear from which you can select the set of rules you are interested in:
 
-![List of available rulesets.](./images/media/image191.png)
+![1749455926573](image/08-Editing-the-ruleset/1749455926573.png)
 
 And then, after selecting a set of rules, select the rules of interest from it:
 
-![1748605855402](image/08-Editing-the-ruleset/1748605855402.png)
+![1749455938576](image/08-Editing-the-ruleset/1749455938576.png)
 
 After clicking "Accept" these rules will be added to the table.
 
-![1748605871259](image/08-Editing-the-ruleset/1748605871259.png)
+![1749455948086](image/08-Editing-the-ruleset/1749455948086.png)
 
 After clicking the "Add rule" button, all rules will be added to the rules table.
 
@@ -118,18 +118,18 @@ After clicking "Save edit", the rule will be modified in the rule table:
 
 There is an Active column in the rules table. By default, all rules are active and are part of the ruleset. However, you can disable the activity of a rule by unchecking the checkbox in the Active column. Then this rule is not taken into account when recalculating indicators.
 
-![1748605941278](image/08-Editing-the-ruleset/1748605941278.png)
+![1749451219584](image/08-Editing-the-ruleset/1749451219584.png)
 
 To show this, in the following set of rules, 5 rules that indicate the class "no" were excluded. The indices describing the model's prediction
 quality and the set of rules changed after the conversion (the conversion of the indices is described in Section [09 Indicators recalculation](09-Indicators-recalculation)) as follows:
 
 Before:
 
-![1748605982933](image/08-Editing-the-ruleset/1748605982933.png)
+![1749451250769](image/08-Editing-the-ruleset/1749451250769.png)
 
 After:
 
-![1748605996978](image/08-Editing-the-ruleset/1748605996978.png)
+![1749451283088](image/08-Editing-the-ruleset/1749451283088.png)
 
 The ability to disable rule gives you the ability to see how a ruleset will behave without the rules in question, without having to delete or lose them. You can restore the activity of a rule at any time. Note that if you save the ruleset (which is described in detail in section [12 Saving the ruleset](12-Saving-the-ruleset)) only active rules are saved.
 
@@ -143,23 +143,23 @@ Suppose a user has 3 different sets of rules (generated with different parameter
 
 1\. Duplication of one of the rulesets:
 
-![1748606035878](image/08-Editing-the-ruleset/1748606035878.png)
+![1749454554795](image/08-Editing-the-ruleset/1749454554795.png)
 
 ![Duplicate ruleset window.](https://github.com/ruleminer/ruleminer/assets/18016634/20a1ea6e-0bc5-4139-b1c0-c7b926613fa7)
 
-![1748606062072](image/08-Editing-the-ruleset/1748606062072.png)
+![1749454598234](image/08-Editing-the-ruleset/1749454598234.png)
 
 2\. On this set, sort the rules by precision. This can be done by clicking on the column name "Precision". It is possible to sort by several columns at the same time - then you need to press "shift" and select one by one the columns by which you want to sort:
 
-![1748606094868](image/08-Editing-the-ruleset/1748606094868.png)
+![1749454614820](image/08-Editing-the-ruleset/1749454614820.png)
 
 3\. Remove rules from the set that do not meet the assumptions, i.e. have a precision of less than 0.75:
 
-![1748606119498](image/08-Editing-the-ruleset/1748606119498.png)
+![1749455766936](image/08-Editing-the-ruleset/1749455766936.png)
 
 4\. Then switch to another set of rules from which you want to select rules, sort it by Precision and select rules that meet the assumptions. A given rule can be selected by clicking on it using the left mouse button. If you want to select several rules at the same time, you can use shift (then all rules are selected between those on which you click while holding shift) or Ctrl (then the rules that you click while holding Ctrl will be selected).
 
-![Selection of rules from a ruleset.](https://github.com/ruleminer/ruleminer/assets/18016634/e8986c42-aa2f-4f05-90cd-08a4edb4d1f7)
+![1749455880632](image/08-Editing-the-ruleset/1749455880632.png)
 
 Once selected, click on the selected area with the right mouse button. The following context menu will appear:
 
@@ -167,7 +167,7 @@ Once selected, click on the selected area with the right mouse button. The follo
 
 In it, select the "Copy" option, and then choose the ruleset to which you want to move the selected rules.
 
-![Copied ruleset.](./images/media/image210.png)
+![1749455861225](image/08-Editing-the-ruleset/1749455861225.png)
 
 The rules will be moved to the selected ruleset, and it will be opened and displayed to the user.
 

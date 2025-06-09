@@ -4,17 +4,17 @@ An important feature of the system is the ability to recalculate indicators, i.e
 
 To illustrate this, the following pictures show a situation where a rule is removed.
 
-![1748606167942](image/09-Indicators-recalculation/1748606167942.png)
+![1749456426769](image/09-Indicators-recalculation/1749456426769.png)
 
-![1748606194182](image/09-Indicators-recalculation/1748606194182.png)
+![1749456440043](image/09-Indicators-recalculation/1749456440043.png)
 
 After removing the rule, the mentioned icon appears above the tables.
 
-![1748606222940](image/09-Indicators-recalculation/1748606222940.png)
+![1749456457710](image/09-Indicators-recalculation/1749456457710.png)
 
 After clicking on it, the indicators are recalculated in the corresponding tables.
 
-![1748606222940](image/09-Indicators-recalculation/1748606222940.png)
+![1749456487464](image/09-Indicators-recalculation/1749456487464.png)
 
 In this case, you can see that after the recalculation, the statistic for the number of rules in the table "Characteristics of the ruleset" changed—it dropped from 10 to 9, which coincides with the fact that one rule was removed from the ruleset.
 

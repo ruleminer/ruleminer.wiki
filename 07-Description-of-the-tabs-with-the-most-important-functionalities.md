@@ -19,7 +19,9 @@ The following columns are available in the **Rules** table:
 - **Precision** - the precision of the rule,
 - **Coverage** - coverage of the rule.
 
-After clicking on the **Column Chooser** icon![Column chooser icon.](https://github.com/ruleminer/ruleminer/assets/18016634/82883ff6-6cf2-4c6d-89c5-1a3790bbd07f), located in the upper right corner of the window, the user can select the indicators describing the rule he wants to display in the list of rules.
+After clicking on the **Column Selection** button, located in the upper right corner of the window, the user can select the indicators describing the rule he wants to display in the list of rules.
+
+![1749132300048](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1749132300048.png)
 
 ![1748597804249](image/07-Description-of-the-tabs-with-the-most-important-functionalities/1748597804249.png)
 
