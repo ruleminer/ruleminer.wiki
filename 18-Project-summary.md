@@ -22,5 +22,5 @@ The Memory Utilization Level section presents the amount of storage currently us
 
 Project Summary window.
 
-<img width="1906" height="414" alt="image" src="https://github.com/user-attachments/assets/590d547d-8d5c-4ede-8604-803e537aa7a4" />
+<img width="1000" alt="Project Summary" src="https://github.com/user-attachments/assets/590d547d-8d5c-4ede-8604-803e537aa7a4" />
 
