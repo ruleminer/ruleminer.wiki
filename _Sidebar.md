@@ -18,3 +18,4 @@
 15. [Prediction for a new dataset without a decision attribute](./15-Prediction-for-a-new-dataset-without-a-decision-attribute)
 16. [Report generation](./16-Report-generation)
 17. [Process tracking](./17-Process-tracking)
+18. [Project summary}(./18-Project-summary)
