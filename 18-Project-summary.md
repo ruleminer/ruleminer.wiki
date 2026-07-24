@@ -2,7 +2,7 @@
 
 The Project Summary page provides an overview of all projects available in the workspace. It allows users to quickly access project information, monitor resource usage, and manage existing projects.
 
-Project Summary window.
+_Project Summary window._
 
 <img width="1000" alt="Project Summary" src="https://github.com/user-attachments/assets/590d547d-8d5c-4ede-8604-803e537aa7a4" />
 
@@ -21,7 +21,7 @@ For each project, the following information is displayed:
 
 Users can open an existing project by selecting its name from the list. Projects that are no longer needed can be removed using the Delete option.
 
-By clicking on a project row, additional information about the datasets belonging to the selected project is displayed. This allows users to review datasets associated with the project without opening it.
+By clicking on a project row, the list of datasets belonging to the selected project is expanded and displayed.
 
 The Memory Utilization Level section presents the amount of storage currently used by datasets in relation to the total storage capacity available to the user. This helps users monitor resource consumption and manage stored data efficiently.
 
