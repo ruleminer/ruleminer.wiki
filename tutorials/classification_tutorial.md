@@ -5,6 +5,32 @@ html:
   offline: true
   toc: undefined
 ---
+<!-- omit in toc -->
+# Table of Contents
+  
+- [RuleMiner - classification project](#ruleminer---classification-project)
+- [Project creation](#project-creation)
+- [Dataset exploration](#dataset-exploration)
+- [Splitting the dataset](#splitting-the-dataset)
+- [Rule generation](#rule-generation)
+- [Process tracking](#process-tracking)
+- [Analysis of the generated ruleset](#analysis-of-the-generated-ruleset)
+  - [Ruleset characteristics and prediction quality](#ruleset-characteristics-and-prediction-quality)
+  - [Attribute and condition importance](#attribute-and-condition-importance)
+  - [Rule coverage](#rule-coverage)
+  - [Visualization](#visualization)
+- [Prediction](#prediction)
+- [Prediction quality](#prediction-quality)
+- [Explaining individual decisions](#explaining-individual-decisions)
+- [A second ruleset - advanced configuration](#a-second-ruleset---advanced-configuration)
+- [Comparison of rulesets](#comparison-of-rulesets)
+- [User-driven rule induction](#user-driven-rule-induction)
+  - [Defining expert rules](#defining-expert-rules)
+  - [Configuration of user-driven induction](#configuration-of-user-driven-induction)
+  - [The resulting ruleset](#the-resulting-ruleset)
+- [Comparison of all rulesets](#comparison-of-all-rulesets)
+- [Summary](#summary)
+
 
 # RuleMiner - classification project
 
@@ -19,20 +45,20 @@ The tutorial follows the complete analytical path: loading the data, exploring i
 
 After loging, the user can create a new project - a project groups one or more datasets together with all rulesets and reports created for them. Data loading is organised as a five-step wizard (see also [03 Data loading](https://github.com/ruleminer/ruleminer/wiki/03-Data-loading)):
 
-1. In the first step the user gives the project a name and chooses problem of analysis. RuleMiner supports classification, regression and survival analysis. For `seismic-bumps` the decision attribute is nominal, so **classification** is selected.
+1. In the first step, give the project a name and choose the problem of analysis. RuleMiner supports classification, regression, and survival analysis. For the seismic-bumps dataset, the decision attribute is nominal, so select the **Classification** option. For the purposes of this tutorial, we're using the name `Tutorial - seismic-bumps`, but you don't have to stick with it. Feel free to name the project whatever you like.
 
 ![Project information](images/classification/001_new_project.png)
 
-2. In the second step the CSV file with the data is uploaded.
-3. Here the user declares how the file should be parsed and whichcolumns shoul be imported - attributes that are irrelevant for the analysis (identifiers, comments, etc.) can be dropped already at this stage. In this case study all 19 columns are kept.
+2. In the second step, upload the CSV file containing the data. If you accidentally upload the wrong file, simply close the project and create it again.
+3. In this step, specify how the file should be parsed and which columns should be imported. Attributes that are irrelevant to the analysis, such as identifiers or comments, can be excluded at this stage. In this case study, all 19 columns are retained.
 
 ![Data format and selection of columns](images/classification/002_selection_of_columns.png)
 
-4. User can choose the type of every column (nominal or numerical) and the decision column is selected. For `seismic-bumps` the attributes `seismic`, `seismoacoustic`, `shift` and `ghazard` are nominal, the remaining ones are numerical, and `class` is set as the decision column.
+4. 4. In this step, select the data type for each column (nominal or numerical) and choose the decision column.For `seismic-bumps` the attributes `seismic`, `seismoacoustic`, `shift` and `ghazard` are nominal, the remaining ones are numerical, and `class` is set as the decision column.
 
 ![Column types and decision column](images/classification/003_column_types.png)
 
-5. The last step is the name and the optional description of the dataset. After clicking `Save` the project is created.
+5. The last step is the name and the optional description of the dataset. In this example, we named the dataset `seismic-bumps` and left the description field empty. After clicking `Save` the project is created.
 
 ![Dataset name](images/classification/004_dataset_name.png)
 
@@ -42,14 +68,11 @@ The newly created dataset opens in the `Dataset` tab. The table can be filtered 
 
 ![Dataset view](images/classification/005_new_project.png)
 
-The `Dataset statistics` provide information about the dataset and performs a sanity check of the attributes. It reports suspicious columns - for example columns that are almost constant or that look like identifiers. For this dataset no suspicious columns were found.
+The `Dataset Statistics` tab provides information about the dataset and performs a sanity check on its attributes. It identifies potentially suspicious columns, such as those that are nearly constant or appear to contain identifiers. We can see that the `seismic-bumps` dataset  the following message is displayed: *"Most of the values in the column are the same"* for the columns `ghazard`, `nbumps4`, `nbumps5`, `nbumps6`, `nbumps7`, and `nbumps89`.The table of numerical attributes gives the mean, minimum, maximum and the number of missing values for each attribute. 
 
-The table of numerical attributes gives the mean, minimum, maximum and the number of missing values for each attribute. 
-We can see taht in the `seismic-bumps` datasets there are no missing values.
+![Dataset statistics](images/classification/006_2_ndataset_statistics.png)
 
-![Dataset statistics](images/classification/006_ndataset_statistics.png)
-
-The `Charts` tab allows the distribution of every attribute to be inspected. The histogram of the decision attribute reveals the most important property of this dataset - a strong class imbalance.
+The `Charts` tab allows you to inspect the distribution of each attribute. The histogram of the decision attribute reveals the most important characteristic of this dataset: a strong class imbalance.
 
 ![Class distribution](images/classification/007_class_distribution.png)
 
@@ -61,11 +84,11 @@ This has direct consequences for the whole analysis:
 
 # Splitting the dataset
 
-To be able to evaluate the rules properly, the dataset is divided into a training and a test part. The operation is available from the dataset toolbar (see also [05 Operations on a dataset](https://github.com/ruleminer/ruleminer/wiki/05-Operations-on-a-dataset)).
+To be able to evaluate the rules properly, the dataset is divided into a training and a test part. To create training and test sets, click the dataset name in the panel on the left side of the screen, then select `Split dataset` from the drop-down menu. (see also [05 Operations on a dataset](https://github.com/ruleminer/ruleminer/wiki/05-Operations-on-a-dataset)).
 
 <!-- ![Split a dataset icon](images/classification/008_split_dataset_icon.png) -->
 
-In the dialog the user sets the size of the test set, the splitting method and the names of both resulting datasets. Three methods are available:
+In the dialog, set the size of the test set, the splitting method, and the names of the two resulting datasets. Three methods are available:
 
 | Method | Comment |
 | --- | --- |
@@ -73,7 +96,7 @@ In the dialog the user sets the size of the test set, the splitting method and t
 | **Random** | a simple random draw |
 | **Chronological** | keeps the order of examples |
 
-Here a **stratified** split with 30% of the examples in the test set was used.
+Here a **stratified** split with 30% of the examples in the test set was used. In this example, the training dataset was named `seismic-bumps_train_70` and the test dataset `seismic-bumps_test_30`
 
 ![Split a dataset](images/classification/009_split_dataset.png)
 
@@ -87,48 +110,50 @@ Rule induction is started from the toolbar of the dataset the rules are to be le
 
 ![Generate ruleset icon](images/classification/011_generate_rulest_icon.png)
 
-The user can either create rules **manually** (based on their domain knowledge) or generate them with the **RuleKit** algorithm. RuleKit offers two configuration modes:
+You can either create rules **manually**, based on your domain knowledge, or generate them automatically using the **RuleKit** algorithm. RuleKit provides two configuration modes:
 
 * **Simple** - four questions in plain language, from which RuleMiner derives the parameter values;
 * **Advanced** - user can set all algorithm parameters.
 
-In this tutorial we will first generate rules witht he `Simple` mode. It shows how te RuleMiner system can be used without any knowledge of the underlying algorithm. Details are described in [06 Rule generation](https://github.com/ruleminer/ruleminer/wiki/06-Rule-generation).
+In this tutorial, we will first generate rules using the `Simple` mode. This mode demonstrates how the RuleMiner system can be used without any knowledge of the underlying algorithm. For more information, see [06 Rule generation](https://github.com/ruleminer/ruleminer/wiki/06-Rule-generation).
 
-**Question 1 - aim of the analysis.** The purpose of this case study is to *understand* which conditions accompany seismic hazard, so `Knowledge discovery (data mining)` is chosen. 
-The second option would be used to create a highly predictive model.
+
+**Question 1: Analysis Objective.** The purpose of this case study is to understand the conditions associated with seismic hazard, so the `Knowledge discovery (data mining)` option is selected.
+The alternative option is intended for building a highly predictive model.
+In this example, the ruleset was named `ruleset_knowledge_discovery`.
 
 ![Aim of the analysis](images/classification/012_knowledge_discovery_ruleset.png)
 
-**Question 2 - generality vs precision.** More general rules cover more examples and are easier to interpret, but they may also cover counter-examples. In this case more general rules are choosen.
+**Question 2: Generality vs. Precision.** More general rules cover more examples and are easier to interpret, but they may also cover counter-examples. In this case, more general rules were chosen.
 
 ![Knowledge discovery](images/classification/013_knowledge_discovery_ruleset.png)
 
-**Question 3 - dataset quality.** The `seismic-bumps` data is a carefully prepared benchmark set, so the first answer is selected.
+**Question 3: Dataset Quality.** The `seismic-bumps` dataset is a carefully prepared benchmark dataset, so the first option is selected.
 
 ![Dataset quality](images/classification/014_knowledge_discovery_ruleset.png)
 
-**Question 4 - calculation time.** In this tutorial we decided to choose more time-consuming variant.
+**Question 4: Calculation Time.** In this tutorial, we chose the more time-consuming option.
 
 ![Calculation time](images/classification/015_knowledge_discovery_ruleset.png)
 
 Two additional options are available in the same window regardless of the configuration mode:
 
-* **User-driven rule induction** lets the user impose their own knowledge on the induction process - for example require or forbid selected attributes and conditions in the generated rules. This example will be shown in the futher part of this tutorial.
+* **User-driven rule induction** allows you to incorporate your domain knowledge into the induction process. For example, you can require or prohibit specific attributes or conditions in the generated rules. We will explore this feature later in the tutorial.
 * **Selection of attributes to be omitted** excludes chosen attributes from all rules.
 
-After clicking `Create` the rule induction process starts.
+After clicking `Create`, the rule induction process starts.
 
 # Process tracking
 
-Rule generation runs in the background, so the user can keep working. The `Processes` view shows active and completed tasks (see also [17 Process tracking](https://github.com/ruleminer/ruleminer/wiki/17-Process-tracking)). Here we can see the information about the process for the first induced ruleset.
+Rule generation runs in the background, allowing you to continue working without interruption. The `Processes` view displays both active and completed tasks (see also [17 Process tracking](https://github.com/ruleminer/ruleminer/wiki/17-Process-tracking)). Here, you can view information about the process associated with the first induced ruleset.
 
-For every completed task RuleMiner stores the full context of the run: the dataset it was executed on, the timestamps and duration, the number of generated rules and the complete list of algorithm parameters that were used.
+For every completed task, RuleMiner stores the full execution context, including the dataset on which it was executed, the timestamps and execution time, the number of generated rules, and the complete list of algorithm parameters used. To view these details, left-click the selected row in the process list.
 
 ![Processes](images/classification/016_processes.png)
 
 # Analysis of the generated ruleset
 
-The ruleset is available in the project tree, under the `Rulesets` section of the training dataset. It opens with a set of tabs covering the whole analytical workflow: `Rules`, `Rule coverage`, `Rule comparison`, `Visualization`, `Prediction`, `Prediction quality`, `Explain decisions` and `Details` (see [07 Description of the tabs](https://github.com/ruleminer/ruleminer/wiki/07-Description-of-the-tabs-with-the-most-important-functionalities)).
+The ruleset is available in the project tree under the `Rulesets` section of the training dataset. It opens with a set of tabs that support different stages of the analysis:`Rules`, `Rule coverage`, `Rule comparison`, `Visualization`, `Prediction`, `Prediction quality`, `Explain decisions` and `Details`  (see [07 Description of the tabs](https://github.com/ruleminer/ruleminer/wiki/07-Description-of-the-tabs-with-the-most-important-functionalities)).
 
 The `Rules` tab presents the induced rules together with their conclusion and metrics like precision or coverage. More characteristics can be shown by clicking `Columns selection` button. Each rule can be edited, deleted, deactivated or labelled.
 
@@ -139,11 +164,11 @@ Already at first glance the ruleset tells the story of the two classes:
 * rules for `class = 0` (no hazard) are shorter - for example `nbumps2 < 2.50 AND nbumps3 < 3.50 AND nbumps < 6.50` has a precision of 0.94 and covers 97% of the examples of that class.
 * rules for `class = 1` (hazard) are more complicated and much weaker - hazardous shifts are simply more complicated to describe.
 
-Thanks to the rules, the model is interpretable and the user without the data science background can analyse each of this rule.
+Thanks to the rules, the model is interpretable, allowing you to analyze each rule even without a data science background.
 
 ## Ruleset characteristics and prediction quality
 
-The `Prediction quality` tab evaluates the ruleset on a training dataset and show a list of measures with the characteristics of the ruleset itself.
+The `Prediction quality` tab evaluates the ruleset on a training dataset and show a list of measures with the characteristics of the ruleset itself. You can find this information on the `Rules` tab.
 
 ![Ruleset characteristics](images/classification/018_ruleset_characteristics.png)
 
@@ -164,7 +189,7 @@ We can see taht the created ruleset is compact - 21 rules cover the whole traini
 
 ## Attribute and condition importance
 
-RuleMiner can also present, separately for each class, how important each condition and each attribute is. It can be a significant information for understanding the dataset and for decision which attributes may not be needed.
+RuleMiner can also present, separately for each class, how important each condition and each attribute is. It can be a significant information for understanding the dataset and for decision which attributes may not be needed. To view this data, go to the `Rules` tab and scroll to the very bottom of the page.
 
 ![Attribute and condition importance](images/classification/019_attribute_and_condition_importance.png)
 
@@ -184,11 +209,11 @@ Deactivating a rule excludes it from prediction, so different variants of the ru
 
 ## Rule coverage
 
-The `Rule coverage` tab links the rules with the individual records. Every rule can be marked with `Show coverage`. Here we choosen to analyse rules 1 and 2.
+The `Rule coverage` tab links the rules to individual records in the dataset. Any rule can be marked using the `Show coverage` option. In this example, we selected Rules 1 and 2 for further analysis.
 
 ![Rule coverage selection](images/classification/020_rule_coverage_selection.png)
 
-Then we can see which examples from the dataset are covered by the selected rules. The `Consider only examples uniquely covered by the rule` option additionally can narrow the view to examples covered by exactly one of the selected rules, which shows what a rule really adds to the ruleset.
+You can then see which examples from the dataset are covered by the selected rules. The `Consider only examples uniquely covered by the rule` option further narrows the view to examples covered by exactly one of the selected rules. This makes it easier to understand what each rule contributes to the ruleset.
 
 The `Covered by x rules` column says how many rules of the whole ruleset describe a given example, and the `Prediction` and `Real (Class)` columns place the model decision next to the true value which gives the ability for quick overview where the model makes mistake.
 
@@ -197,8 +222,7 @@ The `Covered by x rules` column says how many rules of the whole ruleset describ
 ## Visualization
 
 The `Visualization` tab offers two views. The `Importance` view contains the importance tables discussed above; the `Ruleset` view makes it possible to analyse the ruleset in the graphical way.
-
-After selecting interesting rules on the panel on the left, each of its conditions can be switched on and off independently. The panel on the right reports how many examples of each class satisfy the currently selected conjunction, together with the resulting precision and coverage.
+After selecting one or more rules in the panel on the left, you can enable or disable each condition independently. The panel on the right shows how many examples from each class satisfy the currently selected conjunction, along with the corresponding precision and coverage values.
 
 ![Visualization of the ruleset](images/classification/022_ruleset_visualization.png)
 
@@ -208,7 +232,7 @@ Additionaly to rule numer 1, we also chosen some conditions from rules 7 and 9:
 
 ![Selected conditions of rule 9](images/classification/024_ruleset_visualization.png)
 
-The interactive graph is created on-the-go when user choose different conditions and rules. In this graph rules and conditions are nodes and the edges are labelled with the number of examples of each class covered by the condition the edge starts from (see [Visualization tab](https://github.com/ruleminer/ruleminer/wiki/07-Description-of-the-tabs-with-the-most-important-functionalities#visualization-tab)).
+The interactive graph is generated dynamically as you select different rules and conditions. In this graph rules and conditions are nodes and the edges are labelled with the number of examples of each class covered by the condition the edge starts from (see [Visualization tab](https://github.com/ruleminer/ruleminer/wiki/07-Description-of-the-tabs-with-the-most-important-functionalities#visualization-tab)).
 
 ![Graph visualization](images/classification/025_ruleset_visualization_graph.png)
 
@@ -253,13 +277,13 @@ Out of 51 hazardous shifts in the test set the model detected 31 and missed 20, 
 
 # Explaining individual decisions
 
-The `Explain decisions` tab answers the question why a particular example received a particular decision. After choosing an example from the dataset (or entering one manually), RuleMiner shows the true value of the decision attribute, the decision made by the model, and the complete list of rules that cover the example. This distinguishes rule-based models from black-box modles: the decision of the model is auditable. 
+The `Explain decisions` tab answers the question why a particular example received a particular decision. After choosing an example from the dataset (or entering one manually), RuleMiner shows the true value of the decision attribute, the decision made by the model, and the complete list of rules that cover the example. This distinguishes rule-based models from black-box modles: the decision of the model is auditable. Select example 911 from the dataset and test it.
 
 ![Explain decisions](images/classification/028_explain_decision.png)
 
 # A second ruleset - advanced configuration
 
-The rules described so far were generated with the simple configuration. A second ruleset is generated for the same training data with the `Advanced` configuration, which gives direct access to the parameters of the algorithm.
+The rules described so far were generated with the simple configuration. A second ruleset is generated for the same training data with the `Advanced` configuration, which gives direct access to the parameters of the algorithm. In this example, the secend rulset name was named `C2_ruleset`.
 
 ![Advanced configuration](images/classification/028_configuration_C2_ruleset.png)
 
@@ -279,7 +303,8 @@ The resulting `C2_ruleset` contains 50 rules (25 per class) with visibly shorter
 
 # Comparison of rulesets
 
-After generating a second ruleset we can compare it with our first one. The `Rule comparison` tab shows how similar the rules of two rulesets are. Two kinds of similarity are available:
+After generating a second ruleset we can compare it with our first one. The `Rule comparison` tab shows how similar the rules of two rulesets are. The results presented later in this tutorial are taken from the `ruleset_knowledge_discovery` dataset view. 
+Two kinds of similarity are available:
 
 * **syntactic** - how similar the premises are, i.e. the attributes and conditions the rules are built from,
 * **semantic** - how similar the sets of covered examples are, regardless of how the rules are written.
@@ -308,7 +333,7 @@ Using this tab we can analyse how similar two rulesets are.
 
 # User-driven rule induction
 
-The two rulesets generated so far were derived from the data alone. RuleMiner also allows the knowledge of the user to be included in the induction process. This is the feature that distinguishes the system from a standard machine learning tools. The option is available in the rule generation window, both in the simple and in the advanced configuration. The options are descibed in [Introducing user knowledge](https://github.com/ruleminer/ruleminer/wiki/06-Rule-generation#introducing-user-knowledge).
+The two rulesets generated so far were derived from the data alone. RuleMiner also allows the knowledge of the user to be included in the induction process. This is the feature that distinguishes the system from a standard machine learning tools. The option is available in the rule generation window, both in the simple and in the advanced configuration. The options are descibed in [Introducing user knowledge](https://github.com/ruleminer/ruleminer/wiki/06-Rule-generation#introducing-user-knowledge). By entering user-driven rules, we create a third ruleset. In this example, it was named `user_driven_ruleset`.
 
 ![User-driven rule induction](images/classification/033_user-driven_rule_induction_option.png)
 
@@ -316,26 +341,27 @@ The two rulesets generated so far were derived from the data alone. RuleMiner al
 
 For `seismic-bumps` an expert kwnowledge described in [RuleKit-python tutorial](https://adaa-polsl.github.io/RuleKit-python/serve/v2.1.24.1/rst/tutorials/expert_rules.html) was used.
 
-Belowe we can see the editor for creating expert rule. A threshold on the `gimpuls` at the level of 750 was descibed. The panel on the right evaluates the rule against the data while it is being written: it shows how many examples of the class satisfy the premise (`p`) out of all examples of that class (`P`), together with the resulting precision and coverage.
+Belowe we can see the editor for creating expert rule. By default, only the AND operator is displayed. Clicking the `+` icon expands the conditions section and displays the fields used to configure the conditions. A threshold on the `gimpuls` at the level of 750 was descibed. The panel on the right evaluates the rule against the data while it is being written: it shows how many examples of the class satisfy the premise (`p`) out of all examples of that class (`P`), together with the resulting precision and coverage.
 
-![Definition of an expert rule](images/classification/034_expert_rule_definition.png)
+![Definition of an expert rule](images/classification/034_2_expert_rule_definition.png)
 
-The first rule, `IF gimpuls < 750 THEN class = 0`, turns out to be strong: precision 0.96 at a coverage of 0.8. The complementary rule for the hazardous class is much weaker - precision 0.15 at a coverage of 0.49.
+The first rule, `IF gimpuls < 750 THEN class = 0`, turns out to be strong: precision 0.96 at a coverage of 0.8. When the first rule is added, the complementary rule for the hazardous class proves to be much weaker, with a precision of 0.15 and a coverage of 0.49.
 
-![Definition of the second expert rule](images/classification/035_expert_rule_definition_second_rule.png)
+![Definition of the second expert rule](images/classification/035_2_expert_rule_definition_second_rule.png)
 
-This immediate feedback is valuable in itself: before any rules are generated, the user already knows that the threshold separates safe shifts well but is far from sufficient to identify hazardous ones.
 
-Then the user can include other domain-knowledge - in this tutorial we also set prefered/forbidden attributes and conditions. 
+This immediate feedback is valuable in itself. Even before any rules are generated, you can see that the threshold separates safe shifts well, but is far from sufficient for identifying hazardous ones.
+
+You can then incorporate additional domain knowledge. In this tutorial, we will also specify preferred and forbidden attributes and conditions.
 
 ## Configuration of user-driven induction
 
 The complete configuration used in this example is shown below:
 
 * two user-defined rules based on the `gimpuls` threshold,
-* the preferred condition `seismic = {a}` for the class `0`,
-* the forbidden attributes `seismoacoustic` (class `0`),`ghazard` (class `1`) and
-* the preferred attribute `gimpuls` for the class `1`,
+* the preferred condition: `seismic = {a}` for class `0`,
+* the forbidden attributes: `seismoacoustic` (class `0`),`ghazard` (class `1`),
+* the preferred attribute: `gimpuls` for the class `1`,
 
 ![User-driven rule induction configuration](images/classification/037_user-driven_rule_induction_configuration.png)
 
@@ -350,7 +376,7 @@ seen from the `Details` tab. It is recorded in the same form in which the algori
 
 ![User-driven configuration information](images/classification/039_user-driven_configuration_information.png)
 
-We can see that the same configuration was used in [RuleKit-python tutorial](https://adaa-polsl.github.io/RuleKit-python/serve/v2.1.24.1/rst/tutorials/expert_rules.html):
+You can see that the same configuration was used in [RuleKit-python tutorial](https://adaa-polsl.github.io/RuleKit-python/serve/v2.1.24.1/rst/tutorials/expert_rules.html):
 
 ![The same configuration in RuleKit](images/classification/040_rulekit_comparision_of_user-driven_configuration.png)
 
@@ -365,18 +391,19 @@ The comparison is divided into two parts. **Knowledge discovery** describes the 
 ![Comparison of rulesets](images/classification/042_comparision_of_rulesets.png)
 
 
-We can see that the `C2_ruleset` achieves the lowest balanced accuracy - it is better at the majority class and worse at the rare hazardous shifts, which are the reason the analysis is carried out at all. However, after all, the generated rulesets are quite similar in their prediction abilities.
+As shown, the `C2_ruleset` achieves the lowest balanced accuracy. It performs better on the majority class but worse on the rare hazardous shifts, which are the primary focus of this analysis. Nevertheless, the generated rulesets are fairly similar in terms of their predictive performance.
 
-Every row can be expanded to see all the measures together with the parameters the ruleset was generated with, and a link leads directly to the ruleset itself.
+You can expand each row to view all evaluation measures, together with the parameters used to generate the ruleset. A direct link to the ruleset is also provided.
 
 ![Details in the comparison of rulesets](images/classification/043_ccomparision_of_rulesets.png)
 
 # Summary
 
-The case study went through the complete analytical path in RuleMiner: loading and inspecting the data, splitting it in a stratified way, generating rules in three different ways, evaluating them on unseen data, and comparing the results.
+The case study has covered the complete analytical workflow in RuleMiner: loading and exploring the data, splitting it using a stratified approach, generating rules in three different ways, evaluating them on unseen data, and comparing the results.
 
-In this analysis we obtained a model with a balanced accuracy of about 0.73 on the test set and  the knowledge that can be discussed with domain experts.
+In this analysis, we obtained a model with a balanced accuracy of approximately 0.73 on the test set, as well as insights that can be discussed with domain experts.
 
-Every step - the generation parameters, the expert knowledge, the quality measures - is recorded in the project and can be exported, so the analysis remains reproducible and open to review.
+
+Every step of the process, including the generation parameters, expert knowledge, and quality measures, is recorded in the project and can be exported. As a result, the analysis remains reproducible and open to review.
 
 Further functionalities, such as [report generation](https://github.com/ruleminer/ruleminer/wiki/16-Report-generation), [saving](https://github.com/ruleminer/ruleminer/wiki/12-Saving-the-ruleset), [importing rulesets](https://github.com/ruleminer/ruleminer/wiki/13-Import-ruleset), and [prediction for a new dataset without a decision attribute](https://github.com/ruleminer/ruleminer/wiki/15-Prediction-for-a-new-dataset-without-a-decision-attribute), are described in the corresponding chapters of the user manual.
