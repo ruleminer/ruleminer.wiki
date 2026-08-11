@@ -20,6 +20,7 @@ This is what distinguishes survival analysis from classification. You are not pr
 
 If you are new to RuleMiner, start with the [classification tutorial](classification_tutorial.md), which covers the interface in more detail. This page focuses on what is specific to survival analysis.
 
+<!-- omit in toc -->
 ## Table of contents
 
 - [Loading the sample project](#loading-the-sample-project)
