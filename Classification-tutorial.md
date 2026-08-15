@@ -1,6 +1,6 @@
 # RuleMiner - classification project
 
-This page presents example usage of RuleMiner system for solving classification problem on `seismic-bumps` dataset. You can access dataset [here](https://archive.ics.uci.edu/dataset/266/seismic+bumps).
+This page presents example usage of RuleMiner system for solving classification problem on `seismic-bumps` dataset. The original dataset, together with more detailed information about it, is available [here](https://archive.ics.uci.edu/dataset/266/seismic+bumps). The CSV data file used in this tutorial is available at [seismic-bumps.csv](./tutorials/datasets/seismic-bumps/seismic-bumps.csv).
 
 The data describe the problem of high energy (higher than 10^4 J) seismic bumps forecasting in a coal mine. Data come from two of longwalls located in a Polish coal mine.
 A single example summarises one shift, and the decision attribute `class` says whether a high-energy seismic bump occurred during the next shift (`1`) or not (`0`). Hazardous shifts are rare, so the dataset is highly unbalanced. In the dataset there are only 170 positive examples representing class `1`.
@@ -35,7 +35,7 @@ The tutorial follows the complete analytical path: loading the data, exploring i
 
 # Project creation
 
-After logging in, the user can create a new project - a project groups one or more datasets together with all rulesets and reports created for them. Data loading is organised as a five-step wizard (see also [03 Data loading](../03-Data-loading)):
+After logging in, the user can create a new project - a project groups one or more datasets together with all rulesets and reports created for them. Data loading is organised as a five-step wizard (see also [03 Data loading](03-Data-loading)):
 
 1. In the first step, give the project a name and choose the problem of analysis. RuleMiner supports classification, regression, and survival analysis. For the seismic-bumps dataset, the decision attribute is nominal, so select the **Classification** option. For the purposes of this tutorial, we're using the name `Tutorial - seismic-bumps`, but you don't have to stick with it. Feel free to name the project whatever you like.
 

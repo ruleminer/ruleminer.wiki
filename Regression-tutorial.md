@@ -1,6 +1,6 @@
 # RuleMiner - regression project
 
-This page presents an example of using the RuleMiner system to solve a regression task on the `methane` dataset. The dataset is available [here]().
+This page presents an example of using the RuleMiner system to solve a regression task on the `methane` dataset. The CSV datasets used in this tutorial are available in the [methane](./tutorials/datasets/methane/) folder. These files were created from the ARFF datasets published in the [RuleKit repository](https://github.com/adaa-polsl/RuleKit/tree/master/data/methane).
 
 The goal is to predict the maximum methane concentration that will be recorded by the `MM116` sensor during the next 3 minutes. Data were collected from a longwall mining site in a Polish cole mine. The decision attribute, `MM116_pred`, stores the maximum methane concentration registered by the `MM116` sensor within the following 3-minute period.
 
