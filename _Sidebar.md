@@ -19,4 +19,4 @@
 16. [Report generation](./16-Report-generation)
 17. [Process tracking](./17-Process-tracking)
 18. [Project summary](./18-Project-summary)
-19. [Tutorials](./tutorials/tutorials_main.md)
+19. [Tutorials](./tutorials/tutorials_main)

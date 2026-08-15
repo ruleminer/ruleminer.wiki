@@ -1,11 +1,3 @@
----
-html:
-  embed_local_images: true
-  embed_svg: true
-  offline: true
-  toc: undefined
----
-
 # RuleMiner - classification project
 
 This page presents example usage of RuleMiner system for solving classification problem on `seismic-bumps` dataset. You can access dataset [here](https://archive.ics.uci.edu/dataset/266/seismic+bumps).

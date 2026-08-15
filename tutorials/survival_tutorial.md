@@ -1,11 +1,3 @@
----
-html:
-  embed_local_images: true
-  embed_svg: true
-  offline: true
-  toc: undefined
----
-
 # RuleMiner - survival project
 
 This page presents example usage of the RuleMiner system for solving a survival analysis problem on the `bone-marrow` dataset. The original data is available [here](https://archive.ics.uci.edu/dataset/565/bone+marrow+transplant+children), but in this tutorial we will work on a sample RuleMiner project with the dataset already loaded.
@@ -21,7 +13,7 @@ This is what distinguishes survival analysis from classification. You are not pr
 If you are new to RuleMiner, start with the [classification tutorial](classification_tutorial.md), which covers the interface in more detail. This page focuses on what is specific to survival analysis.
 
 <!-- omit in toc -->
-## Table of contents
+## Table of Contents
 
 - [Loading the sample project](#loading-the-sample-project)
 - [Exploring the data](#exploring-the-data)
