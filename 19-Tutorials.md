@@ -6,6 +6,6 @@ The presented examples are inspired by the tutorials provided in the [RuleKit Py
 
 ## Table of Contents
 
-* [Classification](classification_tutorial.md)
-* [Regression](regression_tutorial.md)
-* [Survival](survival_tutorial.md)
+* [Classification](Classification-tutorial)
+* [Regression](Regression-tutorial)
+* [Survival](Survival-tutorial)
