@@ -60,7 +60,7 @@ The newly created dataset opens in the `Dataset` tab. The table can be filtered 
 
 ![Dataset view](tutorials/images/classification/005_new_project.png)
 
-The `Dataset Statistics` tab provides information about the dataset and performs a sanity check on its attributes. It identifies potentially suspicious columns, such as those that are nearly constant or appear to contain identifiers. We can see that for the `seismic-bumps` dataset the following message is displayed: *"Most of the values in the column are the same"* for the columns `ghazard`, `nbumps4`, `nbumps5`, `nbumps6`, `nbumps7`, and `nbumps89`.The table of numerical attributes gives the mean, minimum, maximum and the number of missing values for each attribute.
+The `Dataset Statistics` tab provides information about the dataset and performs a sanity check on its attributes. It identifies potentially suspicious columns, such as those that are nearly constant or appear to contain identifiers. We can see that for the `seismic-bumps` dataset the following message is displayed: *"Most of the values in the column are the same"* for the columns `ghazard`, `nbumps4`, `nbumps5`, `nbumps6`, `nbumps7`, and `nbumps89`. The table of numerical attributes gives the mean, minimum, maximum and the number of missing values for each attribute.
 
 ![Dataset statistics](tutorials/images/classification/006_2_ndataset_statistics.png)
 
@@ -102,7 +102,7 @@ Rule induction is started from the toolbar of the dataset the rules are to be le
 
 You can either create rules **manually**, based on your domain knowledge, or generate them automatically using the **RuleKit** algorithm. RuleKit provides two configuration modes:
 
-* **Simple** - four questions in plain language, from which RuleMiner derives the parameter values;
+* **Simple** - four questions in plain language, from which RuleMiner derives the parameter values,
 * **Advanced** - user can set all algorithm parameters.
 
 In this tutorial, we will first generate rules using the `Simple` mode. This mode demonstrates how the RuleMiner system can be used without any knowledge of the underlying algorithm. For more information, see [06 Rule generation](06-Rule-generation).
@@ -151,7 +151,7 @@ The `Rules` tab presents the induced rules together with their conclusion and me
 
 Already at first glance the ruleset tells the story of the two classes:
 
-* rules for `class = 0` (no hazard) are shorter - for example `nbumps2 < 2.50 AND nbumps3 < 3.50 AND nbumps < 6.50` has a precision of 0.94 and covers 97% of the examples of that class.
+* rules for `class = 0` (no hazard) are shorter - for example `nbumps2 < 2.50 AND nbumps3 < 3.50 AND nbumps < 6.50` has a precision of 0.94 and covers 97% of the examples of that class,
 * rules for `class = 1` (hazard) are more complicated and much weaker - hazardous shifts are simply more complicated to describe.
 
 Thanks to the rules, the model is interpretable, allowing you to analyze each rule even without a data science background.
@@ -172,9 +172,9 @@ RuleMiner can also present, separately for each class, how important each condit
 
 The results are symmetric and easy to interpret:
 
-* the most important conditions for `class = 0` are `nbumps2 < 0.50`, `gimpuls < 1,331.00` and `nbumps < 1.50`, while for `class = 1` the mirrored conditions `nbumps2 >= 0.50`, `nbumps >= 1.50` and `gimpuls >= 657.50` come first;
-* in terms of attributes, safe shifts are described mainly by `gimpuls`, `nbumps` and `nbumps2` - the seismic activity registered during the shift;
-* hazardous shifts additionally rely on the attributes connected with `gimpuls`, `genergy` `nbumps2`, `senergy` and `maxenergy`. The recognition of a hazard therefore requires information about the energy of the recorded phenomena.
+* the most important conditions for `class = 0` are `nbumps2 < 0.50`, `gimpuls < 1,331.00` and `nbumps < 1.50`, while for `class = 1` the mirrored conditions `nbumps2 >= 0.50`, `nbumps >= 1.50` and `gimpuls >= 657.50` come first,
+* in terms of attributes, safe shifts are described mainly by `gimpuls`, `nbumps` and `nbumps2` - the seismic activity registered during the shift,
+* hazardous shifts additionally rely on the attributes connected with `gimpuls`, `genergy`, `nbumps2`, `senergy` and `maxenergy`. The recognition of a hazard therefore requires information about the energy of the recorded phenomena.
 
 ## Rule coverage
 
@@ -184,7 +184,7 @@ The `Rule coverage` tab links the rules to individual records in the dataset. An
 
 You can then see which examples from the dataset are covered by the selected rules. The `Consider only examples uniquely covered by the rule` option further narrows the view to examples covered by exactly one of the selected rules. This makes it easier to understand what each rule contributes to the ruleset.
 
-The `Covered by x rules` column says how many rules of the whole ruleset describe a given example, and the `Prediction` and `Real (Class)` columns place the model decision next to the true value which gives the ability for quick overview where the model makes mistake.
+The `Covered by x rules` column says how many rules of the whole ruleset describe a given example, and the `Prediction` and `Real (Class)` columns place the model decision next to the true value which gives the ability for quick overview where the model makes mistakes.
 
 ![Rule coverage](tutorials/images/classification/021_rule_coverage_selection.png)
 
@@ -201,7 +201,7 @@ Additionally to rule number 1, we also chose some conditions from rules 7 and 9:
 
 ![Selected conditions of rule 9](tutorials/images/classification/024_ruleset_visualization.png)
 
-The interactive graph is generated dynamically as you select different rules and conditions. In this graph rules and conditions are nodes and the edges are labelled with the number of examples of each class covered by the condition the edge starts from (see [Visualization tab](07-Description-of-the-tabs-with-the-most-important-functionalities#visualization-tab)).
+The interactive graph is generated dynamically as you select different rules and conditions. In this graph, rules and conditions are nodes and the edges are labelled with the number of examples of each class covered by the condition the edge starts from (see [Visualization tab](07-Description-of-the-tabs-with-the-most-important-functionalities#visualization-tab)).
 
 ![Graph visualization](tutorials/images/classification/025_ruleset_visualization_graph.png)
 
@@ -217,7 +217,7 @@ The `Prediction` tab applies the ruleset to a chosen dataset - here to the test 
 
 # Prediction quality
 
-Then we can analyse the pediction quality of the rule-based model. `Prediction quality` tab shows the results for the train and the test dataset side by side, which is the most direct way to judge whether the ruleset generalises.
+Then we can analyse the prediction quality of the rule-based model. `Prediction quality` tab shows the results for the train and the test dataset side by side, which is the most direct way to judge whether the ruleset generalises.
 
 ![Prediction quality](tutorials/images/classification/026_predictions_quality.png)
 
@@ -296,13 +296,13 @@ Using this tab we can analyse how similar two rulesets are.
 
 # User-driven rule induction
 
-The two rulesets generated so far were derived from the data alone. RuleMiner also allows the knowledge of the user to be included in the induction process. This is the feature that distinguishes the system from a standard machine learning tools. The option is available in the rule generation window, both in the simple and in the advanced configuration. The options are described in [Introducing user knowledge](06-Rule-generation#introducing-user-knowledge). By entering user-driven rules, we create a third ruleset. In this example, it was named `user_driven_ruleset`.
+The two rulesets generated so far were derived from the data alone. RuleMiner also allows the knowledge of the user to be included in the induction process. This is the feature that distinguishes the system from standard machine learning tools. The option is available in the rule generation window, both in the simple and in the advanced configuration. The options are described in [Introducing user knowledge](06-Rule-generation#introducing-user-knowledge). By entering user-driven rules, we create a third ruleset. In this example, it was named `user_driven_ruleset`.
 
 ![User-driven rule induction](tutorials/images/classification/033_user-driven_rule_induction_option.png)
 
 ## Defining expert rules
 
-For `seismic-bumps` an expert knowledge described in [the RuleKit-python tutorial](https://adaa-polsl.github.io/RuleKit-python/serve/v2.1.24.1/rst/tutorials/expert_rules.html) was used.
+For `seismic-bumps`, expert knowledge described in [the RuleKit-python tutorial](https://adaa-polsl.github.io/RuleKit-python/serve/v2.1.24.1/rst/tutorials/expert_rules.html) was used.
 
 Below you can see the editor for creating expert rules. By default, only the AND operator is displayed. Clicking the `+` icon expands the conditions section and displays the fields used to configure the conditions. A threshold on the `gimpuls` at the level of 750 was described. The panel on the right evaluates the rule against the data while it is being written: it shows how many examples of the class satisfy the premise (`p`) out of all examples of that class (`P`), together with the resulting precision and coverage.
 

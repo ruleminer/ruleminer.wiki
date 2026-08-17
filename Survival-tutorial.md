@@ -5,7 +5,7 @@ This page presents example usage of the RuleMiner system for solving a survival 
 The dataset describes pediatric patients with several hematologic diseases: malignant disorders (e.g. acute lymphoblastic leukemia, acute myelogenous leukemia, chronic myelogenous leukemia, myelodysplastic syndrome) and non-malignant disorders (e.g. severe aplastic anemia, Fanconi anemia and X-linked adrenoleukodystrophy). All patients underwent unmanipulated allogeneic unrelated donor hematopoietic stem cell transplantation.
 
 Each example is one patient, and the outcome is described by two attributes: 
-* `survival_time` - the time of observation (if the patient was alive) or the time to the event (if the patient died), in days;
+* `survival_time` - the time of observation (if the patient was alive) or the time to the event (if the patient died), in days,
 * `survival_status` - the survival status (0 - alive, 1 - dead).
 
 This is what distinguishes survival analysis from classification. You are not predicting a label, but estimating how the risk of an event (the death of a patient) changes over time, and you have to use the information carried by censored observations instead of discarding it.
@@ -76,7 +76,7 @@ The six rules show groups of patients with clearly different outcomes, for examp
 
 ## Comparing survival curves
 
-The thumbnails of the survival curves are useful for reviewing the results, however to compare groups you need to analyse the curves on a single plot. Select the rules that interest you, open the context menu of a rule and choose `Survival curve plot`. In this example we selected rules `r1` `r3` and `r6`.
+The thumbnails of the survival curves are useful for reviewing the results. However, to compare groups you need to analyse the curves on a single plot. Select the rules that interest you, open the context menu of a rule and choose `Survival curve plot`. In this example, we selected rules `r1`, `r3` and `r6`.
 
 ![The survival curve plot option](tutorials/images/survival/05_selected_rules.png)
 
@@ -92,7 +92,7 @@ Go to the `Prediction quality` tab. For survival projects, quality is measured w
 
 ![Prediction quality and ruleset characteristics](tutorials/images/survival/07_rules_evaluation_on_full_set.png)
 
-In our example we obtained six rules with four conditions each on average. They cover every patient in the dataset and all of them are statistically significant. Keep in mind that this evaluation is done on the same data the rules were induced from.
+In our example, we obtained six rules with four conditions each on average. They cover every patient in the dataset and all of them are statistically significant. Keep in mind that this evaluation is done on the same data the rules were induced from.
 
 You can also analyse which conditions and attributes are the most important.
 
@@ -102,7 +102,7 @@ You can also analyse which conditions and attributes are the most important.
 
 ## Explaining individual decisions
 
-In the `Explain decisions` tab, you can pick a patient from the dataset and click `Calculate`. In this example we selected example `#1`.
+In the `Explain decisions` tab, you can pick a patient from the dataset and click `Calculate`. In this example, we selected example `#1`.
 
 ![Explaining a decision - the example](tutorials/images/survival/09_explain_decision_example.png)
 
@@ -120,7 +120,7 @@ Open the context menu of the `Rulesets` node and choose `Generate a ruleset`.
 
 ![Generate a ruleset](tutorials/images/survival/11_generate_ruleset.png)
 
-Configure the induction as usual - here the `Simple` mode with `Knowledge discovery (data mining)` as the aim - and then tick **k-fold cross-validation** at the bottom of the window. In our example we perform 10-fold cross-validation, so set `k = 10`.
+Configure the induction as usual - here the `Simple` mode with `Knowledge discovery (data mining)` as the aim - and then tick **k-fold cross-validation** at the bottom of the window. In our example, we perform 10-fold cross-validation, so set `k = 10`.
 
 ![Cross-validation configuration](tutorials/images/survival/12_k-fold_CV_configuration.png)
 
@@ -146,7 +146,7 @@ Start a new rule generation and switch on the `User-driven rule induction` optio
 
 ## Defining an expert rule
 
-Click `Add` next to `User-defined rules` and build the premise from the dropdown lists. For this example the rule combines a low cell dose per kg of recipient body weight (the `CD34_x1e6_per_kg` attribute) with the absence of the development of extensive chronic graft versus host disease (the `extensive_chronic_GvHD` attribute).
+Click `Add` next to `User-defined rules` and build the premise from the dropdown lists. For this example, the rule combines a low cell dose per kg of recipient body weight (the `CD34_x1e6_per_kg` attribute) with the absence of the development of extensive chronic graft versus host disease (the `extensive_chronic_GvHD` attribute).
 
 ![Defining an expert rule](tutorials/images/survival/16_user_driven_expert_rule.png)
 
@@ -176,24 +176,24 @@ The user-driven ruleset is simpler than the first ruleset. There are four rules 
 
 # Adding your own rules to an existing ruleset
 
-In the RuleMiner system any ruleset can be modified after induction. You can, for example, add a new rule to the ruleset - use `+ Add rules` below the rules table.
+In the RuleMiner system, any ruleset can be modified after induction. You can, for example, add a new rule to the ruleset - use `+ Add rules` below the rules table.
 
 ![The add rule option](tutorials/images/survival/19_add_rule_option.png)
 
 You can define your own rule or copy one from an existing ruleset.
-Here we select exsisting rule - in the `Rule generation` window click `Select rules from existing set of rules` instead of `Add rule`.
+Here, we select existing rule - in the `Rule generation` window click `Select rules from existing set of rules` instead of `Add rule`.
 
 ![Selecting rules from an existing set of rules](tutorials/images/survival/20_add_rule_from_exsisting_option_part2.png)
 
-Pick the source ruleset from the project tree. Here you are extending the `user-driven induction` ruleset with a rule taken from `ruleset` - the first ruleset from this project.
+Pick the source ruleset from the project tree. Here, you are extending the `user-driven induction` ruleset with a rule taken from `ruleset` - the first ruleset from this project.
 
 ![Selecting the source ruleset](tutorials/images/survival/21_select_ruleset.png)
 
-The rules of the source ruleset are listed with their premises, curve thumbnails, median survival times and logrank statistics. Before you choose, you can display more information - click click `Column selection` and add the columns you need.
+The rules of the source ruleset are listed with their premises, curve thumbnails, median survival times and logrank statistics. Before you choose, you can display more information - click `Column selection` and add the columns you need.
 
 ![Column selection](tutorials/images/survival/22_column_selection.png)
 
-Select the number of events and the support columns. Tick the rules you want to copy. In this example we chose rule with the highest support. Click `Accept` and then `Add rules` to attach it to the ruleset.
+Select the number of events and the support columns. Tick the rules you want to copy. In this example, we chose the rule with the highest support. Click `Accept` and then `Add rules` to attach it to the ruleset.
 
 ![Selecting the rule to add](tutorials/images/survival/23_selection_of_rule_to_add.png)
 
@@ -205,7 +205,7 @@ The ruleset now has five rules, with the copied one as `r1`.
 
 ![The extended ruleset](tutorials/images/survival/25_new_ruleset.png)
 
-After change you should refresh the results (see [09 Indicators recalculation](09-Indicators-recalculation)). Analyse the statistics of the modified ruleset.
+After the change, you should refresh the results (see [09 Indicators recalculation](09-Indicators-recalculation)). Analyse the statistics of the modified ruleset.
 
 ![Characteristics of the extended ruleset](tutorials/images/survival/26_new_ruleset_characteristics.png)
 
@@ -250,7 +250,7 @@ Open the context menu of the `Reports` node and choose `Generate reports`.
 
 ![The generate reports option](tutorials/images/survival/29_generate_report_option.png)
 
-Three kinds of report are available: `Exploratory analysis`, `Knowledge discovery` and `Predictive analysis`. For this example choose **Knowledge discovery**.
+Three kinds of report are available: `Exploratory analysis`, `Knowledge discovery` and `Predictive analysis`. For this example, choose **Knowledge discovery**.
 
 ![Selecting the report type](tutorials/images/survival/30_knowledge_discovery_report.png)
 
@@ -260,7 +260,7 @@ Give the report a name - `Report KD - BMT dataset` here - and leave the default 
 
 ![Report configuration - preprocessing](tutorials/images/survival/31_knowledge_discovery_report_configuration_part1.png)
 
-Scroll down to the `Algorithms` section. For a survival project three families of methods are available: the Cox proportional hazard model, survival trees, and frequent itemsets with association rules. Click `Generate report`.
+Scroll down to the `Algorithms` section. For a survival, project three families of methods are available: the Cox proportional hazard model, survival trees, and frequent itemsets with association rules. Click `Generate report`.
 
 ![Report configuration - algorithms](tutorials/images/survival/32_knowledge_discovery_report_configuration_part2.png)
 
